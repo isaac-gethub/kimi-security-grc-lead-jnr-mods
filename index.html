@@ -23,7 +23,7 @@ button{cursor:pointer}
 .gd button{padding:6px 0;min-height:36px;font-size:13px}
 .gd .cur{background:var(--acc);color:#fff;border-color:var(--acc)}
 .gd .rev{font-weight:700;border-color:var(--acc)}
-main{padding:12px;max-width:880px;margin:0 auto}
+main{padding:12px 12px 80px;max-width:880px;margin:0 auto}
 .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:12px}
 h2{font-size:13px;letter-spacing:.08em;color:var(--acc);margin:0 0 6px}
 h1{font-size:18px;margin:2px 0 10px}
@@ -37,7 +37,7 @@ ol,ul{margin:0;padding-left:20px}li{margin:6px 0}
 .app{font-weight:700}
 .path{font-family:ui-monospace,Consolas,monospace;font-size:13px;background:#eef3f7;padding:4px 6px;border-radius:5px;display:inline-block;margin:3px 0;word-break:break-word}
 .shot{border:2px dashed #aab7c4;border-radius:8px;background:#f8fafc;color:var(--mut);padding:18px 8px;text-align:center;font-size:13px;margin-top:8px}
-img.shot-img{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px;margin-top:8px}
+img.shot-img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px;margin-top:8px}
 .note{background:#fff7e6;border:1px solid #f0d49b;color:var(--warn);padding:8px;border-radius:8px;font-size:13px;margin-top:8px}
 .off{color:var(--mut);font-style:italic}
 .jump{margin-top:6px;font-size:13px}
@@ -235,7 +235,7 @@ function sampleSvg(id){
  var cy=ty+22,ln=swrap('What to do: '+a.do,118);o.push('<rect x="16" y="'+cy+'" width="868" height="'+(20+ln.length*18)+'" rx="6" fill="#fff8e1" stroke="#e0b100"/>');ln.forEach(function(l,i){o.push(tx(28,cy+22+i*18,l,13,'#3a3000'))});
  if(!launch)o.push('<rect y="'+(H-52)+'" width="900" height="22" fill="#eef1f5"/>'+tx(12,H-37,'System: SAMPLE   Client: 100   Status bar message appears here',11,'#444'));
  o.push('<rect y="'+(H-30)+'" width="900" height="30" fill="#6a6d70"/>'+tx(12,H-11,'SAMPLE SCREEN, illustrative only. Not a capture of a live system. Real capture replaces this.  ['+id+']',12,'#fff',1));
- return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 '+H+'" font-family="Arial,Helvetica,sans-serif" style="width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:8px;margin-top:8px" role="img" aria-label="Sample screen '+e(id)+'">'+o.join('')+'</svg>';
+ return '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="'+H+'" viewBox="0 0 900 '+H+'" font-family="Arial,Helvetica,sans-serif">'+o.join('')+'</svg>';
 }
 function shot(id,act){if(act)SHOTS[id]=act;return '<img class="shot-img" alt="Screenshot '+e(id)+'" src="data/shots/'+e(id)+'.png" data-id="'+e(id)+'" data-try="0">'}
 function m2(d){
@@ -276,7 +276,7 @@ document.addEventListener('change',function(ev){var c=ev.target;if(!(c.matches&&
  var a=[];document.querySelectorAll('.chk input').forEach(function(i,n){if(i.checked)a.push(n)});prog[day]=a;
  sb.from('jsr_progress').upsert({user_id:me.id,email:me.email,book:book,day:day,checked:a,updated_at:new Date().toISOString()},{onConflict:'user_id,book,day'}).then(function(r){if(r.error)alert('Could not save your tick. Check your connection.');else if(subject===me.email||!isStaff())drawChrome()})});
 document.addEventListener('error',function(ev){var im=ev.target;if(!im||im.tagName!=='IMG')return;var t=+im.dataset.try;
- if(t===0){im.dataset.try='1';im.src='data/shots/'+im.dataset.id+'.jpg'}else{var p=document.createElement('div');p.innerHTML=sampleSvg(im.dataset.id)||('Screenshot placeholder · '+e(im.dataset.id));im.replaceWith(p)}},true);
+ if(t===0){im.dataset.try='1';im.src='data/shots/'+im.dataset.id+'.jpg'}else{var sv=sampleSvg(im.dataset.id);if(sv){var p=document.createElement('img');p.className='shot-img';p.alt='Sample screen '+im.dataset.id;p.dataset.try='9';p.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(sv)}else{p=document.createElement('div');p.className='shot';p.textContent='Screenshot placeholder · '+im.dataset.id}im.replaceWith(p)}},true);
 (function(){
  if(!window.supabase){$('#m').innerHTML='<div class="err">Could not load the sign-in library. Check your connection and reload.</div>';return}
  sb=window.supabase.createClient(SB_URL,SB_KEY);
