@@ -213,12 +213,36 @@ function m1(d){
  +'<div class="two">'+card('QUALITY BAR','<ul>'+d.qualityBar.map(function(x){return '<li>'+e(x)+'</li>'}).join('')+'</ul>')+(d.pitfalls.length?card('COMMON PITFALLS','<ul class="pit">'+d.pitfalls.map(function(x){return '<li>'+e(x)+'</li>'}).join('')+'</ul>'):'')+'</div>'
  +card('LINKS &amp; SIGN-OFF','<div class="tag">'+e(d.links)+'</div>')+signCard(d);
 }
-function shot(id){return '<img class="shot-img" alt="Screenshot '+e(id)+'" src="data/shots/'+e(id)+'.png" data-id="'+e(id)+'" data-try="0">'}
+
+var SHOTS={};
+var SROWS={user:[['User ID','Name (sample)','Valid to','Lock'],[['SAMPLE_USR01','Sample User One','31.12.2026','-'],['SAMPLE_USR02','Sample User Two','30.06.2026','-'],['SAMPLE_USR03','Sample User Three','31.12.2025','Locked']]],table:[['Field','Description','Value (sample)'],[['MANDT','Client','100'],['BNAME','User name','SAMPLE_USR01'],['AEDAT','Changed on','2026-01-15']]],job:[['Job name','Status','Start date','Duration'],[['SAMPLE_GRC_REPORT','Finished','15.01.2026','00:04:12'],['SAMPLE_GRC_SYNC','Finished','14.01.2026','00:11:40'],['SAMPLE_GRC_MAIL','Cancelled','13.01.2026','00:00:03']]],log:[['Date/Time','User','Event','Terminal'],[['15.01.2026 09:12','SAMPLE_USR01','Logon OK','PC-SAMPLE-01'],['15.01.2026 09:40','SAMPLE_USR02','Report started','PC-SAMPLE-02'],['15.01.2026 10:05','SAMPLE_USR01','Role changed','PC-SAMPLE-01']]],role:[['Role','Description','Status'],[['Z_SAMPLE_ROLE_01','Sample display role','Profile generated'],['Z_SAMPLE_ROLE_02','Sample approver role','Profile generated'],['Z_SAMPLE_ROLE_03','Sample admin role','Authorizations changed']]],transport:[['Request','Owner','Description','RC'],[['DEVK900101','SAMPLE_USR01','Sample role change','0'],['DEVK900102','SAMPLE_USR02','Sample config change','4'],['DEVK900103','SAMPLE_USR01','Sample report fix','0']]],request:[['Request No.','Status','Stage','Owner'],[['SAMPLE-0001','Provisioned','Completed','Sample Manager'],['SAMPLE-0002','In approval','Manager','Sample Manager'],['SAMPLE-0003','Rejected','Role owner','Sample Owner']]]};
+function skind(a){var t=a.toLowerCase(),m=[['log',['sm20','st03n','audit','log']],['job',['sm37','job','sost']],['transport',['stms','transport']],['role',['pfcg','role']],['table',['se16']],['user',['suim','su01','su3','user']]];for(var i=0;i<m.length;i++)for(var j=0;j<m[i][1].length;j++)if(t.indexOf(m[i][1][j])>-1)return m[i][0];return 'request'}
+function swrap(t,n){var w=t.split(' '),l=[],c='';w.forEach(function(x){if((c+' '+x).trim().length>n){l.push(c);c=x}else c=(c+' '+x).trim()});if(c)l.push(c);return l.slice(0,3)}
+function sampleSvg(id){
+ var a=SHOTS[id];if(!a)return '';var H=380,k=SROWS[skind(a.app+' '+a.path)],hd=k[0],rows=k[1],o=[];
+ var launch=/^GRC/.test(a.app)||/launchpad/i.test(a.app)||/EAM|Workflow/.test(a.app),tm=/^\s*([A-Z][A-Z0-9_]{2,7})\b/.exec(a.app),t=tm?tm[1]:'',top;
+ function tx(x,y,s,sz,f,b){return '<text x="'+x+'" y="'+y+'" font-size="'+sz+'" fill="'+f+'"'+(b?' font-weight="700"':'')+'>'+e(s)+'</text>'}
+ o.push('<rect width="900" height="'+H+'" fill="#fff"/>');
+ if(launch){o.push('<rect width="900" height="44" fill="#354a5f"/>'+tx(16,28,'SAP',16,'#fff',1)+tx(70,28,'Access Control  |  Home',14,'#fff')+'<circle cx="870" cy="22" r="13" fill="#5b738b"/>'+tx(864,27,'SU',12,'#fff')+'<rect y="44" width="900" height="34" fill="#f2f2f2"/>');
+  var cr=a.path.split('>').map(function(c){return c.trim()}),x=16;cr.slice(0,5).forEach(function(c,i){c=c.slice(0,26);o.push(tx(x,66,c,12,'#0a6ed1'));x+=c.length*6.6+22;if(i<Math.min(5,cr.length)-1)o.push(tx(x-16,66,'>',12,'#6a6d70'))});
+  o.push(tx(16,108,cr[cr.length-1].slice(0,60),18,'#32363a',1));top=128}
+ else{o.push('<rect width="900" height="26" fill="#dfe6ee"/>'+tx(12,18,a.app.slice(0,60),12,'#222')+'<rect y="26" width="900" height="24" fill="#f4f4f4"/>'+tx(12,43,'Menu    Edit    Favorites    Extras    System    Help',12,'#222')+'<rect y="50" width="900" height="34" fill="#fafafa" stroke="#d9d9d9"/><rect x="12" y="57" width="150" height="20" fill="#fff" stroke="#888"/>'+tx(18,72,t,12,'#222')+tx(180,72,'Command field',11,'#777')+tx(12,108,a.path.slice(0,110),12,'#6a6d70'));top=122}
+ var cw=(900-32)/hd.length;o.push('<rect x="16" y="'+top+'" width="868" height="26" fill="#e5e9ef" stroke="#c6ccd4"/>');
+ hd.forEach(function(h,i){o.push(tx(Math.round(24+i*cw),top+17,h,12,'#32363a',1))});
+ rows.forEach(function(r,n){var y=top+26+n*28;o.push('<rect x="16" y="'+y+'" width="868" height="28" fill="'+(n%2?'#fff':'#f9fafb')+'" stroke="#e0e0e0"/>');r.forEach(function(c,i){o.push(tx(Math.round(24+i*cw),y+18,c,12,'#32363a'))})});
+ var ty=top+26+rows.length*28;
+ o.push('<rect x="12" y="'+(top-4)+'" width="876" height="'+(ty-top+8)+'" rx="6" fill="none" stroke="#d1242f" stroke-width="2.5" stroke-dasharray="7 4"/><rect x="772" y="'+(top-24)+'" width="112" height="20" rx="4" fill="#d1242f"/>'+tx(780,top-10,'CAPTURE THIS',12,'#fff',1));
+ var cy=ty+22,ln=swrap('What to do: '+a.do,118);o.push('<rect x="16" y="'+cy+'" width="868" height="'+(20+ln.length*18)+'" rx="6" fill="#fff8e1" stroke="#e0b100"/>');ln.forEach(function(l,i){o.push(tx(28,cy+22+i*18,l,13,'#3a3000'))});
+ if(!launch)o.push('<rect y="'+(H-52)+'" width="900" height="22" fill="#eef1f5"/>'+tx(12,H-37,'System: SAMPLE   Client: 100   Status bar message appears here',11,'#444'));
+ o.push('<rect y="'+(H-30)+'" width="900" height="30" fill="#6a6d70"/>'+tx(12,H-11,'SAMPLE SCREEN, illustrative only. Not a capture of a live system. Real capture replaces this.  ['+id+']',12,'#fff',1));
+ return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 '+H+'" font-family="Arial,Helvetica,sans-serif" style="width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:8px;margin-top:8px" role="img" aria-label="Sample screen '+e(id)+'">'+o.join('')+'</svg>';
+}
+function shot(id,act){if(act)SHOTS[id]=act;return '<img class="shot-img" alt="Screenshot '+e(id)+'" src="data/shots/'+e(id)+'.png" data-id="'+e(id)+'" data-try="0">'}
 function m2(d){
  var x=M2[d.day];if(!x)return '<div class="card"><h2>SAP NAVIGATION · DAY '+d.day+'</h2>Not available for this day.</div>';
  return '<div class="card"><h2>TARGET</h2>'+e(x.target)+'</div>'+x.blocks.map(function(b){
   return '<div class="card" id="s'+b.step+'"><h2>STEP '+b.step+' · '+e(b.heading).toUpperCase()+'</h2><div class="tag">'+e(d.steps[b.step-1])+'</div>'
-  +b.actions.map(function(a){return '<div class="act"><div class="app">'+e(a.app)+'</div><div class="path">'+e(a.path)+'</div><div class="'+(b.kind==='offline'?'off':'')+'">'+e(a.do)+'</div><div class="tag"><b>Evidence:</b> '+e(a.evidence)+'</div>'+(a.shot?shot(a.shot):'')+'</div>'}).join('')
+  +b.actions.map(function(a){return '<div class="act"><div class="app">'+e(a.app)+'</div><div class="path">'+e(a.path)+'</div><div class="'+(b.kind==='offline'?'off':'')+'">'+e(a.do)+'</div><div class="tag"><b>Evidence:</b> '+e(a.evidence)+'</div>'+(a.shot?shot(a.shot,a):'')+'</div>'}).join('')
   +(b.watch?'<div class="note"><b>Watch for:</b> '+e(b.watch)+'</div>':'')+'<div class="jump"><a href="#/'+book+'/m1/'+d.day+'">← Activity step '+b.step+'</a></div></div>'}).join('')
   +((x.confirm&&x.confirm.length)?'<div class="note">'+x.confirm.map(e).join('<br>')+'</div>':'');
 }
@@ -252,7 +276,7 @@ document.addEventListener('change',function(ev){var c=ev.target;if(!(c.matches&&
  var a=[];document.querySelectorAll('.chk input').forEach(function(i,n){if(i.checked)a.push(n)});prog[day]=a;
  sb.from('jsr_progress').upsert({user_id:me.id,email:me.email,book:book,day:day,checked:a,updated_at:new Date().toISOString()},{onConflict:'user_id,book,day'}).then(function(r){if(r.error)alert('Could not save your tick. Check your connection.');else if(subject===me.email||!isStaff())drawChrome()})});
 document.addEventListener('error',function(ev){var im=ev.target;if(!im||im.tagName!=='IMG')return;var t=+im.dataset.try;
- if(t===0){im.dataset.try='1';im.src='data/shots/'+im.dataset.id+'.jpg'}else{var p=document.createElement('div');p.className='shot';p.innerHTML='📷 Screenshot placeholder · '+e(im.dataset.id)+'<br>Add data/shots/'+e(im.dataset.id)+'.png';im.replaceWith(p)}},true);
+ if(t===0){im.dataset.try='1';im.src='data/shots/'+im.dataset.id+'.jpg'}else{var p=document.createElement('div');p.innerHTML=sampleSvg(im.dataset.id)||('Screenshot placeholder · '+e(im.dataset.id));im.replaceWith(p)}},true);
 (function(){
  if(!window.supabase){$('#m').innerHTML='<div class="err">Could not load the sign-in library. Check your connection and reload.</div>';return}
  sb=window.supabase.createClient(SB_URL,SB_KEY);
