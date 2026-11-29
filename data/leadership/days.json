@@ -1,0 +1,2767 @@
+[
+ {
+  "day": 1,
+  "title": "Run Your First Standup and First Triage",
+  "part": "Part One — Taking Ownership",
+  "week": 1,
+  "isWeekReview": false,
+  "objective": "Learn the operation without changing it; complete your first queue triage and standup observation; open your leadership notebook.",
+  "context": "Adrian Cole's first day taking over the Meridian GRC/Security/Fiori support workstream. Rule of week 1: change nothing — observe everything.",
+  "steps": [
+   "Before opening email, open the ITSM queue (ServiceNow). Sort by Priority, then by Age.",
+   "Record in your notebook: total ticket count, the oldest P2, and any ticket near or past its SLA response threshold.",
+   "Read the overnight handoff note from the offshore team. Extract: active incidents, carried tickets, watch items.",
+   "Acknowledge ONE carried ticket with a substantive sentence (never \"working on it\").",
+   "Attend the 08:30 standup — observe only, in the existing format (each person: closed yesterday / carrying today / blocked, 60 seconds each).",
+   "During the standup, note: who speaks precisely, who rambles, who volunteers, who waits to be asked. Identify the informal technical leader.",
+   "Tell the team, verbatim: \"Same rhythms this week — I'm learning the machine before I tune it.\"",
+   "Open the four leadership dashboards: ITSM queue, SLA report, GRC risk-analysis summary, monthly ticket trend.",
+   "Write down every metric you don't understand; commit to learning the vocabulary by end of week.",
+   "Start your leadership notebook. Page 1: the four numbers you must know by Friday (volume, oldest P2, SLA compliance %, breach risks)."
+  ],
+  "verification": [
+   "Triage recorded before any email",
+   "One carried ticket acknowledged substantively",
+   "Standup observations written",
+   "Four dashboards opened, unknown terms listed",
+   "Notebook page 1 created"
+  ],
+  "qualityBar": [
+   "Triage happened before email/Slack.",
+   "Observations are behavioral, not judgmental.",
+   "Zero process changes announced on day one."
+  ],
+  "pitfalls": [
+   "Announcing improvements on day one.",
+   "Reading dashboards but never the queue.",
+   "Judging individuals in week one."
+  ],
+  "links": "PM Lesson Day 1 · → Course Vol.1 Module 0 · → Tutorial Day 1",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 2,
+  "title": "Learn the Ticket-Queue Economics",
+  "part": "Part One — Taking Ownership",
+  "week": 1,
+  "isWeekReview": false,
+  "objective": "Know your workstream's unit economics: volume by class, SLA matrix, preventable percentage — the four numbers from which every improvement is argued.",
+  "context": "Day Two. The workstream sells SLA compliance and risk reduction. 410 tickets/month, ~30% password/unlock class.",
+  "steps": [
+   "Ask the client security admin (Tom-equivalent) to walk you through the queue as if you were a new hire: volume by ticket class, month over month.",
+   "Classify the last month's tickets into classes: password/unlock, access requests, Fiori issues, role fixes, incidents, EAM reviews, audit/recert admin. Record counts and percentages.",
+   "Write down the SLA matrix and memorize it: P1 = 15-minute response, continuous work; P2 = 1 hour; P3 = 4 hours; P4 = 3 business days.",
+   "Find the most recent SLA breach. Record what caused it and what fix was applied.",
+   "Compute the rough cost per ticket (team monthly cost ÷ monthly tickets). Round; the precision doesn't matter, the order of magnitude does.",
+   "Estimate the preventable/automatable percentage of tickets (ask the lead consultant: which classes has preventive work already killed?).",
+   "Draft the one-slide value story: cost per ticket falling, risk falling, audit findings zero. Save it — it will evolve all quarter."
+  ],
+  "verification": [
+   "Volume by class table complete",
+   "SLA matrix memorized aloud",
+   "One breach analyzed with its fix",
+   "Cost/ticket computed",
+   "Preventable % estimated",
+   "Value-story slide drafted"
+  ],
+  "qualityBar": [
+   "Numbers are baselines (citable later), not anecdotes.",
+   "The breach analysis names a process fix, not a person."
+  ],
+  "pitfalls": [
+   "Quoting ticket counts without baseline context.",
+   "Treating SLA breach as blame instead of signal."
+  ],
+  "links": "PM Lesson Day 2 · → Course Vol.1 Module 0.3",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 3,
+  "title": "Conduct One-on-Ones and Map the Real Org Chart",
+  "part": "Part One — Taking Ownership",
+  "week": 1,
+  "isWeekReview": false,
+  "objective": "Hold six 30-minute 1:1s; produce the real org chart (dependencies, knowledge risks, ambitions); give the no-surprises covenant.",
+  "context": "Day Three. Every 1:1 uses the same three questions. The real org chart is invisible in any RACI.",
+  "steps": [
+   "Schedule six 30-minute 1:1s within two days: lead consultant, security consultant, junior, Basis L3, Fiori specialist (offshore — respect their timezone), offshore GRC lead.",
+   "In each, ask exactly three questions: What's working? What's broken? What do you need?",
+   "Write answers verbatim during the meeting — do not editorialize.",
+   "After each 1:1, record in a private matrix: person | strengths | ambitions | risks/gaps | anything they asked you to protect.",
+   "Flag every single point of knowledge you find (one person owning an entire domain, e.g., Fiori) and add it to your risk list.",
+   "Note any lapsed quality gate mentioned (e.g., \"nobody reviews our transports with fresh eyes anymore\") and schedule its restoration within the week.",
+   "Close every 1:1 with the covenant, verbatim: \"No surprises — I will never blindside you in a review or to the client.\"",
+   "Send each person a two-line thank-you: one specific thing you heard, one thing you'll act on."
+  ],
+  "verification": [
+   "6/6 1:1s held",
+   "Matrix complete for all six",
+   "≥2 knowledge risks logged",
+   "≥1 lapsed gate scheduled for restoration",
+   "Covenant given verbally six times"
+  ],
+  "qualityBar": [
+   "Matrix entries are quotes/facts, not interpretations.",
+   "Every flagged risk has a follow-up date."
+  ],
+  "pitfalls": [
+   "Canceling offshore 1:1s for timezone convenience.",
+   "Promising fixes you can't schedule."
+  ],
+  "links": "PM Lesson Day 3",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 4,
+  "title": "Draw the Stakeholder Map",
+  "part": "Part One — Taking Ownership",
+  "week": 1,
+  "isWeekReview": false,
+  "objective": "Map all key stakeholders on a power/interest grid with a named engagement move per person; set your weekly review habit.",
+  "context": "Day Four. Client Security Lead says: \"Be in the room before problems become escalations.\"",
+  "steps": [
+   "List every stakeholder the workstream touches: client Security Lead, CIO, internal audit, client security admin, HR ops, project managers, plant representatives, your engagement manager.",
+   "Place each on a 2×2 grid: Power (high/low) × Interest (high/low).",
+   "Write one engagement move per person: e.g., client Security Lead = weekly touch, bad news with options; CIO = monthly, numbers only; project managers = collaborate with boundaries; plants = respond fast, communicate faster.",
+   "Schedule the recurring touches: weekly with your primary stakeholder, monthly with the executive.",
+   "Watch the client admin execute one real access request (ARM cycle) end-to-end. Note every step and hand-off.",
+   "Put a 10-minute standing appointment on your calendar every Monday: \"Refresh stakeholder map.\""
+  ],
+  "verification": [
+   "All stakeholders placed on grid",
+   "One engagement move per person",
+   "Recurring touches calendared",
+   "One full ARM cycle observed"
+  ],
+  "qualityBar": [
+   "Engagement moves are specific behaviors (\"numbers first, forwarded decks\"), not vibes."
+  ],
+  "pitfalls": [
+   "Treating the map as a finished workshop artifact.",
+   "Engaging the CIO directly on minor items."
+  ],
+  "links": "PM Lesson Day 4 · → Course Vol.1 Module 4.3",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 5,
+  "title": "Build the KPI Tree and Baseline It",
+  "part": "Part One — Taking Ownership",
+  "week": 1,
+  "isWeekReview": false,
+  "objective": "Create the 10–12 metric KPI tree (service / risk / value branches) with owners; record baselines for every metric.",
+  "context": "Day Five. The KPI tree is the workstream's nervous system; every report you ever give flows down this tree.",
+  "steps": [
+   "Draft three branches on one page: SERVICE (ticket volume by class, first-response SLA %, resolution SLA %, reopen rate, backlog age); RISK (SoD violations + aging, mitigations expiring <60 days, EAM sessions >4h, late EAM log reviews, deprovisioning SLA); VALUE (cost per ticket, % preventable tickets, automation hours saved, audit findings).",
+   "Add the fourth branch if leading people: PEOPLE (attrition, growth events, open performance plans).",
+   "Assign a named owner to every metric — a metric without a name is a wish.",
+   "Pull today's value for every metric from the systems (ITSM, GRC reports). Record as the QUARTER BASELINE, dated.",
+   "Ask the lead consultant for one metric you wouldn't have invented (his was \"tickets killed per month\" — preventive removals). Add it if it fits.",
+   "Adopt the filtering rule: if a number isn't on the tree, you don't report it. Write that rule on the tree.",
+   "Save the tree where every report you write can see it."
+  ],
+  "verification": [
+   "10–14 metrics across branches",
+   "Every metric has a named owner",
+   "Dated baselines recorded",
+   "Filtering rule written on the page"
+  ],
+  "qualityBar": [
+   "Every metric is computable from systems you can access.",
+   "Baselines are dated extracts, not recollections."
+  ],
+  "pitfalls": [
+   "30 metrics (a dashboard, not a tree).",
+   "Metrics no one can produce."
+  ],
+  "links": "PM Lesson Day 5 · Appendix C (KPI tree template)",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 6,
+  "title": "Shadow the On-Call Engineer for One Full Shift",
+  "part": "Part One — Taking Ownership",
+  "week": 1,
+  "isWeekReview": false,
+  "objective": "Learn the real weekend workload, alert noise, and capability distribution before touching on-call design.",
+  "context": "Day Six (weekend ride-along). Never redesign on-call from a spreadsheet.",
+  "steps": [
+   "Schedule one full on-call shift shadow (in person or connected) with the current on-call engineer.",
+   "Observe the full loop on every incident: evidence first → minimal touch → narrate aloud → document → update runbook.",
+   "Log every alert received: which were actionable, which were noise, and what would have prevented each noise alert.",
+   "Ask the on-call engineer: \"What would cut your load?\" Record their list in their order.",
+   "Note which queued tasks a struggling-but-recovering team member COULD handle with supervision (feeds a later growth plan).",
+   "Read the overnight handoff note the engineer writes. Grade it against the five parts: incidents / changes / jobs / watch items / who-to-call.",
+   "Write one page: real workload, alert-noise ratio, capability distribution, three improvement candidates ranked by engineer's own list."
+  ],
+  "verification": [
+   "Full shift shadowed",
+   "Alert log with noise analysis",
+   "Engineer improvement list captured",
+   "Handoff note graded",
+   "One-page report written"
+  ],
+  "qualityBar": [
+   "Report quotes the engineer's own priorities, not your guesses."
+  ],
+  "pitfalls": [
+   "Interrupting the engineer mid-incident with questions.",
+   "Designing rota changes before shadowing."
+  ],
+  "links": "PM Lesson Day 6 · → Tutorial Day 6",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 7,
+  "title": "Install the Sunday Review Habit",
+  "part": "Part One — Taking Ownership",
+  "week": 1,
+  "isWeekReview": true,
+  "objective": "Establish the weekly self-review: five written questions + deferral audit; name next week's ONE big thing.",
+  "context": "Day Seven (Sunday, 15 minutes, notebook only). This habit is what makes days 31–90 possible.",
+  "steps": [
+   "Open your notebook. Write the date and week number.",
+   "Answer in writing: (a) What did I learn? (b) What broke? (c) What did I fix? (d) What did I defer? (e) What's next week's ONE big thing?",
+   "Audit the deferral list: nothing may sit undealt-with longer than three weeks without a decision (do it, schedule it, or kill it).",
+   "For every deferred item, assign either a date or a deliberate \"not now, revisited on [date].\"",
+   "Check the week-one scorecard honestly: numbers learned? people met? stakeholders mapped? rhythms attended? Anything missed gets week-two's first slot.",
+   "Confirm with your manager that week one was deliberately \"boring\" — boring is the signature of a correct takeover."
+  ],
+  "verification": [
+   "Five questions answered in ink",
+   "Deferral audit done with dates",
+   "One big thing named",
+   "Week-one gaps scheduled"
+  ],
+  "qualityBar": [
+   "Answers are written (unwritten reviews evaporate by Tuesday)."
+  ],
+  "pitfalls": [
+   "Skipping the deferral audit.",
+   "Naming five big things instead of one."
+  ],
+  "links": "PM Lesson Day 7",
+  "signoff": "Self-certified"
+ },
+ {
+  "day": 8,
+  "title": "Install Quality Sampling: The Two-Ticket Rubric",
+  "part": "Part One — Taking Ownership",
+  "week": 2,
+  "isWeekReview": false,
+  "objective": "Start weekly quality control: self-scored tickets per consultant + your sampled five per person against the five-part rubric.",
+  "context": "Week 2 begins. The Lead discovered quality drift (missing root causes, unconfirmed closures) by reading tickets.",
+  "steps": [
+   "Write the one-page rubric and pin it in the team channel: symptoms / root cause in plain language / fix / where applied (system, transport #) / KB tag.",
+   "Announce the practice to the team with the stated purpose: \"I'm making your work visible — invisible good work gets cut in budget season.\"",
+   "Have every consultant self-score TWO of their own closed tickets this week against the rubric.",
+   "Sample FIVE closed tickets per person yourself. Grade against the rubric. Note patterns, not just individual misses.",
+   "Publish the bar publicly: ask your strongest performer to let you grade their sample in the open — visible standards from the best performer sets the culture.",
+   "Log each person's gap pattern in your private matrix (feeds coaching, not accusations).",
+   "Schedule the weekly slot: same day/time every week, 45 minutes, sampling + notes."
+  ],
+  "verification": [
+   "Rubric pinned",
+   "All consultants self-scored 2 tickets",
+   "5 sampled per person graded",
+   "Gap patterns logged per person",
+   "Weekly slot calendared"
+  ],
+  "qualityBar": [
+   "Feedback given as pattern + example, never as surprise in a formal review.",
+   "Strongest person's sample graded publicly."
+  ],
+  "pitfalls": [
+   "Sampling only weak performers.",
+   "Filing grades without conversations."
+  ],
+  "links": "PM Lesson Day 8 · → Tutorial Day 28 (reverse shadowing)",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 9,
+  "title": "Stand Up the Transport Review Board",
+  "part": "Part One — Taking Ownership",
+  "week": 2,
+  "isWeekReview": false,
+  "objective": "Create the 30-minute weekly gate that reviews every production-bound transport with send-back authority.",
+  "context": "The Basis L3 told the Lead in a 1:1 that nobody reviews production role changes with fresh eyes anymore. This board fixes that — and later becomes audit infrastructure.",
+  "steps": [
+   "Schedule a recurring 30-minute meeting (e.g., Tuesday 4 p.m.): you in the chair, lead consultant, Basis L3.",
+   "Publish the entry criteria: every production-bound transport from project teams AND your own queue.",
+   "Ask each transport exactly five questions, in writing on the agenda: what / why / risk / rollback named / who verifies in production.",
+   "Reject non-compliant transports on the spot, politely, with the specific missing element named. Offer the fix path.",
+   "When a project manager pushes back (\"this gate slows my go-live\"), respond with the two options: pre-review slot (gets them release speed) or unticketed transport (gets rolled back in incident mode). Copy your manager before sending.",
+   "Log every transport reviewed, every send-back, and every release in a one-page board log — date, decision, approver.",
+   "Add \"generation-health verified\" for role transports (profile generated green) after your first drill exposes that gap."
+  ],
+  "verification": [
+   "Recurring slot calendared",
+   "Five-question rubric in writing",
+   "First session held with log",
+   "≥1 send-back executed politely"
+  ],
+  "qualityBar": [
+   "Send-backs are procedural (\"rollback missing\"), never personal.",
+   "The log is complete enough for an auditor to follow."
+  ],
+  "pitfalls": [
+   "Letting urgency skip the board.",
+   "Chairing without the technical anchor present."
+  ],
+  "links": "PM Lesson Day 9 · → Course Vol.1 Module 3",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 10,
+  "title": "Verify EAM Governance From Raw Evidence",
+  "part": "Part One — Taking Ownership",
+  "week": 2,
+  "isWeekReview": false,
+  "objective": "Personally verify the highest-risk control (emergency access/firefighting) from raw logs, not summaries; handle any self-reported findings correctly.",
+  "context": "Day Ten. EAM's four legs: firefighter ID, reason code, controller approval, log review ≤24h. The Lead found a standing FF assignment — owned by his own best consultant, who'd already self-removed it.",
+  "steps": [
+   "Pull the last quarter's EAM usage report yourself (do not accept a summary): sessions, reason codes, durations, review timeliness.",
+   "Record the four key stats: sessions count, % with valid reason codes, average duration, % logs reviewed within 24 hours.",
+   "Verify zero standing FF assignments exist; list any found with owner and removal date.",
+   "Read FOUR raw session logs end-to-end (not summaries). Classify every action: in-scope / out-of-scope / read-only.",
+   "For any out-of-scope action found: confirm it was self-reported and corrected; if not, initiate the correction yourself (form certification, scope rule).",
+   "When your best person self-reports a finding, ensure the client Security Lead hears BOTH facts — the gap and the self-removal. Reward the finding visibly.",
+   "Write the EAM governance one-pager: stats, any findings, corrective actions with owners/dates. File it in the audit evidence folder."
+  ],
+  "verification": [
+   "Four stats computed from raw data",
+   "4 raw logs read line-by-line",
+   "Standing-assignment check done",
+   "One-pager filed"
+  ],
+  "qualityBar": [
+   "You read raw evidence, not dashboards — leaders who only read summaries eventually can't tell a good summary from a polite one."
+  ],
+  "pitfalls": [
+   "Reading only the quarterly report.",
+   "Punishing the messenger on a self-report."
+  ],
+  "links": "PM Lesson Day 10 · → Course Vol.1 Module 6 · → Tutorial Day 11",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 11,
+  "title": "Pre-Model the Access Review (UAR) Campaign",
+  "part": "Part One — Taking Ownership",
+  "week": 2,
+  "isWeekReview": false,
+  "objective": "Treat the upcoming recertification campaign as a capacity problem: model rejection load, pre-agree exemptions, publish the escalation ladder.",
+  "context": "Day Eleven. Campaign launches in week 12; the data work starts now. 1,900 users; projected rejections concentrated in contractor populations.",
+  "steps": [
+   "Get the projected numbers: total users, projected rejection volume (from risk analysis pre-run), peak days.",
+   "Model processing capacity: same-day removal standard ÷ projected peak = required removals/day. Confirm the client admin can absorb it; design a surge rota (2 people + verifier) if the projection doubles.",
+   "Draft the exemption list (quarter-close team, managers on leave) with re-review dates. Send to the client Security Lead for written approval.",
+   "Write the escalation ladder for non-responsive managers: wk1 auto-reminders → wk2 personal email → wk3 skip-level with names → deadline consequence (suspension by published policy).",
+   "Put the ladder IN the launch communication so consequences are announced, not sprung.",
+   "Template the two certain manager escalations in advance: the exemption request (\"documented, re-review dated\") and the \"my list is wrong\" case (HR data ticket route)."
+  ],
+  "verification": [
+   "Capacity model written",
+   "Exemption list approved in writing",
+   "Ladder embedded in launch draft",
+   "Two escalation templates ready"
+  ],
+  "qualityBar": [
+   "Every projected load has a named human and a date, not \"we'll manage.\""
+  ],
+  "pitfalls": [
+   "Treating the campaign as a compliance event only.",
+   "Discovering capacity limits on deadline day."
+  ],
+  "links": "PM Lesson Day 11 · → Course Vol.1 Module 5.3",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 12,
+  "title": "Review a Specialist's Ticket Without Understanding the Fix",
+  "part": "Part One — Taking Ownership",
+  "week": 2,
+  "isWeekReview": false,
+  "objective": "Quality-review expert work via the evidence chain (symptom → method → verification → prevention), proving you can QA any technical domain.",
+  "context": "Day Twelve. Sofia's Fiori P2 fix — the Lead couldn't reproduce it, but verified the evidence chain completely.",
+  "steps": [
+   "Select one recently closed ticket from your most specialized engineer.",
+   "Review against the evidence-chain rubric: symptom class stated, debugging method documented in order, affected users verified in writing, prevention added to a runbook, KB tagged.",
+   "Do NOT attempt to reproduce the technical fix. Grade the evidence, not the engineering.",
+   "Give feedback in two parts: what was model-grade (be specific), and one improvement.",
+   "Address the single-point-of-knowledge risk directly: ask the specialist to name a shadow and a six-week knowledge-transfer plan (shadow two incidents/week, document the method as a laminated card).",
+   "Update your risk register: key-person item now has mitigation + date.",
+   "Log the lesson for your own use: \"evidence chains, not engineering\" — write the rubric sentence in your notebook."
+  ],
+  "verification": [
+   "Evidence-chain rubric applied",
+   "Two-part feedback delivered",
+   "Shadow + plan scheduled",
+   "Risk register updated"
+  ],
+  "qualityBar": [
+   "Feedback names specific ticket elements, not \"great job.\"",
+   "Knowledge transfer has a date, not a hope."
+  ],
+  "pitfalls": [
+   "Pretending to understand the technology.",
+   "Raising key-person risk as an accusation."
+  ],
+  "links": "PM Lesson Day 12 · → Tutorial Day 9 (four-gate walk)",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 13,
+  "title": "Run the Offshore Sync: Fix Credit and Context",
+  "part": "Part One — Taking Ownership",
+  "week": 2,
+  "isWeekReview": false,
+  "objective": "Run a structured quarterly sync with the offshore team; fix credit gaps and context gaps; quantify their time-zone value.",
+  "context": "Day Thirteen. Pune covers overnight queue; their catches prevent morning P2s. Offshore contributions had gone uncredited in client reviews.",
+  "steps": [
+   "Schedule the extended sync at THEIR convenient hour, not yours.",
+   "Ask for their honest read of your onshore team: handoff quality, freeze visibility, credit, anything else.",
+   "Fix what surfaces, same day: ambiguous watch items (add owner+date), freeze visibility (share calendar two weeks ahead), missing credit (name their catches in the next client-facing review — retroactively if needed).",
+   "Put a standing offshore item on the client service review agenda.",
+   "Quantify the value: count last quarter's overnight catches that prevented daytime P2s. Write the one-sentence budget defense: \"N issues caught per month before U.S. wake, at a fraction of one onshore on-call hire.\"",
+   "Discuss growth: ask the offshore lead what role they want next; design a delegated step (triage chair, monthly client-facing slot) with dates.",
+   "Send written minutes: decisions, owners, dates — within 24 hours."
+  ],
+  "verification": [
+   "Sync held at their hour",
+   "≥3 fixes committed with dates",
+   "Credit mechanism installed",
+   "Value quantified in writing",
+   "Minutes sent in 24h"
+  ],
+  "qualityBar": [
+   "The growth conversation is concrete (title, chair, date), not vague praise."
+  ],
+  "pitfalls": [
+   "Cancelling offshore syncs when busy.",
+   "Treating offshore as overflow, not half the team."
+  ],
+  "links": "PM Lesson Day 13",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 14,
+  "title": "Week Two Review",
+  "part": "Part One — Taking Ownership",
+  "week": 2,
+  "isWeekReview": true,
+  "objective": "Close week two with the Sunday discipline; confirm the machine is forming; pick the one big thing.",
+  "context": "Day Fourteen (Sunday, 15 minutes).",
+  "steps": [
+   "Write the five weekly answers (learned / broke / fixed / deferred / next one big thing).",
+   "Audit the deferral list with dates.",
+   "Score week two: rubric live? transport board running? EAM verified raw? UAR pre-wired? offshore credited?",
+   "Name week three's one big thing (the Lead's: the first-month baseline report).",
+   "Send your manager a three-line status: green/amber/red by area + the one thing you need from them."
+  ],
+  "verification": [
+   "Five answers written",
+   "Deferral audit dated",
+   "Status note sent"
+  ],
+  "qualityBar": [
+   "The status note takes the manager 60 seconds to read."
+  ],
+  "pitfalls": [
+   "Week reviews that become journaling without decisions."
+  ],
+  "links": "PM Lesson Day 14",
+  "signoff": "Self-certified"
+ },
+ {
+  "day": 15,
+  "title": "Deliver the First Baseline Report",
+  "part": "Part One — Taking Ownership",
+  "week": 3,
+  "isWeekReview": false,
+  "objective": "Produce the one-page monthly baseline: KPI tree with red/green/amber, every amber annotated with owner and action.",
+  "context": "Day Fifteen. Format: baseline → delta → owner → action → date. Five columns; nobody hides in five columns.",
+  "steps": [
+   "Build one page: the KPI tree values, each with RAG status.",
+   "For every amber/red, add: owner (a name) and action (with a date).",
+   "Draft the subject line and opening line for forwarding: assume it gets forwarded one level up — self-explaining numbers, context a non-attendee can follow.",
+   "Send to your manager and the client Security Lead in the same hour (no sequencing games).",
+   "Request the standing feedback question for future reports: \"What would make next month's report more useful to you?\" Record the answer as a permanent agenda item.",
+   "File the report in the recurring deck; next month's = same format, deltas highlighted."
+  ],
+  "verification": [
+   "One page, ≤12 metrics",
+   "Every amber has owner+date",
+   "Sent same-hour to both",
+   "Feedback question asked and recorded"
+  ],
+  "qualityBar": [
+   "A reader can find the one number they care about in <30 seconds."
+  ],
+  "pitfalls": [
+   "Explaining methodology instead of reporting status.",
+   "Burying the ask."
+  ],
+  "links": "PM Lesson Day 15",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 16,
+  "title": "Run a Blameless Postmortem",
+  "part": "Part One — Taking Ownership",
+  "week": 3,
+  "isWeekReview": false,
+  "objective": "Chair the postmortem of an SLA breach (or near-miss) with the fixed structure; produce one fix + one runbook line.",
+  "context": "Day Sixteen. The breach: auto-assignment rule excluded a category during lunch rotation. The fix took 20 minutes once the room stopped defending itself.",
+  "steps": [
+   "Schedule within days of the event, while memory is fresh. Invite the involved people plus one outsider for questions.",
+   "Open with the rule, verbatim: \"We are here to fix the process, not to assign blame. Names of people will not be discussed; names of PROCESS OWNERS will.\"",
+   "Build the timeline on a whiteboard/shared screen first — facts with timestamps, no interpretations.",
+   "Quantify blast radius: who was affected, how long, what it cost (approximation is fine).",
+   "Ask the golden question and drive it to root: \"What made the wrong action easy and the right action hard?\"",
+   "Assign corrective action: ONE primary fix (owner + date), plus runbook update (owner: whoever fixes).",
+   "Send the postmortem note within 48 hours: timeline, cause, fix, verification plan.",
+   "Schedule the retro-review (did the fix hold?) on the calendar before closing the meeting."
+  ],
+  "verification": [
+   "Timeline built with timestamps",
+   "One process root cause named",
+   "One fix with owner+date",
+   "48h note sent",
+   "Retro-review calendared"
+  ],
+  "qualityBar": [
+   "No person's name appears anywhere in the record.",
+   "The room produced ONE fix, not a wish list."
+  ],
+  "pitfalls": [
+   "Rambling postmortems that \"agree to be more careful.\"",
+   "Ten corrective actions, none verified."
+  ],
+  "links": "PM Lesson Day 16 · Appendix B (postmortem template)",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 17,
+  "title": "Rewrite the RACI Jointly",
+  "part": "Part One — Taking Ownership",
+  "week": 3,
+  "isWeekReview": false,
+  "objective": "Re-document who is Responsible/Accountable/Consulted/Informed for the top-20 recurring tasks — with the client, line by line.",
+  "context": "Day Seventeen. Verbal agreements decay at the speed of staff turnover. Twelve lines changed; two arguments settled by evidence trail, not seniority.",
+  "steps": [
+   "List the 20 most common tasks in the workstream (password resets, ARM execution, PRD role execution, EAM review, SoD decisions, transport imports, UAR processing...).",
+   "For each, write the current de-facto behavior (ask both sides separately first — reality first, documents second).",
+   "Sit with the client counterparts and agree the SHOULD state: R (does it), A (answerable for it), C, I — with real names, never teams, in the A column.",
+   "Where the two sides disagree, resolve using the evidence trail (what does the audit history show?) rather than seniority.",
+   "Publish the RACI where new joiners cannot miss it (team channel + client onboarding pack).",
+   "Add the review rule: quarterly review, and after any staff change on either side.",
+   "Assign single-threaded ownership of every KPI-tree metric by name (same exercise, same meeting)."
+  ],
+  "verification": [
+   "20 tasks with R/A/C/I and names",
+   "Published in both channels",
+   "Quarterly review calendared",
+   "Every metric has a named owner"
+  ],
+  "qualityBar": [
+   "The A column contains people, never departments.",
+   "Disagreements resolved by evidence."
+  ],
+  "pitfalls": [
+   "RACI written by one side and emailed.",
+   "\"A = the team\" (the most expensive non-decision in support)."
+  ],
+  "links": "PM Lesson Day 17",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 18,
+  "title": "Audit the Knowledge Base",
+  "part": "Part One — Taking Ownership",
+  "week": 3,
+  "isWeekReview": false,
+  "objective": "Sample KB articles against the template; launch a bounded quality sprint; install freshness automation.",
+  "context": "Day Eighteen. Results: 11/20 complete, 6 missing prevention, 2 missing last-verified dates, 1 folklore. The fix is a sprint, not a campaign.",
+  "steps": [
+   "Sample 20 KB articles at random (not the newest — random, or you'll grade your own best work).",
+   "Grade each against the template: symptoms / environment / root cause / fix / prevention / owner / last-verified date.",
+   "Compute compliance percentages by missing element; publish the results to the team with the framing: \"this is our legacy teaching the next us.\"",
+   "Launch a two-week sprint: each engineer updates three articles, last-verified dates mandatory.",
+   "Ask the team to build one automated report: \"articles past verification date\" — monthly, emailed.",
+   "When the sprint closes, re-sample 20. Target: ≥95% template compliance.",
+   "Identify the top 10 articles by view count; earmark them as new-hire onboarding material."
+  ],
+  "verification": [
+   "20 sampled and graded",
+   "Sprint launched with per-person quotas",
+   "Stale-report automated",
+   "Re-sample ≥95%"
+  ],
+  "qualityBar": [
+   "Wrong-and-dated is acceptable (fixable); undated is not (unverifiable)."
+  ],
+  "pitfalls": [
+   "Open-ended \"we should improve the KB.\"",
+   "Counting articles instead of usefulness."
+  ],
+  "links": "PM Lesson Day 18 · → Course Vol.1 Lesson 8.1",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 19,
+  "title": "Hold the Performance Conversation (On Schedule)",
+  "part": "Part One — Taking Ownership",
+  "week": 3,
+  "isWeekReview": false,
+  "objective": "Deliver a structured performance plan: dated facts → written standard → gap → support → checkpoint with a defined bar.",
+  "context": "Day Nineteen. Weeks of observed drift in one consultant's tickets became one direct conversation — scheduled when the pattern was first seen, not when patience ran out.",
+  "steps": [
+   "Assemble the evidence file: dated ticket samples below the rubric, specific misses (no root cause, unconfirmed closures), pattern notes from 1:1s.",
+   "Write the standard down (the rubric) — the conversation cites a document, not your opinion.",
+   "Schedule the meeting; open with: \"This is a performance plan, and it's also a support plan. Here's how it works.\"",
+   "Present: facts (dates, ticket IDs) → standard → gap → then the support: paired reviews with the lead consultant twice a week, weekly 15-minute check-ins with you, thirty days.",
+   "Name the bar explicitly: \"sustained rubric compliance at the day-30 checkpoint.\"",
+   "Handle the external-causes pattern directly if it appears: \"The pattern I need to change isn't only in the tickets — it's the story told about the tickets.\"",
+   "Send the written plan same day: facts, standard, support, dates, checkpoint. No surprises from here.",
+   "Calender the checkpoint NOW (day 30). If it slips, you are re-teaching the team that drift is free."
+  ],
+  "verification": [
+   "Evidence file dated",
+   "Plan delivered with support attached",
+   "Written plan sent same day",
+   "Checkpoint calendared"
+  ],
+  "qualityBar": [
+   "Every claim in the room has a date and an ID.",
+   "The support offer is concrete (who, how often, for how long)."
+  ],
+  "pitfalls": [
+   "Having the conversation when patience runs out (that's termination posture, not coaching).",
+   "Vague bars (\"do better\") — unmeasurable bars produce unmeasurable improvements."
+  ],
+  "links": "PM Lesson Day 19 · Appendix B (performance plan skeleton)",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 20,
+  "title": "Handle a Control-Bypass Request With a Fast Alternative",
+  "part": "Part One — Taking Ownership",
+  "week": 3,
+  "isWeekReview": false,
+  "objective": "Deny a governance-violating request (standing firefighter access) while delivering a faster compliant alternative — pre-agreed with the risk owner.",
+  "context": "Day Twenty. A project VP requests standing FF access for a cutover. The answer is no-with-alternative: EAM fast-lane with 15-minute night approvals + pre-approved emergency changes.",
+  "steps": [
+   "Recognize the pattern: a real need (speed at night) wrapped in a wrong mechanism (standing emergency access).",
+   "Before responding, build the alternative WITH your technical lead and the client risk owner: scoped night role through normal workflow + named controllers on 15-minute phone duty for the window + pre-approved emergency changes.",
+   "Quantify the real problem (how many night blocks in the last quarter? root causes?) — attach the data.",
+   "Respond to the requester: empathy first sentence → policy citation (version and owner, not your opinion) → the data → the alternative, with names and times.",
+   "Loop the client Security Lead BEFORE sending on any VP-level thread.",
+   "Document the exchange in the ticket/decision log.",
+   "If the requester escalates above you, ensure the risk owner answers — pre-agreement beats rebuttal.",
+   "Two weeks later, send the follow-up metrics (response times, blocks resolved) to the original requester. Governance that returns with data earns the next hearing."
+  ],
+  "verification": [
+   "Alternative built with risk owner",
+   "Data attached",
+   "Response sent with empathy+policy+alternative",
+   "Decision logged"
+  ],
+  "qualityBar": [
+   "The \"no\" cites policy; the \"yes\" solves the actual need.",
+   "The risk owner speaks, not just you."
+  ],
+  "pitfalls": [
+   "Saying no without the alternative ready.",
+   "Defending the control alone, without the business owner."
+  ],
+  "links": "PM Lesson Day 20 · → Story Day 23 (the journal's \"professional no\")",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 21,
+  "title": "Week Three Review",
+  "part": "Part One — Taking Ownership",
+  "week": 3,
+  "isWeekReview": true,
+  "objective": "Close week three; verify quality/structure work is holding; schedule the month-end sequence.",
+  "context": "",
+  "steps": [
+   "Write the five weekly answers; audit deferrals with dates (the Lead's remaining: KB audit done, Dev's plan running, automation backlog scheduled for week 8).",
+   "Score week three: baseline report delivered? RACI rewritten? postmortem run? performance plan on schedule?",
+   "Map the remaining days of month one: commercial check, audit calendar, risk register, interviews, freeze planning, service review. Put each on the calendar NOW.",
+   "Name week four's one big thing: the month-1 service review with the client Security Lead.",
+   "Send the three-line manager status."
+  ],
+  "verification": [
+   "Five answers + audit",
+   "Month-end sequence calendared",
+   "Status sent"
+  ],
+  "qualityBar": [
+   "Month-end work is scheduled before it is urgent."
+  ],
+  "pitfalls": [
+   "Letting the service review \"happen\" instead of designing it."
+  ],
+  "links": "PM Lesson Day 21",
+  "signoff": "Self-certified"
+ },
+ {
+  "day": 22,
+  "title": "Run the Commercial Check",
+  "part": "Part One — Taking Ownership",
+  "week": 4,
+  "isWeekReview": false,
+  "objective": "Compare contract scope to delivered work; flag every delta; decide (bill / absorb / change-order) for each with your engagement manager.",
+  "context": "Day Twenty-Two. Three small out-of-scope items found; the client agreed a change order rather than losing them — goodwill converted to revenue.",
+  "steps": [
+   "Pull the contract/SOW scope statement. List its explicit boundaries.",
+   "List the last 90 days of work that arguably sits outside those boundaries (extra reports, new-system onboarding support, campaign surges).",
+   "For each delta, classify: billable change order / goodwill absorb / scope clarification needed.",
+   "Prepare the change-order proposal for the defensible items: scope, effort, price — framed as the client keeping the value, not paying for the past.",
+   "Review utilization and bench: flag investment time (e.g., knowledge-transfer, training) as INVESTMENT with expected return, never as waste or hiding.",
+   "Book the quarterly commercial checkpoint as recurring."
+  ],
+  "verification": [
+   "Scope vs. delivery delta list",
+   "Each delta classified in writing",
+   "Change order drafted (if any)",
+   "Commercial checkpoint recurring"
+  ],
+  "qualityBar": [
+   "Silent absorbed work becomes permanent free work — name every delta, even the ones you gift."
+  ],
+  "pitfalls": [
+   "Raising scope after the client \"got used to it.\"",
+   "Treating goodwill as worthless (it's a bank — deposit consciously)."
+  ],
+  "links": "PM Lesson Day 22",
+  "signoff": "Engagement Manager"
+ },
+ {
+  "day": 23,
+  "title": "Build the Audit Calendar Backwards",
+  "part": "Part One — Taking Ownership",
+  "week": 4,
+  "isWeekReview": false,
+  "objective": "Map all audit/fieldwork dates for the next two quarters; schedule evidence production backwards; collide-check against the operational calendar.",
+  "context": "Day Twenty-Three. External SOX fieldwork lands the same week as the UAR campaign. The fix: pre-shift evidence pulls to week 10 — decided in week 4, not in panic week.",
+  "steps": [
+   "Get the audit calendar from internal audit: fieldwork dates, walkthrough dates, PBC (provided-by-client) list deadlines.",
+   "List every evidence artifact the audits consume: ARM trails, UAR results, EAM logs + reviews, mitigating controls + evidence, change samples, deprovisioning proofs.",
+   "For each artifact: assign an export routine (report variant/query), an owner, and a production date counted BACKWARDS from fieldwork.",
+   "Collide-check the production dates against the operational calendar (campaigns, freezes, closes). Resolve collisions NOW (pre-shift or surge).",
+   "Mark ten transports/month as audit samples from the transport board log — the board becomes audit infrastructure.",
+   "Send internal audit one sentence: \"We intend to bore you.\" Then deliver on it."
+  ],
+  "verification": [
+   "Calendar mapped with dates",
+   "Every artifact has routine+owner+date",
+   "Collisions resolved in writing",
+   "Sample tagging rule live"
+  ],
+  "qualityBar": [
+   "By fieldwork week, every artifact is a file-copy away."
+  ],
+  "pitfalls": [
+   "Discovering the campaign/fieldwork collision in the collision week."
+  ],
+  "links": "PM Lesson Day 23",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 24,
+  "title": "Refresh the Delivery Risk Register",
+  "part": "Part One — Taking Ownership",
+  "week": 4,
+  "isWeekReview": false,
+  "objective": "Write the workstream's OWN risk register (distinct from the client's): owner, mitigation, trigger signal, review date per risk.",
+  "context": "Day Twenty-Four. Top risks: Sofia's single-point dependency, offshore attrition, project transports bypassing gates, recert peak load, audit evidence gaps in mitigating controls.",
+  "steps": [
+   "Open a register with columns: risk | probability | impact | mitigation (owner+date) | TRIGGER SIGNAL | review date.",
+   "Populate from your 1:1 matrix, on-call shadow findings, and stakeholder map — top 5-8 risks.",
+   "Write the trigger signal column carefully: a named, observable event that means \"escalate now\" (e.g., \"resignation rumor re: key person = trigger fires same day\").",
+   "Assign review dates: monthly for high, quarterly for medium.",
+   "Review the register with your manager monthly; show the delivery-relevant rows to the client Security Lead.",
+   "After every major event (incident, audit finding, near-miss), ask: \"which register row predicted this?\" Update accordingly."
+  ],
+  "verification": [
+   "5–8 risks with full columns",
+   "Every risk has a trigger signal",
+   "Monthly review calendared",
+   "Client-visible rows agreed with Security Lead"
+  ],
+  "qualityBar": [
+   "The trigger column is what separates a living register from theater — write signals you could observe on a Tuesday."
+  ],
+  "pitfalls": [
+   "Risks without owners or dates (a worry list, not a register).",
+   "Confusing the client's business risk register with your delivery risk register."
+  ],
+  "links": "PM Lesson Day 24 · Appendix B (risk register template)",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 25,
+  "title": "Run a Senior Hiring Loop",
+  "part": "Part One — Taking Ownership",
+  "week": 4,
+  "isWeekReview": false,
+  "objective": "Run an interview loop for a senior seat: technical bar owned by your lead consultant, scenario bar by you, values bar by both; hire for honesty about gaps.",
+  "context": "Day Twenty-Five. Offer made to a GRC consultant strong on EAM governance, weak on Fiori, honest about both. A junior observed every interview.",
+  "steps": [
+   "Split the loop in writing: technical deep-dive (lead consultant owns the bar), scenario/judgment (you), values (both).",
+   "Build one scenario question that tests judgment, not trivia: \"Walk me through a P1 where the fix breaks segregation of duties — what's your sequence?\" Grade the SEQUENCE, not the domain knowledge.",
+   "In every interview, ask one question about a former employer's mistake. Grade the generosity and accuracy of the answer — it predicts everything.",
+   "Prefer \"here's what I'm weak at\" over claimed omniscience — gaps are trainable; bluffs become incidents.",
+   "Have a junior observe all interviews as training (the cheapest senior-development there is).",
+   "Debrief within 24 hours: written scores, explicit bar decision, no \"leaning yes\" drift across days.",
+   "Send every rejected candidate a humane, specific decline — the market is small and memory is long."
+  ],
+  "verification": [
+   "Loop split documented",
+   "Scenario question graded on sequence",
+   "Values probe in every round",
+   "Junior observed",
+   "24h debrief held"
+  ],
+  "qualityBar": [
+   "The hire's stated gaps map to a training plan, not a shrug."
+  ],
+  "pitfalls": [
+   "PMs grading technical depth (grade structure of thinking instead).",
+   "Slow debriefs that lose candidates."
+  ],
+  "links": "PM Lesson Day 25",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 26,
+  "title": "Run Freeze Week Like a Product Launch",
+  "part": "Part One — Taking Ownership",
+  "week": 4,
+  "isWeekReview": false,
+  "objective": "Execute the change freeze: comms early, backlog staged for \"day one after,\" emergency path drilled with named approvers.",
+  "context": "Day Twenty-Six. Freeze = comms + staged backlog + drilled emergency path. The plants should never notice it.",
+  "steps": [
+   "Send freeze comms at least 3 business days before start: what freezes, what qualifies as emergency (broken NOW or legal risk — \"want it sooner\" is not), who approves, expected queue behavior.",
+   "Stage the post-freeze backlog: every approved change UAT'd and transport-ready BEFORE freeze ends. Measure \"ready on day one\" as a metric.",
+   "Dry-run the emergency path with the client change manager and your command approver: declare → fix in DEV → regression scope → written UAT → emergency change record → two approvals → import → phone verification. Time the drill; target under an hour.",
+   "Enforce the freeze including on project teams — the answer to pressure is the post-freeze date, politely, in writing.",
+   "Monitor daily during freeze: queue health, any emergency changes (each gets the full documented dance, no shortcuts \"because it's urgent\").",
+   "After close, import the staged backlog on day one and report \"ready on day one\" compliance."
+  ],
+  "verification": [
+   "Comms sent ≥3 days prior",
+   "Backlog staged with UAT evidence",
+   "Emergency path drilled",
+   "Zero unauthorized freeze breaks"
+  ],
+  "qualityBar": [
+   "An emergency change during freeze is as fully documented as a normal one — urgency excuses nothing in the record."
+  ],
+  "pitfalls": [
+   "Freeze with no drilled exception path (the first emergency becomes improvisation)."
+  ],
+  "links": "PM Lesson Day 26 · → Story Tutorial Day 14",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 27,
+  "title": "Model the Boundary",
+  "part": "Part One — Taking Ownership",
+  "week": 4,
+  "isWeekReview": false,
+  "objective": "Demonstrate sustainable leadership: delegate the weekend, verify once, log off.",
+  "context": "Day Twenty-Seven (Saturday). If the leader works Saturdays, the team learns Saturdays are worked.",
+  "steps": [
+   "Do NOT open the queue on your day off. One check of the bridge channel at a set time is the maximum.",
+   "Read one forward-looking item (release notes / a course module) — leaders should know what's coming before it breaks things.",
+   "Log off. Do not send \"just checking in\" messages — they reset the team's boundary expectations.",
+   "If you catch yourself working, write down what pulled you in: it's either a real delegation gap (fix it Monday) or anxiety (train it away)."
+  ],
+  "verification": [
+   "Zero queue touches beyond the one check",
+   "One learning item read"
+  ],
+  "qualityBar": [
+   "The team sees a leader who trusts the machine."
+  ],
+  "pitfalls": [
+   "\"Just a quick look\" — in support cultures that's an on-call policy rewrite."
+  ],
+  "links": "PM Lesson Day 27",
+  "signoff": "Self-certified"
+ },
+ {
+  "day": 28,
+  "title": "Week Four Review",
+  "part": "Part One — Taking Ownership",
+  "week": 4,
+  "isWeekReview": true,
+  "objective": "Measure month one by autonomy achieved: which meetings now run without you in the chair.",
+  "context": "Day Twenty-Eight (Sunday). The milestone of month one is a machine that runs at 80% without you.",
+  "steps": [
+   "Write the five weekly answers; deferral audit.",
+   "Score month one against the takeover checklist (Appendix A, weeks 1–4): every item done or scheduled.",
+   "Count the meetings that now run correctly without you: standups, transport board, triage. Each is a unit of leadership capacity freed.",
+   "Identify what still requires YOU specifically — that list is month two's delegation target.",
+   "Name the one big thing for the final week of month one: the service review."
+  ],
+  "verification": [
+   "Checklist scored",
+   "Autonomy count written",
+   "Delegation targets listed"
+  ],
+  "qualityBar": [
+   "\"Runs without me\" is evidenced (it happened), not assumed."
+  ],
+  "pitfalls": [
+   "Measuring month one by tasks completed instead of autonomy achieved."
+  ],
+  "links": "PM Lesson Day 28",
+  "signoff": "Self-certified"
+ },
+ {
+  "day": 29,
+  "title": "Run the Month-1 Service Review",
+  "part": "Part One — Taking Ownership",
+  "week": 5,
+  "isWeekReview": false,
+  "objective": "Deliver the monthly review to the client Security Lead: numbers, risks, asks — 25 minutes, three slides, ending with the standing feedback question.",
+  "context": "Day Twenty-Nine. All green or amber-with-owners; two asks granted; one new request received (train plant controllers on EAM).",
+  "steps": [
+   "Build three slides only: NUMBERS (KPI tree, RAG, amber items with owner+action), RISKS (delivery register, client-relevant rows, honest about mitigation progress), ASKS (maximum three, specific, decision-ready).",
+   "For each ask, draft the decision you want and the fallback you'll accept.",
+   "Prepare one \"problem they haven't asked about\" — a risk with a plan and a price, offered proactively.",
+   "End with the standing question: \"What would make next month's review more useful to you?\" Record the answer as a permanent agenda item.",
+   "Present in 25 minutes; park side-quests in a parking lot with owners.",
+   "Send the deck the same day with decisions minuted."
+  ],
+  "verification": [
+   "3 slides, ≤12 metrics",
+   "Asks specific with fallbacks",
+   "Standing question asked",
+   "Minutes sent same day"
+  ],
+  "qualityBar": [
+   "Every number self-explains for a reader who wasn't in the room (the forward test)."
+  ],
+  "pitfalls": [
+   "Methodology slides.",
+   "More than three asks (asks dilute)."
+  ],
+  "links": "PM Lesson Day 29 · Appendix B (service review skeleton)",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 30,
+  "title": "Write the Month-1 Report and Open the Succession Ledger",
+  "part": "Part One — Taking Ownership",
+  "week": 5,
+  "isWeekReview": false,
+  "objective": "Deliver the month-1 report upward; OPEN THE SUCCESSION LEDGER — a running handover document that grows until Day 90.",
+  "context": "Day Thirty. Priya's coaching: write for the forwarder, not the room. The ledger is the difference between a 90-day handover and a scramble.",
+  "steps": [
+   "Write the month-1 report on one page: baselines → deltas → structural fixes → commercial moves → people items → month-2 priorities. Send to your manager.",
+   "Create the succession ledger document with its nine sections: meetings / stakeholders / escalations / metrics / calendar-of-controls / risks / rosters / playbooks / failure-modes.",
+   "Deposit today's entries: every recurring meeting (purpose, agenda, owner, frequency), the stakeholder map with preferences, the escalation ladder.",
+   "Add the failure-modes section STARTER: every mistake made this month and its lesson — yours first, by name and date.",
+   "Set a rule: ledger gets a deposit every week (Sundays), not a scramble at the end.",
+   "Tell your manager the ledger exists and its purpose — transparency about succession is a retention argument, not a threat."
+  ],
+  "verification": [
+   "Report sent",
+   "Ledger created, 9 sections",
+   "Weekly deposit rule set",
+   "Failure modes started (leader's own first)"
+  ],
+  "qualityBar": [
+   "The ledger assumes your successor is smart but has NO memory of your context."
+  ],
+  "pitfalls": [
+   "\"I'll write the handover at the end\" (memory is a terrible archive).",
+   "Hiding the ledger's existence (it reads as exit-planning)."
+  ],
+  "links": "PM Lesson Day 30",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 31,
+  "title": "Install Meeting Minutes (the Audit Upgrade)",
+  "part": "Part Two — Running the Machine",
+  "week": 5,
+  "isWeekReview": false,
+  "objective": "Convert verbal governance into lightweight records: three-line standup minutes, one-page board logs, weekly review entries — decisions/owners/dates.",
+  "context": "Day Thirty-One. Internal audit's opening line: \"I know your team is good — I don't know if the LEADERSHIP layer holds.\" Verbal governance doesn't exist to an auditor.",
+  "steps": [
+   "Write the minutes standard: every governance meeting produces 3–5 lines — decisions made, owners, dates. Nothing more.",
+   "Start with standups: designate a rotating scribe; decisions line only (no attendance theater).",
+   "Log every transport board session (you started this on Day 9 — now formalize).",
+   "File minutes in one searchable place, named by date.",
+   "Test: could an auditor reconstruct \"who decided what, when\" for any recurring meeting from the files alone? Fix gaps.",
+   "Announce the change as audit-season hygiene, not surveillance — the team should experience it as protection."
+  ],
+  "verification": [
+   "Minutes standard written",
+   "Standup scribe rotation live",
+   "Board logs filed",
+   "Reconstruction test passed"
+  ],
+  "qualityBar": [
+   "Minutes record DECISIONS, not conversation."
+  ],
+  "pitfalls": [
+   "Minute-writing that becomes stenography (nobody reads it, so nobody writes it)."
+  ],
+  "links": "PM Lesson Day 31",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 32,
+  "title": "Industrialize the Evidence Machine",
+  "part": "Part Two — Running the Machine",
+  "week": 5,
+  "isWeekReview": false,
+  "objective": "Give every audit evidence category an export routine, owner, and refresh cadence — dual-purpose reports (yours first, auditors second).",
+  "context": "Day Thirty-Two. Ten evidence categories; two missing reports built in one day (mitigating-control effectiveness with evidence-age flags; FF log review timeliness). \"We intend to bore you.\"",
+  "steps": [
+   "List every evidence category your audits consume (from the Day-23 calendar).",
+   "For each: define the export (report variant/query/script), name an owner, set a refresh cadence (monthly/quarterly).",
+   "Build the two gaps as scheduled jobs with auto-email — and add yourself as a recipient so the report serves YOU monthly (dual-purpose).",
+   "Create the manifest template: artifact name, date produced, source system, producer, hash/extract reference.",
+   "Test one full production run of every routine; time it. All combined must be under one day of effort.",
+   "Store everything in the evidence folder with dated structure — fieldwork week becomes a copy exercise."
+  ],
+  "verification": [
+   "All categories have routine+owner+cadence",
+   "Gap reports automated",
+   "One full test run timed",
+   "Manifest template adopted"
+  ],
+  "qualityBar": [
+   "Every report lands in your own inbox too — evidence you never use yourself will decay."
+  ],
+  "pitfalls": [
+   "Evidence built ONLY for auditors (decays, and auditors sense it)."
+  ],
+  "links": "PM Lesson Day 32",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 33,
+  "title": "Audit the Mitigating Controls (the Living-Dead Test)",
+  "part": "Part Two — Running the Machine",
+  "week": 5,
+  "isWeekReview": false,
+  "objective": "Sample accepted-risk mitigating controls for liveness: owner active, evidence on time, expiry future. Kill the zombies.",
+  "context": "Day Thirty-Three. Found two dead executors and one zombie (expired 8 months, still flagged \"mitigated\"). The client remediated the zombie on the spot.",
+  "steps": [
+   "Pull the list of all open mitigations behind SoD violations.",
+   "Sample 12 (or all, if fewer). For each, verify: named owner still in role? evidence logged on schedule? expiry date in the future?",
+   "For dead executors: reassign in the tool same day, backfill evidence labeled RETROSPECTIVE (never fake a date), note the backup-executor gap.",
+   "For expired controls: re-present the violation to the risk owner for a REAL decision (remediate or re-mitigate) — do not silently extend.",
+   "Confirm the freshness report (Day 32) now auto-flags: owner changed, evidence >45 days, expiry <60 days.",
+   "Add a quarterly sample to your calendar even with automation — automation finds staleness; sampling finds fakeness."
+  ],
+  "verification": [
+   "12 sampled with three checks each",
+   "Reassignments done same day",
+   "Zombie violations re-decided",
+   "Freshness flags automated"
+  ],
+  "qualityBar": [
+   "Zero expired controls remain \"mitigated\" by the end of the day."
+  ],
+  "pitfalls": [
+   "Accepting \"control exists\" as \"control works.\"",
+   "Extending expiries without owner sign-off."
+  ],
+  "links": "PM Lesson Day 33 · → Course Vol.1 Module 5.2",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 34,
+  "title": "Rehearse the Auditor Walkthrough",
+  "part": "Part Two — Running the Machine",
+  "week": 5,
+  "isWeekReview": false,
+  "objective": "Run your own team through the audit walkthrough before the auditors do: trace one request end-to-end, demo the EAM drill, present one full change evidence chain. Fix findings as management actions.",
+  "context": "Day Thirty-Four. One gap found in rehearsal: an approval comment of \"ok\" — approval without substance. Fixed (comment becomes mandatory) BEFORE it was a finding.",
+  "steps": [
+   "Script three walkthrough stations: (a) one real access request traced from HR trigger to provisioning log; (b) EAM drill closing all four legs; (c) one sampled transport's full evidence chain.",
+   "Assign presenters — include a junior (audits are career stages disguised as inspections).",
+   "Run the walkthrough with internal audit's liaison or your manager playing auditor.",
+   "Log every gap found as a MANAGEMENT ACTION (self-identified category) with owner+date.",
+   "Fix what can be fixed before fieldwork; communicate the fix with the gap, in writing.",
+   "Debrief presenters with one praise / one correction each."
+  ],
+  "verification": [
+   "3 stations scripted and run",
+   "All gaps logged as management actions",
+   "Fixes shipped pre-fieldwork",
+   "Presenters debriefed"
+  ],
+  "qualityBar": [
+   "The goal is a boring walkthrough — discoveries made here, not there."
+  ],
+  "pitfalls": [
+   "Rehearsing only the presenters, not the PROCESS (the process fails, the presenter panics)."
+  ],
+  "links": "PM Lesson Day 34",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 35,
+  "title": "Execute the Finding-Response Protocol",
+  "part": "Part Two — Running the Machine",
+  "week": 5,
+  "isWeekReview": false,
+  "objective": "Respond to the first audit finding with the fixed protocol: own the fact, evidence the blast radius, remediate with automation, propose the closure test yourself.",
+  "context": "Day Thirty-Five. Finding: three EAM log reviews at 30–40 hours (target 24). No out-of-scope actions — a timeliness lapse.",
+  "steps": [
+   "Read the draft finding and separate FACT from tone. Respond to facts only; never argue adjectives.",
+   "Evidence the blast radius: pull the three sessions' logs, confirm all actions in-scope, state it in one sentence.",
+   "Remediate with MECHANISM, not promises: controller rota + backup reviewer + automated aging alert paging on-call at hour 25.",
+   "Propose the finding's closure test yourself: \"re-review in 60 days, zero late reviews\" — with the date calendared.",
+   "Send the response through internal audit's preferred channel; copy your manager and the client Security Lead.",
+   "Log the finding + response in the failure-modes ledger with the lesson."
+  ],
+  "verification": [
+   "Fact/tones separated",
+   "Blast-radius sentence written",
+   "Mechanism shipped",
+   "Closure test proposed with date"
+  ],
+  "qualityBar": [
+   "Your remediation is verifiable by a report, not a promise."
+  ],
+  "pitfalls": [
+   "Responding to the finding's wording instead of its fact.",
+   "\"We'll be more careful\" as a remediation."
+  ],
+  "links": "PM Lesson Day 35 · Appendix B (finding-response template)",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 36,
+  "title": "Verify the Remediation to \"Done\"",
+  "part": "Part Two — Running the Machine",
+  "week": 5,
+  "isWeekReview": false,
+  "objective": "Prove a remediation is complete: simulated failure test fires the new control; evidence filed; closure date scheduled.",
+  "context": "Day Thirty-Six. The late-review alert was simulated in QAS — page fired at hour 25. Done = passing verification test, scheduled and owned.",
+  "steps": [
+   "Define the verification test BEFORE running it: what event, what expected system response, what evidence.",
+   "Trigger a drill of the new control (synthetic late review in the test environment).",
+   "Confirm the alert fired, to the right people, within the threshold.",
+   "File the evidence (screenshots + timestamps) in the finding record.",
+   "Schedule the formal closure review (60 days out) with owner = you.",
+   "Apply the standard everywhere: no fix is closed without a passing test and a calendar entry."
+  ],
+  "verification": [
+   "Test defined before run",
+   "Alert fired to right people",
+   "Evidence filed",
+   "Closure review calendared"
+  ],
+  "qualityBar": [
+   "Fixes without closure tests reopen at the next audit like unpaid bills."
+  ],
+  "pitfalls": [
+   "\"The fix is deployed\" treated as \"the fix works.\""
+  ],
+  "links": "PM Lesson Day 36",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 37,
+  "title": "Week Five Review",
+  "part": "Part Two — Running the Machine",
+  "week": 5,
+  "isWeekReview": true,
+  "objective": "Confirm audit season is logistics, not drama; stage week six.",
+  "context": "",
+  "steps": [
+   "Write the five weekly answers; deferral audit.",
+   "Score the evidence machine: all routines tested? walkthrough rehearsed? finding #1 closing?",
+   "Name week six's one big thing: the quarter-close P1 drill with the client's incident manager.",
+   "Send the manager status."
+  ],
+  "verification": [
+   "Five answers + audit",
+   "Evidence machine scored",
+   "Status sent"
+  ],
+  "qualityBar": [
+   "If audit feels like drama at day 37, the machine isn't built — go back to Day 32."
+  ],
+  "pitfalls": [
+   "Treating calm weeks as permission to skip reviews."
+  ],
+  "links": "PM Lesson Day 37",
+  "signoff": "Self-certified"
+ },
+ {
+  "day": 38,
+  "title": "Command the P1 Drill (Full Bridge)",
+  "part": "Part Two — Running the Machine",
+  "week": 6,
+  "isWeekReview": false,
+  "objective": "Run a full simulated plant-down P1 during close week: declare, assign, facts-only discipline, timed checkpoints, pre-agreed downgrade criteria. Deliverable: the gaps nobody owned.",
+  "context": "Day Thirty-Eight. Simulated Atlanta plant-down, 2 p.m. drill. Sequence ran in five steps; fix: profile regeneration failure; verified by phone in 23 minutes. Gap found: nobody owned business comms.",
+  "steps": [
+   "Agree the drill scope with your manager and (secretly) the lead consultant — participants should treat it as real.",
+   "On inject: declare and classify within 2 minutes (P1, bridge open, channel named).",
+   "Assign owners immediately: application team on error analysis, lead consultant on access angle, client admin on plant communication.",
+   "Enforce bridge discipline: facts and owners only; theories go to a side channel.",
+   "Run 10-minute checkpoints: status or escalate — no silent drift.",
+   "Agree downgrade criteria IN ADVANCE (plant confirms posting resumes = down to P2).",
+   "Verify the fix WITH THE AFFECTED USER by phone before declaring resolution.",
+   "Debrief same day: timeline, gaps, corrective actions with owners. The deliverable of every drill is a named gap.",
+   "Update the bridge card with new roles (the Lead added \"comms lead\")."
+  ],
+  "verification": [
+   "Declared <2 min",
+   "Owners named for all angles",
+   "Checkpoints held",
+   "Phone verification before resolution",
+   "Same-day debrief with fixes"
+  ],
+  "qualityBar": [
+   "Drills test the parts nobody owned — if the drill found nothing, you drilled the process, not the organization."
+  ],
+  "pitfalls": [
+   "Pausing the drill to explain it's a drill.",
+   "Declaring success at \"fix deployed.\""
+  ],
+  "links": "PM Lesson Day 38 · Appendix B (bridge card)",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 39,
+  "title": "Volunteer Your Own Gap in the Postmortem",
+  "part": "Part Two — Running the Machine",
+  "week": 6,
+  "isWeekReview": false,
+  "objective": "In the post-incident review, name your OWN process contribution first — leaders volunteer their gaps before anyone else's.",
+  "context": "Day Thirty-Nine. The transport board the Lead built checked WHAT but not generation-health — the drill's double-fault passed his gate. He named it in front of the team.",
+  "steps": [
+   "Open the postmortem by naming your own contribution to the gap, specifically (\"I built the gate too narrow — the board checks transports, not generation health\").",
+   "Attach your corrective action with owner (you) and date (today).",
+   "Only then walk the team's items — same standard, same tone.",
+   "Watch the room: the team's willingness to name gaps next quarter is purchased TODAY.",
+   "Log it in the failure-modes ledger, first person."
+  ],
+  "verification": [
+   "Leader's gap named first",
+   "Fix with owner=you, date=today",
+   "Team gaps handled at same standard"
+  ],
+  "qualityBar": [
+   "What the leader signs their name to teaches the team what is safe to admit."
+  ],
+  "pitfalls": [
+   "Letting a subordinate absorb your process gap (you buy silence with someone else's name)."
+  ],
+  "links": "PM Lesson Day 39",
+  "signoff": "Self-certified"
+ },
+ {
+  "day": 40,
+  "title": "Manage the Vendor Escalation",
+  "part": "Part Two — Running the Machine",
+  "week": 6,
+  "isWeekReview": false,
+  "objective": "Run a vendor (SAP) escalation like a claim: refreshed evidence, honest impact restatement, written commitments, parallel workaround, calendared dates.",
+  "context": "Day Forty. A Fiori kernel regression fix slipped a support package. Business impact honestly upgraded (workaround now hits quarter-close reporting). Fix commitment obtained in writing: note-level correction in 2 weeks, SP in 5.",
+  "steps": [
+   "Re-validate the escalation homework still holds (repro steps, traces) — refresh anything stale.",
+   "Restate business impact honestly and newly (what changed since the incident opened?), with documentation.",
+   "Request a dated commitment in writing (correction note date, SP date).",
+   "Run the parallel internal track: workaround documented, business protected regardless of vendor speed.",
+   "Calendar EVERY promised date with a weekly ping owner named.",
+   "Draft the post-fix verification plan now (repro steps → expected pass → close)."
+  ],
+  "verification": [
+   "Evidence refreshed",
+   "Impact restated honestly in writing",
+   "Commitments dated",
+   "Workaround protecting business",
+   "Weekly ping calendared"
+  ],
+  "qualityBar": [
+   "The vendor's queue contains whoever shouts with the best FILE — dates, quotes, screenshots."
+  ],
+  "pitfalls": [
+   "Letting vendor incidents die of neglect (they die of neglect, not resolution)."
+  ],
+  "links": "PM Lesson Day 40 · → Story Tutorial Day 17",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 41,
+  "title": "Absorb a Client Escalation (the Deflection-Proof Response)",
+  "part": "Part Two — Running the Machine",
+  "week": 6,
+  "isWeekReview": false,
+  "objective": "Handle an escalation aimed at you: verify the timeline first, respond through your stakeholder, convert the complainant into a process user.",
+  "context": "Day Forty-One. A VP escalated \"your gates delayed my cutover\" to the CIO. Facts: he skipped the Monday pre-review, submitted Wednesday, released Thursday — zero business days lost.",
+  "steps": [
+   "On any escalation, FIRST reconstruct the timeline from records (invites, submission timestamps, release logs) before composing a single sentence.",
+   "If the timeline exonerates the process, resist the urge to say so bluntly — draft the response WITH your client stakeholder (the Security Lead), never around them.",
+   "Have the stakeholder deliver the response in their voice; attach the timeline as evidence, not accusation.",
+   "Add the disarming move: a FASTER lane for the complainant (named reviewer, pre-review slot, minutes not days).",
+   "Log the escalation + resolution in the decision log.",
+   "Follow up in two weeks with the lane's performance data — convert complainants into witnesses."
+  ],
+  "verification": [
+   "Timeline reconstructed from records",
+   "Response drafted with stakeholder",
+   "Stakeholder delivered response",
+   "Faster lane offered and logged"
+  ],
+  "qualityBar": [
+   "Defend gates by making them fast, not by making them famous."
+  ],
+  "pitfalls": [
+   "Winning the argument and losing the relationship (you'll need them at budget season)."
+  ],
+  "links": "PM Lesson Day 41",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 42,
+  "title": "Publish the Severity Matrix in Business Language",
+  "part": "Part Two — Running the Machine",
+  "week": 6,
+  "isWeekReview": false,
+  "objective": "Kill priority arguments by publishing the severity matrix in the business's pain vocabulary, endorsed publicly by the business owner, with real internal examples per level.",
+  "context": "Day Forty-Two. Matrix with examples: P1 \"plant or close is stopped\" (Denver), P2 \"department impaired\" (Reno), P3 \"one person, workaround exists\", P4 \"requests\". Endorsed by the Security Lead in her weekly. Escalation volume dropped within a week.",
+  "steps": [
+   "Write the four levels in business pain language — never technical definitions (\"infrastructure degradation\" means nothing to a plant).",
+   "Attach ONE real past incident per level, named and dated (with permission).",
+   "Add response commitments per level (15 min / 1 hr / 4 hrs / 3 days) and what each triggers (bridge for P1, etc.).",
+   "Get the BUSINESS owner to present it in their forum and endorse it publicly — their voice makes it policy; yours makes it \"vendor process.\"",
+   "Distribute to: project leads, plant contacts, bridge channel, onboarding pack.",
+   "Revisit quarterly; retire examples older than a year."
+  ],
+  "verification": [
+   "4 levels in pain language",
+   "Real example per level",
+   "Business owner presented it",
+   "Distribution complete"
+  ],
+  "qualityBar": [
+   "One week later, arguments about priority should measurably drop — if not, the examples don't match the readers."
+  ],
+  "pitfalls": [
+   "Publishing it as an IT document to business readers."
+  ],
+  "links": "PM Lesson Day 42",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 43,
+  "title": "Schedule the Residue Care",
+  "part": "Part Two — Running the Machine",
+  "week": 6,
+  "isWeekReview": false,
+  "objective": "After any heavy week (incident, escalation, drill), do the human cleanup: acknowledgment, one specific strength each, one \"what do you need?\", visible roster/deadline adjustments.",
+  "context": "Day Forty-Three. Three calls after the incident week: Jordan (shaken by first hostile call), Arjun (two overnight bridges), Chloe (carrying extra load).",
+  "steps": [
+   "List everyone who absorbed heat, lost sleep, or carried extra during the heavy period.",
+   "For each, one short call or message: acknowledgment (specific), one named strength, \"what do you need next week?\"",
+   "Make at least one VISIBLE adjustment: comp time, lighter triage week, moved deadline — investments get schedule, not sympathy.",
+   "Watch the two quiet failure modes: the shaken (needs confidence rebuilt) and the overloaded (needs load visibly reduced). Both look \"fine\" until they don't.",
+   "Note who thrived under pressure — that's your surge roster for next time."
+  ],
+  "verification": [
+   "Everyone who absorbed heat contacted",
+   "≥1 visible adjustment made",
+   "Thrived-under-pressure list updated"
+  ],
+  "qualityBar": [
+   "Residue care is scheduled like the incident response was — same seriousness."
+  ],
+  "pitfalls": [
+   "Treating recovery as the team's private problem."
+  ],
+  "links": "PM Lesson Day 43",
+  "signoff": "Self-certified"
+ },
+ {
+  "day": 44,
+  "title": "Week Six Review",
+  "part": "Part Two — Running the Machine",
+  "week": 6,
+  "isWeekReview": true,
+  "objective": "",
+  "context": "",
+  "steps": [
+   "Write the five weekly answers; deferral audit.",
+   "Score: two bridges survived? escalation defused? severity matrix landed? residue managed?",
+   "Alternate machine weeks and people weeks deliberately — week 7 is a PEOPLE week. Calendar it as such.",
+   "Name the one big thing (the Lead's: mid-cycle reviews for all six).",
+   "Send the manager status."
+  ],
+  "verification": [
+   "Five answers + audit",
+   "Machine/people cadence planned",
+   "Status sent"
+  ],
+  "qualityBar": [
+   "Workstreams that only tune process end up with a perfect machine nobody wants to run."
+  ],
+  "pitfalls": [],
+  "links": "PM Lesson Day 44",
+  "signoff": "Self-certified"
+ },
+ {
+  "day": 45,
+  "title": "Run the Mid-Cycle Two-Question Reviews",
+  "part": "Part Two — Running the Machine",
+  "week": 7,
+  "isWeekReview": false,
+  "objective": "Hold short mid-cycle reviews with everyone: \"What do you want to be doing in 12 months?\" and \"What's in the way?\" — then convert answers into calendar, not compliments.",
+  "context": "Day Forty-Five. The 12-month wants collected became the succession map. Every answer got a concrete step: chair a slot, formalize a title, book a course.",
+  "steps": [
+   "Schedule 30 minutes per person within the people week.",
+   "Ask exactly two questions; write the answers verbatim.",
+   "For each person, define ONE concrete step toward the 12-month want: a delegated forum (chair the design slot), a client-facing rep, a formalization request, a course booking.",
+   "For blockers (\"what's in the way\"), fix what you can this week; name what you can't fix and say when you'll revisit.",
+   "Compile the 12-month wants into a private succession map: who covers whom if anyone leaves tomorrow.",
+   "Re-run this exact exercise every six months, in writing."
+  ],
+  "verification": [
+   "All reviews held, answers verbatim",
+   "One concrete step per person calendared",
+   "Succession map drafted",
+   "Six-month rerun calendared"
+  ],
+  "qualityBar": [
+   "Nobody is surprised by their own career — if they are, you skipped the cheapest retention work that exists."
+  ],
+  "pitfalls": [
+   "Complimenting ambitions without calendar.",
+   "Promising roles you don't control (book the conversation with who does)."
+  ],
+  "links": "PM Lesson Day 45",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 46,
+  "title": "Close the Performance Plan at Its Checkpoint",
+  "part": "Part Two — Running the Machine",
+  "week": 7,
+  "isWeekReview": false,
+  "objective": "Run the day-30 verdict on the performance plan: evidence first, verdict second, close visibly.",
+  "context": "Day Forty-Six. Verdict: plan closed successfully — two weeks of 100% rubric compliance, verification calls done, KB tags complete, and the deeper change: 1:1 answers now include sentences starting with \"I.\"",
+  "steps": [
+   "Pull the last two weeks' ticket samples BEFORE the meeting; grade against the rubric yourself.",
+   "Open the meeting with the evidence, not the verdict (\"here's the work\" → \"here's the decision\").",
+   "Name the deeper change explicitly when it exists (ownership of causation, not just mechanics).",
+   "Deliver the verdict: plan closed, next step defined (e.g., on-call track restarted, six-week checkpoint).",
+   "Communicate the outcome to the team at the appropriate level of detail — they watched a colleague get honesty plus support plus a clock; let them see the landing.",
+   "Schedule the follow-up checkpoint and log the whole arc in the failure-modes ledger."
+  ],
+  "verification": [
+   "Evidence pulled and graded",
+   "Verdict delivered with evidence first",
+   "Team informed appropriately",
+   "Follow-up calendared"
+  ],
+  "qualityBar": [
+   "The team's takeaway: drift has a price, support has a shape, and the process is fair."
+  ],
+  "pitfalls": [
+   "Closing the plan privately (the culture lesson is the point).",
+   "No follow-up checkpoint (relapse arrives silently)."
+  ],
+  "links": "PM Lesson Day 46",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 47,
+  "title": "Advance the Junior: Second-Chair Before First-Chair",
+  "part": "Part Two — Running the Machine",
+  "week": 7,
+  "isWeekReview": false,
+  "objective": "Move a junior from shadow to second-chair on a real ticket; debrief with one praise / one correction.",
+  "context": "Day Forty-Seven. Jordan ran a real P3 with Chloe coaching, Lead observing. He asked for a hint at minute 18 — correctly.",
+  "steps": [
+   "Select a live, low-risk ticket (P3) for the junior's second-chair.",
+   "Assign a coach (peer) to be reachable but silent unless breakage is imminent.",
+   "Instruct the junior: state your hypothesis BEFORE each action; say \"I need a hint\" freely — asking at minute 20 is senior behavior.",
+   "Require the user-verification step by phone and the full ticket documentation.",
+   "Debrief within the hour: one SPECIFIC praise (a decision, not \"good job\"), ONE correction.",
+   "Hand over the next rung: the reading list, the laminated card, the next shadow assignment."
+  ],
+  "verification": [
+   "Real ticket, coach assigned",
+   "Hypothesis-before-action observed",
+   "Phone verification done",
+   "Debrief with 1 praise / 1 correction"
+  ],
+  "qualityBar": [
+   "Growth paths are legible: the junior can see the staircase, not a wall."
+  ],
+  "pitfalls": [
+   "Throwing juniors into first-chair before second-chair.",
+   "Debriefs with five corrections (they evaporate)."
+  ],
+  "links": "PM Lesson Day 47 · → Story Tutorial Day 28",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 48,
+  "title": "Verify the Key-Person Mitigation",
+  "part": "Part Two — Running the Machine",
+  "week": 7,
+  "isWeekReview": false,
+  "objective": "Close a key-person risk with DEMONSTRATED solo capability by the backup, plus a maintenance cadence — then re-point the freed expert upward.",
+  "context": "Day Forty-Eight. Chloe handled a full Fiori P2 solo after six weeks of shadowing; maintenance clause: two incidents/month indefinitely. Sofia's freed capacity moved to stretch work.",
+  "steps": [
+   "Schedule the backup's SOLO run on a real incident (specialist observes, takes notes only).",
+   "Grade the solo run against the domain's method rubric (e.g., four-gate walk).",
+   "Declare the risk mitigated ONLY after the solo success — not after the training plan completes.",
+   "Install maintenance: a standing cadence (e.g., two incidents/month) — skills decay without reps.",
+   "Update the risk register with the maintenance clause and a re-verification date.",
+   "Re-point the expert's freed capacity upward (stretch work, course authorship, design authority) — the dividend of de-risking is better work, not just safety."
+  ],
+  "verification": [
+   "Solo run graded and passed",
+   "Maintenance cadence scheduled",
+   "Register updated",
+   "Expert's new capacity assigned"
+  ],
+  "qualityBar": [
+   "\"Trained\" ≠ \"ready.\" Ready = demonstrated solo performance."
+  ],
+  "pitfalls": [
+   "Declaring mitigation at training-completion instead of capability-demonstration."
+  ],
+  "links": "PM Lesson Day 48",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 49,
+  "title": "Formalize Growth Before the Market Does",
+  "part": "Part Two — Running the Machine",
+  "week": 7,
+  "isWeekReview": false,
+  "objective": "Formalize a deserving team member's next role (title, forum, client exposure) BEFORE a recruiter prices it; respect timezone in the big conversation.",
+  "context": "Day Forty-Nine. Arjun became Pune Pod Lead. He'd had a recruiter call he hadn't returned — \"I wanted to see what you would do.\" People leave over invisible futures, not money first.",
+  "steps": [
+   "Identify your highest-flight-risk high-performer (usually: strong, under-recognized, carrying invisible load).",
+   "Define the formalization: title, new chair (triage), client-facing slot, start date. Get budget/manager approval BEFORE the conversation.",
+   "Deliver the news at THEIR convenient hour, by video for distributed staff — the conversation itself is the retention instrument.",
+   "Announce it to both sites the same week; credit the mechanism publicly (they earned it in public view).",
+   "Update the succession map and the pod's decision rights (what they now chair/approve).",
+   "Note for your own leadership file: a counter-offer is useless against a visibility problem. Fix visibility continuously."
+  ],
+  "verification": [
+   "Formalization approved pre-conversation",
+   "News delivered at their hour",
+   "Announcement at both sites",
+   "Decision rights updated"
+  ],
+  "qualityBar": [
+   "The formalization happens six months before the resignation letter would have, not six days after."
+  ],
+  "pitfalls": [
+   "Learning about ambitions only in exit interviews."
+  ],
+  "links": "PM Lesson Day 49",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 50,
+  "title": "Rebalance the Roster (On-Call as Risk Design)",
+  "part": "Part Two — Running the Machine",
+  "week": 7,
+  "isWeekReview": false,
+  "objective": "Rebuild the on-call rota around new capabilities; write the vacation-overlap constraint; protect close weeks.",
+  "context": "Day Fifty. New reality: recovered consultant cleared for weekend password-queue duty (paired first), junior in second-chair rotation, offshore pod formally in the chain.",
+  "steps": [
+   "Rebuild the rota with the new capability map: distribute load, seniors on close-week heavy rotations by design.",
+   "Write the overlap constraint: no more than one of your {3 most critical people} out in the same fortnight; offshore coverage never below two during close weeks.",
+   "Publish the constraint — unwritten constraints get discovered during catastrophes.",
+   "Pair anyone's FIRST shift in a new duty with an experienced partner; name the date they go solo.",
+   "Sanity-check fairness: load roughly even, with the technical-heaviest slots deliberately on seniors."
+  ],
+  "verification": [
+   "Rota published",
+   "Overlap constraint written",
+   "First-shift pairing scheduled"
+  ],
+  "qualityBar": [
+   "Vacation overlap is the quietest cause of support catastrophes — constrain it in writing."
+  ],
+  "pitfalls": [
+   "Rosters built on availability instead of risk.",
+   "New duties without a paired first shift."
+  ],
+  "links": "PM Lesson Day 50",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 51,
+  "title": "Week Seven Review",
+  "part": "Part Two — Running the Machine",
+  "week": 7,
+  "isWeekReview": true,
+  "objective": "",
+  "context": "",
+  "steps": [
+   "Five weekly answers; deferral audit.",
+   "Score the people week: six reviews? plan closed? junior advanced? key-person verified? growth formalized? rota rebalanced?",
+   "Answer the succession question for every seat: who replaces each person tomorrow? Gaps = next week's work.",
+   "Name week eight's one big thing (the Lead's: improvement program — automation backlog).",
+   "Send the manager status."
+  ],
+  "verification": [
+   "Five answers",
+   "Succession coverage per seat",
+   "Status sent"
+  ],
+  "qualityBar": [
+   "\"Who replaces X?\" should be a name, not a hope, for every seat."
+  ],
+  "pitfalls": [],
+  "links": "PM Lesson Day 51",
+  "signoff": "Self-certified"
+ },
+ {
+  "day": 52,
+  "title": "Build the Automation Portfolio",
+  "part": "Part Two — Running the Machine",
+  "week": 8,
+  "isWeekReview": false,
+  "objective": "Inventory recurring manual tasks; rank by ROI (frequency × minutes); ship the top three in small batches; report hours saved monthly.",
+  "context": "Day Fifty-Two. Top three: FF log-review prep (90 min/week → 10), UAR chase mail-merge, monthly evidence-pack assembly.",
+  "steps": [
+   "Run a 45-minute brainstorm: every recurring manual task, no filtering. One line each.",
+   "For each task: frequency, minutes each, annual hours, automation candidate (report variant / scheduled job / script / RPA), effort estimate.",
+   "Rank by ROI; pick the top three for THIS quarter. Assign one owner each.",
+   "Ship in small batches with a done-test per item (the report runs unattended; the mail-merge works on real data).",
+   "Install the reporting rule: automation hours saved appear monthly BESIDE ticket counts — visible value prevents the budget axe from mistaking saved time for spare capacity.",
+   "Log the portfolio in the improvement register; review monthly."
+  ],
+  "verification": [
+   "Task inventory complete",
+   "Top 3 selected with ROI math",
+   "Owners assigned",
+   "Hours-saved metric on the monthly report"
+  ],
+  "qualityBar": [
+   "Automate VERIFICATION and CHASING first — judgment calls stay human."
+  ],
+  "pitfalls": [
+   "Automating the glamorous 10% instead of the boring 80%.",
+   "Hidden savings (re-absorbed capacity gets \"reclaimed\")."
+  ],
+  "links": "PM Lesson Day 52 · → Story Tutorial Day 25",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 53,
+  "title": "Ship the Executive Dashboard (Through Your Sponsor)",
+  "part": "Part Two — Running the Machine",
+  "week": 8,
+  "isWeekReview": false,
+  "objective": "Build the ≤5-tile executive dashboard where every tile answers a question the executive actually asks; ship it through your stakeholder so they forward it.",
+  "context": "Day Fifty-Three. Tiles: tickets by class & trend, SLA trend, open SoD violations & aging, mitigations expiring <60d, EAM sessions >4h. The Security Lead added her own KPI and forwarded it to the CIO herself.",
+  "steps": [
+   "List the 3–5 questions your executive actually asks (ask your stakeholder directly: \"What does Ellen ask you every month?\").",
+   "Design one tile per question; 5 tiles maximum; every tile with a trend arrow, not just a number.",
+   "Include the SPONSOR's own KPI as one tile — give them a reason to open and forward it.",
+   "Show the draft to your stakeholder FIRST; take their edit; let THEM introduce it upward.",
+   "Write the usage note: refresh cadence, data sources, who to call about anomalies.",
+   "Measure success: was it forwarded within a month? If not, the tiles answer YOUR questions, not theirs."
+  ],
+  "verification": [
+   "≤5 tiles, question-mapped",
+   "Sponsor's KPI included",
+   "Sponsor previewed and edited",
+   "Forwarded within a month"
+  ],
+  "qualityBar": [
+   "A dashboard nobody's sponsor forwards is a hobby."
+  ],
+  "pitfalls": [
+   "20 tiles (that's an analyst view).",
+   "Shipping it yourself instead of through the sponsor."
+  ],
+  "links": "PM Lesson Day 53",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 54,
+  "title": "Verify the KB Sprint (Quality Close)",
+  "part": "Part Two — Running the Machine",
+  "week": 8,
+  "isWeekReview": false,
+  "objective": "Close the KB sprint with a re-sample; publish the compliance number; convert top articles into onboarding material.",
+  "context": "Day Fifty-Four. Final compliance 96% (from 55%); two WRONG articles found and corrected — wrong-and-dated beats plausible-and-ancient.",
+  "steps": [
+   "Re-sample 20 articles against the same template; compute compliance by element.",
+   "Publish the before/after numbers to the team with credit to contributors.",
+   "Log the two content errors as findings-with-fixes (and be glad they were DATED errors — that's the system working).",
+   "Identify the 10 most-viewed articles; package them as the new-hire onboarding path.",
+   "Confirm the monthly stale-article report is running unattended."
+  ],
+  "verification": [
+   "Re-sample ≥95%",
+   "Before/after published",
+   "Onboarding pack created",
+   "Stale-report automated"
+  ],
+  "qualityBar": [
+   "The sprint ends with a measured number, not a vibe."
+  ],
+  "pitfalls": [
+   "Sprints that end when energy ends instead of when the metric lands."
+  ],
+  "links": "PM Lesson Day 54",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 55,
+  "title": "Tune SLAs With Data, Not Heroics",
+  "part": "Part Two — Running the Machine",
+  "week": 8,
+  "isWeekReview": false,
+  "objective": "Replace heroics-based SLA protection with a coverage model + leading buffer metric; get business sign-off for unchanged promises.",
+  "context": "Day Fifty-Five. Finding: 96.8% SLA was protected by lunch-hour sacrifices — invisible debt. Fixes: APAC-hours routing to offshore pod, explicit lunch rotations, response-buffer metric predicting breaches two weeks early.",
+  "steps": [
+   "Analyze breach patterns by hour and category: WHEN do tickets wait, WHO should have answered.",
+   "Build the coverage model: explicit ownership of every hour-block (including lunches) with named people per slot.",
+   "Route by time-zone where possible (offshore pod's morning = your overnight queue).",
+   "Define the leading metric: tickets answered within 50% of SLA (buffer health) — manage it weekly.",
+   "Present changes to the business owner as \"same promises, healthier engine\" — external SLAs unchanged.",
+   "Track for one month: buffer health should predict compliance; adjust the model."
+  ],
+  "verification": [
+   "Breach-pattern analysis done",
+   "Coverage model with named slots",
+   "Buffer metric live",
+   "Business owner briefed"
+  ],
+  "qualityBar": [
+   "Heroics are invisible debt; a coverage model is visible design."
+  ],
+  "pitfalls": [
+   "Treating compliance as a culture problem instead of a scheduling problem."
+  ],
+  "links": "PM Lesson Day 55",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 56,
+  "title": "Train the Business on the Control (EAM for Plant Controllers)",
+  "part": "Part Two — Running the Machine",
+  "week": 8,
+  "isWeekReview": false,
+  "objective": "Deliver business-facing training on a feared control: what it is, why it protects THEM, a live drill, and a laminated takeaway.",
+  "context": "Day Fifty-Six. Ninety minutes with eight plant controllers: the four EAM legs, why reason codes protect them legally, live drill (one requested a firefighter ID, another played controller). Fear became fluency.",
+  "steps": [
+   "Identify the control your business users fear or bypass (they either over-use it or hide it).",
+   "Build the session around THEIR risk: \"reason codes protect YOU — every action is attributable to a person and a justification.\"",
+   "Run a live drill in the training system: one attendee requests, another approves, everyone watches the log appear.",
+   "Create the takeaway: one laminated card with the four steps and who to call.",
+   "Measure success by questions asked, not slides delivered — engaged fear asks questions.",
+   "Record the session; add it to the onboarding path for new plant staff."
+  ],
+  "verification": [
+   "Session delivered with live drill",
+   "Laminated cards distributed",
+   "Questions captured (and answered)",
+   "Recording in onboarding path"
+  ],
+  "qualityBar": [
+   "Controls users understand get USED correctly; controls users fear get bypassed quietly."
+  ],
+  "pitfalls": [
+   "Training the governed on policy instead of on self-interest."
+  ],
+  "links": "PM Lesson Day 56 · → Course Vol.1 Module 6",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 57,
+  "title": "Run the Improvement Review (and Kill Something Visibly)",
+  "part": "Part Two — Running the Machine",
+  "week": 8,
+  "isWeekReview": false,
+  "objective": "Review the improvement portfolio with keep/kill/kick decisions and reasons; visibly terminate a weak initiative.",
+  "context": "Day Fifty-Seven. A chatbot triage pilot consumed a week and solved nothing real — killed in the review, publicly. Teams copy what you celebrate and learn risk-taking from what you terminate.",
+  "steps": [
+   "Review every active improvement item against: hours saved / risk reduced / evidence it moved a KPI-tree metric.",
+   "Decision per item: KEEP (funded), KILL (terminated with stated reason), KICK (parked with re-entry trigger).",
+   "For the kill: announce it to the team with the reasoning — the lesson is that stopping is a skill, not a failure.",
+   "Reallocate the killed item's capacity same week (nothing frees itself).",
+   "Publish the portfolio (items, owners, decisions) in the team channel."
+  ],
+  "verification": [
+   "Every item decided",
+   "One visible kill with reason",
+   "Capacity reallocated",
+   "Portfolio published"
+  ],
+  "qualityBar": [
+   "The team's risk appetite is set by what you terminate, not what you start."
+  ],
+  "pitfalls": [
+   "Improvement registers that only grow (a museum, not a portfolio)."
+  ],
+  "links": "PM Lesson Day 57",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 58,
+  "title": "Week Eight Review",
+  "part": "Part Two — Running the Machine",
+  "week": 8,
+  "isWeekReview": true,
+  "objective": "",
+  "context": "",
+  "steps": [
+   "Five weekly answers; deferral audit (the Lead's deferral list was EMPTY for the first time — the takeover-health metric nobody tracks).",
+   "Score the improvement program: automation shipped? dashboard forwarded? KB verified? SLA tuned? something killed?",
+   "Name week nine's one big thing: strategy inputs (cloud memo review, budget, quarterly roadmap).",
+   "Send the manager status."
+  ],
+  "verification": [
+   "Five answers",
+   "Empty-or-dated deferral list",
+   "Status sent"
+  ],
+  "qualityBar": [
+   "A long deferral list at day 58 means upstream fires are eating your weeks — find them."
+  ],
+  "pitfalls": [],
+  "links": "PM Lesson Day 58",
+  "signoff": "Self-certified"
+ },
+ {
+  "day": 59,
+  "title": "Close Month Two With Deltas",
+  "part": "Part Two — Running the Machine",
+  "week": 9,
+  "isWeekReview": false,
+  "objective": "Produce the month-2 scorecard vs. the Day-5 baseline; write the one-line narrative a CFO could repeat.",
+  "context": "Day Fifty-Nine. Deltas: volume −9%, first-response SLA 98.9% (from 96.8%), reopen rate 2.1% (from 4.2%), SoD violations −12%, zero findings, automation 11 hrs/month. The repeatable line: \"cheaper, safer, calmer simultaneously.\"",
+  "steps": [
+   "Recompute every KPI-tree metric; tabulate baseline → now, with the delta annotated by cause (\"−9%: two ticket classes removed preventively\").",
+   "Write the one-line narrative that explains WHY the numbers moved (causes, not adjectives).",
+   "Prepare the executive trio: the three numbers your executive will repeat (risk: zero findings · cost: down · people: zero resignations).",
+   "Draft the team-facing version in THEIR vocabulary (what WE did) — same data, different story.",
+   "Send both with the service review deck."
+  ],
+  "verification": [
+   "Full delta table",
+   "One-line causal narrative",
+   "Executive trio identified",
+   "Team story drafted"
+  ],
+  "qualityBar": [
+   "A number without its baseline is an anecdote; with it, a trend."
+  ],
+  "pitfalls": [],
+  "links": "PM Lesson Day 59",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 60,
+  "title": "Red-Team the Recommendation Memo",
+  "part": "Part Two — Running the Machine",
+  "week": 9,
+  "isWeekReview": false,
+  "objective": "Before any architecture recommendation ships: run a formal red-team (named attackers per layer), convert every attack into a test criterion, ship under the sponsor's signature.",
+  "context": "Day Sixty. Dan's BTP evaluation memo: Sofia attacked identity (IPS sync frequency → became a measured criterion), Basis attacked connectivity (Mexico satellite sites → pre-pilot latency test), the Security Lead attacked deprovisioning (leaver cutoff end-to-end within the hour → the decisive test).",
+  "steps": [
+   "Take the draft memo (one page of decision-ready prose + evidence annex — see template).",
+   "Assign three named attackers, one per layer: identity, network/connectivity, process (deprovisioning/operations).",
+   "Each attacker gets 30 minutes to break the recommendation; record every attack.",
+   "Convert each attack into either a test criterion (measurable, in the pilot) or a design change (in the memo).",
+   "Revise the memo; add the success criteria table with thresholds and measurement methods.",
+   "Have the BUSINESS sponsor co-sign ABOVE your logo and present it upward. Correct + signed = implemented."
+  ],
+  "verification": [
+   "3 attackers named and run",
+   "Every attack → criterion or change",
+   "Criteria table with thresholds",
+   "Sponsor signature above logo"
+  ],
+  "qualityBar": [
+   "If the red-team found nothing, you didn't attack hard enough — re-run with sharper attackers."
+  ],
+  "pitfalls": [
+   "Reviewing your own memo (self-red-teaming finds nothing).",
+   "Shipping under vendor signature alone."
+  ],
+  "links": "PM Lesson Day 60 · Appendix B (decision memo template)",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 61,
+  "title": "Defer With a Trigger (Not a Shrug)",
+  "part": "Days 61–90",
+  "week": 9,
+  "isWeekReview": false,
+  "objective": "Answer \"should we adopt X now?\" with a trigger model: conditions, date, analysis owner, required runway.",
+  "context": "Day Sixty-One. IAG evaluation deferred one quarter with: trigger = BTP pilot outcome + two free weeks; pre-read assigned to the offshore lead (who'd likely operate it).",
+  "steps": [
+   "When a good idea arrives at a bad time, write the trigger model instead of deciding vaguely: (a) conditions that must be true, (b) earliest date, (c) who owns the analysis, (d) what must be quiet (the runway), (e) what kicks it off.",
+   "Communicate the deferral WITH the model — \"not yet, here's when and who\" is a strategy.",
+   "Assign the cheap pre-work now (a scoped pre-read) so the future evaluation starts warm.",
+   "Log it in the improvement register with the trigger; review at the trigger date, not before."
+  ],
+  "verification": [
+   "Trigger model written (5 elements)",
+   "Pre-work assigned",
+   "Register entry with review date"
+  ],
+  "qualityBar": [
+   "Deferred-with-trigger beats decided-vaguely, and both beat \"great idea, someday.\""
+  ],
+  "pitfalls": [
+   "Deferrals without triggers (they die of neglect, then resurrect as emergencies)."
+  ],
+  "links": "PM Lesson Day 61",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 62,
+  "title": "Build the Budget Ask as a Business Case",
+  "part": "Days 61–90",
+  "week": 9,
+  "isWeekReview": false,
+  "objective": "Draft next quarter's budget with one line per ask: named consumer, metric it moves, revenue or risk connection.",
+  "context": "Day Sixty-Two. Lines: offshore coverage (defended by incidents-caught math), senior hire (change-order momentum), Power BI license (the CIO now uses the dashboard), training/certifications (manager's line: \"Certifications are how the client prices us — training is revenue-shaped.\").",
+  "steps": [
+   "For each budget line, write: the consumer (who uses it), the metric it moves, the revenue/risk connection.",
+   "Apply the test to every line: \"Who notices this is gone in 90 days?\" Nobody → cut bravely. The CIO → defend loudly.",
+   "Include the training/certification line explicitly — it prices the contract at renewal.",
+   "Review with your engagement manager; let them sharpen the commercial framing.",
+   "Calendar the budget defense meeting with the decision-maker."
+  ],
+  "verification": [
+   "Every line has consumer+metric+connection",
+   "90-day test applied",
+   "Manager review done"
+  ],
+  "qualityBar": [
+   "Budget lines that survive have a face and a number attached."
+  ],
+  "pitfalls": [
+   "Defending everything (defend loudly = cut bravely elsewhere).",
+   "No commercial owner for the ask."
+  ],
+  "links": "PM Lesson Day 62",
+  "signoff": "Engagement Manager"
+ },
+ {
+  "day": 63,
+  "title": "Score Your Tooling Vendors",
+  "part": "Days 61–90",
+  "week": 9,
+  "isWeekReview": false,
+  "objective": "Run the semiannual vendor scorecard: value (incidents caught), cost, responsiveness, roadmap fit — with re-evaluation triggers.",
+  "context": "Day Sixty-Three. Finding: monitoring suite's SAP-DB/HANA coverage weak → feature conversation opened with their product team + re-evaluation trigger set.",
+  "steps": [
+   "List your tooling vendors (ITSM, monitoring, GRC support/maintenance, etc.).",
+   "Score each: value (incidents caught / hours saved), cost trend, responsiveness (their ticket SLAs to YOU), roadmap fit (2-year direction vs. your landscape).",
+   "Write one strength, one gap, one action per vendor.",
+   "For gaps: open the vendor conversation WITH data; set a re-evaluation trigger (date + condition).",
+   "Never re-platform in anger — switches are projects with 3× the estimated cost; decide on scorecards, not bad weeks."
+  ],
+  "verification": [
+   "All vendors scored",
+   "Actions with triggers set",
+   "Vendor conversations opened"
+  ],
+  "qualityBar": [
+   "You manage vendors with evidence, the same way auditors manage you."
+  ],
+  "pitfalls": [
+   "Vendor relationships that only get attention during outages."
+  ],
+  "links": "PM Lesson Day 63",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 64,
+  "title": "Take a Protected Thinking Day",
+  "part": "Days 61–90",
+  "week": 9,
+  "isWeekReview": false,
+  "objective": "One day of unscheduled thinking: next-quarter roadmap sketch, forward reading, no operational work.",
+  "context": "Day Sixty-Four (Saturday, deliberately unscheduled). Leaders need thought-days or strategy becomes a photocopy of last quarter.",
+  "steps": [
+   "Block one day this month; defend it like an on-call shift.",
+   "Read one forward-looking thing (release notes, a course module, a competitor's whitepaper).",
+   "Sketch next quarter on paper: what the BTP pilot returns, the IAG evaluation, HANA assessment pilot, UAR automation — rough sequencing only.",
+   "Write the three questions you want answered next quarter. Those become meeting agendas.",
+   "Tell no one you're \"working\" — the point is that you're thinking."
+  ],
+  "verification": [
+   "Day blocked and taken",
+   "One sketch produced",
+   "Three questions written"
+  ],
+  "qualityBar": [
+   "Strategy produced on paper, not vibes."
+  ],
+  "pitfalls": [
+   "Thought-days that become email days (schedule the email AFTER)."
+  ],
+  "links": "PM Lesson Day 64",
+  "signoff": "Self-certified"
+ },
+ {
+  "day": 65,
+  "title": "Week Nine Review",
+  "part": "Days 61–90",
+  "week": 9,
+  "isWeekReview": true,
+  "objective": "",
+  "context": "",
+  "steps": [
+   "Five weekly answers; deferral audit.",
+   "Score the strategy week: memo red-teamed and signed? IAG deferred-with-trigger? budget drafted? vendors scored? thought-day taken?",
+   "Name week ten's one big thing: month-2 service review + the half-way probe with your manager.",
+   "Send the manager status."
+  ],
+  "verification": [
+   "Five answers",
+   "Strategy artifacts checked off",
+   "Status sent"
+  ],
+  "qualityBar": [],
+  "pitfalls": [],
+  "links": "PM Lesson Day 65",
+  "signoff": "Self-certified"
+ },
+ {
+  "day": 66,
+  "title": "Run the Month-2 Service Review (+ Kill Something)",
+  "part": "Days 61–90",
+  "week": 10,
+  "isWeekReview": false,
+  "objective": "Deliver month-2 review; add \"what should we STOP doing?\" to the agenda and kill a low-value artifact in the meeting.",
+  "context": "Day Sixty-Six. The kill: a duplicate weekly report the client's old admin produced manually — replaced by the dashboard export, owner named, killed on the spot. Reviews that kill work are reviews people trust.",
+  "steps": [
+   "Reuse the three-slide format (numbers / risks / asks) with month-2 deltas.",
+   "Add the standing agenda item: \"What should we stop doing?\" Come with one candidate of your OWN.",
+   "In the meeting, convert the answer into a named deletion (owner, replacement, date) before moving on.",
+   "Record the forward-test question answer if it changed.",
+   "Send minutes same day."
+  ],
+  "verification": [
+   "Three slides with deltas",
+   "Stop-doing item killed with owner",
+   "Minutes sent"
+  ],
+  "qualityBar": [
+   "Every recurring review should delete at least one artifact per quarter, or reviews are decorative."
+  ],
+  "pitfalls": [
+   "Asking \"what should we stop\" then stopping nothing."
+  ],
+  "links": "PM Lesson Day 66",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 67,
+  "title": "Run the Fragile / Fake / Bus-Test Triage",
+  "part": "Days 61–90",
+  "week": 10,
+  "isWeekReview": false,
+  "objective": "With your manager (or yourself monthly): answer three audit-style questions — what's fragile, what's fake (looks good but isn't), what breaks if you're gone tomorrow?",
+  "context": "Day Sixty-Seven. Answers: fragile — Fiori exotic tier has no backup; fake — KB coverage counts tags not usefulness; bus-test — bridge command skill sits with only two people.",
+  "steps": [
+   "Answer in writing, honestly: (a) FRAGILE — which single dependency hurts most if it fails? (b) FAKE — which metric/artifact looks healthy but wouldn't survive inspection? (c) BUS TEST — which capabilities exist only in you or one person?",
+   "For each answer, define one fix with owner and date.",
+   "Schedule the metric-honesty fix (\"fake\" answers) as a recurring quarterly item — every metric eventually gets gamed without an audit.",
+   "Repeat monthly alone, quarterly with your manager."
+  ],
+  "verification": [
+   "Three answers written",
+   "One fix each with owner+date",
+   "Honesty-audit recurring"
+  ],
+  "qualityBar": [
+   "A leader who can't name what's fake is managing their own press release."
+  ],
+  "pitfalls": [
+   "Answering \"nothing\" (that IS the answer: your inspection muscle has atrophied)."
+  ],
+  "links": "PM Lesson Day 67",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 68,
+  "title": "Publish the Escalation Ladder (for Escalations)",
+  "part": "Days 61–90",
+  "week": 10,
+  "isWeekReview": false,
+  "objective": "Write and publish the escalation path for escalations: triggers per rung, named humans, timeboxes, auto-escalation rules — distributed to both your team and the client.",
+  "context": "Day Sixty-Eight. Five rungs with an auto-rule: any P1 with no owner in 30 minutes moves up regardless of cause. Emergencies improvise badly; ladders don't.",
+  "steps": [
+   "Define the rungs (typically 4–5): ticket level → pod lead → you → joint manager+client call → executive.",
+   "Per rung write: what triggers moving up, who calls whom (names + numbers), expected timebox.",
+   "Add at least one AUTO-rule: a condition that escalates itself without human courage (e.g., \"P1 unowned 30 min = auto-move\").",
+   "Publish to: team channel, client counterparts, new-hire pack, bridge channel.",
+   "Walk the client through it once — their knowing the ladder prevents improvised shouting."
+  ],
+  "verification": [
+   "Rungs with triggers+names+timeboxes",
+   "≥1 auto-rule",
+   "Published both sides"
+  ],
+  "qualityBar": [
+   "Nobody should ever wonder \"who do I call about this?\""
+  ],
+  "pitfalls": [
+   "Ladders that require someone to admit failure to trigger (auto-rules exist because humans delay)."
+  ],
+  "links": "PM Lesson Day 68 · Appendix B (escalation ladder card)",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 69,
+  "title": "Institute Artifact Substitution",
+  "part": "Days 61–90",
+  "week": 10,
+  "isWeekReview": false,
+  "objective": "Every new recurring artifact must name the one it replaces; delete one legacy artifact today.",
+  "context": "Day Sixty-Nine. The twice-weekly 40-line \"queue flash\" email died, replaced by a dashboard link + three-line Friday summary. Recurring communications accrete like barnacles.",
+  "steps": [
+   "List every recurring artifact your workstream produces (reports, mails, decks, meetings).",
+   "For each: who reads it, what decision it informs, when it was last cited.",
+   "Kill or merge the ones that fail the \"last cited\" test.",
+   "Install the substitution rule going forward: new artifact names its victim, or it doesn't ship."
+  ],
+  "verification": [
+   "Inventory complete",
+   "≥1 artifact deleted",
+   "Substitution rule adopted"
+  ],
+  "qualityBar": [
+   "The team's attention budget is the scarcest resource — spend it deliberately."
+  ],
+  "pitfalls": [
+   "Adding reports without retiring any (a museum, not a system)."
+  ],
+  "links": "PM Lesson Day 69",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 70,
+  "title": "Provision the Storm Week Like a Quartermaster",
+  "part": "Days 61–90",
+  "week": 10,
+  "isWeekReview": false,
+  "objective": "Before peak weeks (audit fieldwork + campaign + close): pre-stage evidence, pre-agree decisions, pre-publish rosters, freeze self-inflicted change, onboard early.",
+  "context": "Day Seventy. Everything staged by Friday: evidence packs manifest-checked, campaign comms approved, suspension decisions pre-agreed with the exemption list, surge rota published, \"no new initiatives\" self-freeze until day 85.",
+  "steps": [
+   "List the storm's components (fieldwork dates, campaign dates, close dates) on one timeline.",
+   "Pre-stage: every evidence pack produced and manifest-checked BEFORE fieldwork (not during).",
+   "Pre-agree: the hard decisions (suspensions, exemptions) documented and signed BEFORE deadline day.",
+   "Pre-publish: the surge rota with named stations and triggers (who takes rejections, who takes escalations, who chairs the bridge).",
+   "Self-freeze: no new internal initiatives from your side until the storm passes.",
+   "Onboard any new arrival BEFORE the storm, not into it."
+  ],
+  "verification": [
+   "Storm timeline on one page",
+   "Evidence staged with manifests",
+   "Decisions pre-agreed in writing",
+   "Rota published",
+   "Self-freeze declared"
+  ],
+  "qualityBar": [
+   "Storms are survived in the provisioning week, not the storm week."
+  ],
+  "pitfalls": [
+   "Provisioning \"during\" — that's just work with extra stress."
+  ],
+  "links": "PM Lesson Day 70",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 71,
+  "title": "Document Your Weekly Time Budget (Buffer Included)",
+  "part": "Days 61–90",
+  "week": 10,
+  "isWeekReview": false,
+  "objective": "Write your real weekly time allocation, including the sacred unscheduled buffer (15–20%); audit it monthly.",
+  "context": "Day Seventy-One. The Lead's budget: standups/reviews 5h, quality sampling 2h, stakeholder comms 4h, escalations 3h, 1:1s 3h, planning/reporting 4h, improvement/strategy 3h, unscheduled buffer 3h. Leaders at 100% utilization cannot absorb a P1.",
+  "steps": [
+   "Track your actual time for one representative week (round numbers are fine).",
+   "Categorize: rhythms / quality / stakeholders / incidents / people / planning / improvement / BUFFER.",
+   "Set the buffer at 15–20% and defend it like an on-call shift — the P1 that always comes chooses what drops if you don't.",
+   "Re-audit monthly; if buffer = 0 for two consecutive weeks, find and kill the recurring thief."
+  ],
+  "verification": [
+   "One-week tracking done",
+   "Budget written with buffer ≥15%",
+   "Monthly re-audit calendared"
+  ],
+  "qualityBar": [
+   "A leader booked at 100% is a leader one incident away from broken promises."
+  ],
+  "pitfalls": [
+   "Treating the buffer as slack to be filled (it's insurance, not availability)."
+  ],
+  "links": "PM Lesson Day 71",
+  "signoff": "Self-certified"
+ },
+ {
+  "day": 72,
+  "title": "Week Ten Review",
+  "part": "Days 61–90",
+  "week": 10,
+  "isWeekReview": true,
+  "objective": "",
+  "context": "",
+  "steps": [
+   "Five weekly answers; deferral audit.",
+   "Confirm storm readiness against the Day-70 checklist: everything staged? everyone knows their station?",
+   "If the one-big-thing is \"nothing — it's all staged,\" operational readiness is achieved. Otherwise, close gaps this week.",
+   "Send the manager status."
+  ],
+  "verification": [
+   "Day-70 checklist fully green",
+   "Status sent"
+  ],
+  "qualityBar": [
+   "Readiness feels like calm, not like heroism."
+  ],
+  "pitfalls": [],
+  "links": "PM Lesson Day 72",
+  "signoff": "Self-certified"
+ },
+ {
+  "day": 73,
+  "title": "Execute Structured Onboarding (New Hire Week One)",
+  "part": "Days 61–90",
+  "week": 11,
+  "isWeekReview": false,
+  "objective": "Run a new hire's first week as a designed deliverable: access ready day one, first tickets in week one, first presentation to the team by Friday.",
+  "context": "Day Seventy-Three. Grace Liu's week: environment checklist, laminated cards, journal trilogy as reading, buddy (Jordan). Week plan: shadow two ARM cycles, execute five QAS tickets, one EAM drill, zero production exposure.",
+  "steps": [
+   "Before day one: access requests SUBMITTED (not pending); hardware/logons ready; desk/system access verified.",
+   "Prepare the kit: laminated method cards, reading list (trilogy/course), escalation card, KB onboarding path (from Day 54).",
+   "Assign a buddy (a recent graduate of the same path — teaching deepens mastery).",
+   "Publish the week-one plan with acceptance criteria: shadow two full ARM cycles; execute five QAS tickets; one EAM drill; ZERO production exposure.",
+   "Schedule the Friday presentation NOW: \"what you learned, to the team\" — public synthesis is the week-one exam.",
+   "Debrief Friday with one praise / one correction and week-two assignments."
+  ],
+  "verification": [
+   "Access ready day one",
+   "Kit delivered",
+   "Acceptance criteria met",
+   "Friday presentation delivered"
+  ],
+  "qualityBar": [
+   "New-hire week quality predicts year-one quality — treat it as engineering, not hospitality."
+  ],
+  "pitfalls": [
+   "Week one as \"settle in and read PDFs.\"",
+   "No production-exposure rule (access before readiness = incident)."
+  ],
+  "links": "PM Lesson Day 73",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 74,
+  "title": "Run the Pre-Storm Residue Check",
+  "part": "Days 61–90",
+  "week": 11,
+  "isWeekReview": false,
+  "objective": "One week before peak pressure: read everyone's state; adjust assignments by TASK RISK, not just availability.",
+  "context": "Day Seventy-Four. Adjustment made: an eager junior moved OFF deletion duty (eagerness + deletion rights = risk) onto verification duty, where thoroughness is the asset.",
+  "steps": [
+   "List the storm assignments (from the Day-70 rota) and the people on each.",
+   "Read each person's current state (energy, load, recent wins/bruises).",
+   "Match people to task risk: deletions and suspensions → steady hands; verification and chasing → thorough hands; bridge and comms → calm voices; analysis → your strongest.",
+   "Make the visible adjustments; explain the reasoning to the person moved (framing matters: \"your thoroughness is the asset here\").",
+   "Plan the POST-storm recovery NOW (recovery days, deadline moves) — schedule it before the storm erases the calendar."
+  ],
+  "verification": [
+   "Assignments risk-matched",
+   "Adjustments explained",
+   "Post-storm recovery pre-scheduled"
+  ],
+  "qualityBar": [
+   "Enthusiasm is an asset — pointed at the right work."
+  ],
+  "pitfalls": [
+   "Matching people to availability instead of risk profile.",
+   "Planning recovery after the storm (it never happens)."
+  ],
+  "links": "PM Lesson Day 74",
+  "signoff": "Self-certified"
+ },
+ {
+  "day": 75,
+  "title": "Hold the Fieldwork Posture",
+  "part": "Days 61–90",
+  "week": 11,
+  "isWeekReview": false,
+  "objective": "During external audit fieldwork: over-provisioned evidence, controlled delivery, factual calm. Your demeanor is a control.",
+  "context": "Day Seventy-Five. The auditors' lead at close of day one: \"Most teams spend week one finding their evidence. You spent it answering our questions.\"",
+  "steps": [
+   "Deliver evidence ONLY via the controlled channel with manifests — no email attachments, ever.",
+   "Answer questions with evidence, in writing; commit to follow-ups with dates (never improvise answers in the room).",
+   "Keep your posture available, factual, unhurried — auditors read anxiety as risk; the team mirrors you.",
+   "Route all auditor requests through ONE intake (you or a named deputy) — scattered answers create contradictions.",
+   "Log every question asked as intelligence: recurring questions reveal what your evidence doesn't make obvious — fix that gap next quarter."
+  ],
+  "verification": [
+   "Controlled channel only",
+   "Single intake point",
+   "Follow-ups written with dates",
+   "Question log started"
+  ],
+  "qualityBar": [
+   "The team sees a leader who treats auditors as a process, not a threat — honesty follows the leader's posture."
+  ],
+  "pitfalls": [
+   "Five people answering the same auditor differently."
+  ],
+  "links": "PM Lesson Day 75",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 76,
+  "title": "Sit the Sampling Session",
+  "part": "Days 61–90",
+  "week": 11,
+  "isWeekReview": false,
+  "objective": "Attend the auditors' sampling live: learn what they actually test (verification evidence, not just changes) and capture the lesson.",
+  "context": "Day Seventy-Six. Sampled: 10 role changes, 5 EAM sessions, 8 mitigating controls, 20 deprovisioned users. Near-miss: one change had email verification instead of the phone-verification standard.",
+  "steps": [
+   "Attend the sampling sessions (don't delegate all of them).",
+   "Observe WHAT they test: you'll find they sample for evidence of VERIFICATION, not just existence of change.",
+   "When a near-miss surfaces (e.g., wrong verification method), log it as a management action with the WHY taught back to the team (\"email proves you wrote; a call proves it worked — auditors can test one of those\").",
+   "Update the verification standards in your rubric based on what sampling actually tested."
+  ],
+  "verification": [
+   "Sampling observed live",
+   "Near-miss logged and fixed",
+   "Verification standards updated"
+  ],
+  "qualityBar": [
+   "Standards without reasons decay into box-ticking — attach the why every time."
+  ],
+  "pitfalls": [
+   "Treating sampling as something to survive rather than intelligence to capture."
+  ],
+  "links": "PM Lesson Day 76",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 77,
+  "title": "Run Campaign Mechanics (Throughput Is Yours)",
+  "part": "Days 61–90",
+  "week": 11,
+  "isWeekReview": false,
+  "objective": "During the access-review campaign: manage completion %, rejection SLA, ladder steps on schedule, and templated escalations. The compliance content belongs to the tool; the throughput belongs to you.",
+  "context": "Day Seventy-Seven. 41% complete day one of peak; rejections same-day; ladder step 2 fired on schedule; two manager escalations answered from templates.",
+  "steps": [
+   "Publish a daily campaign scoreboard: % complete, rejections processed today (target: 100% same-day), escalations sent, blockers.",
+   "Fire the ladder steps ON SCHEDULE (reminders → personal email → skip-level), each pre-written with names attached.",
+   "Answer the certain escalations from templates: exemption request (\"documented, re-review dated\") and data-error (\"HR ticket route, access policy attached\").",
+   "Keep the deletion/execution path to STEADY hands; verification to thorough hands (Day-74 matching).",
+   "Escalate to the pre-agreed decision level (the Security Lead chairs deadline decisions) — do not improvise consequence day."
+  ],
+  "verification": [
+   "Daily scoreboard live",
+   "Ladder on schedule",
+   "Rejection SLA 100% same-day",
+   "Templates used"
+  ],
+  "qualityBar": [
+   "Deadline day contains zero surprises — every hard moment was pre-agreed."
+  ],
+  "pitfalls": [
+   "Chasing completion but not processing capacity (rejections pile up = audit failure)."
+  ],
+  "links": "PM Lesson Day 77 · → Course Vol.1 Module 5.3",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 78,
+  "title": "Exercise Designed Delegation (Stay Below Your Trigger)",
+  "part": "Days 61–90",
+  "week": 11,
+  "isWeekReview": false,
+  "objective": "Delegate the campaign's daily mechanics; declare the exact point where YOUR involvement triggers; stay visibly below it.",
+  "context": "Day Seventy-Eight. The Lead's trigger: ladder step 3 and suspension decisions. Message to the team: \"Numbers look right; I'm reading unless the ladder hits step 3.\"",
+  "steps": [
+   "Define YOUR trigger point for the delegated work (the rung/condition that summons you).",
+   "Declare it to the team in writing, with the corollary: below the trigger, the machine owns it.",
+   "Physically stay away: no peeking at the mechanics, no \"just checking in\" messages.",
+   "Respond AT the trigger when it fires — visibly and fast (your response speed teaches the trigger's meaning).",
+   "After the storm, review: was the trigger set at the right altitude? Adjust and document."
+  ],
+  "verification": [
+   "Trigger declared in writing",
+   "Zero sub-trigger interference",
+   "Trigger response demonstrated"
+  ],
+  "qualityBar": [
+   "Delegation that isn't designed is just absence; designed delegation is infrastructure."
+  ],
+  "pitfalls": [
+   "Touching daily mechanics on day nine — you teach the machine it isn't trusted, and own it forever."
+  ],
+  "links": "PM Lesson Day 78",
+  "signoff": "Self-certified"
+ },
+ {
+  "day": 79,
+  "title": "Week Eleven Review (Mid-Storm Triage)",
+  "part": "Days 61–90",
+  "week": 11,
+  "isWeekReview": true,
+  "objective": "Mid-storm review = triage, not retrospection: what's breaking, what's boring (good), what's my next trigger point.",
+  "context": "",
+  "steps": [
+   "Fifteen minutes, three written answers: what's breaking? what's boring (boring = healthy)? what's my next trigger point?",
+   "Fix only what's breaking; leave the boring alone (resist tuning mid-storm).",
+   "Confirm next week's stations with the rota.",
+   "Send the manager a one-line storm status (all-green or specific reds only)."
+  ],
+  "verification": [
+   "Three answers written",
+   "Next trigger confirmed",
+   "Status sent"
+  ],
+  "qualityBar": [
+   "Mid-storm improvisation is how calm machines break — touch nothing that works."
+  ],
+  "pitfalls": [],
+  "links": "PM Lesson Day 79",
+  "signoff": "Self-certified"
+ },
+ {
+  "day": 80,
+  "title": "Execute Deadline Day (Consequences With Presence)",
+  "part": "Days 61–90",
+  "week": 12,
+  "isWeekReview": false,
+  "objective": "Run the campaign deadline: exemptions applied, communicate-before-act, reversible suspensions, sample verification, same-day reporting. The leader's job is presence and calm.",
+  "context": "Day Eighty. 96.4% complete; 61 unreviewed: 4 exemptions, comms 2h before action, ARM locks (reversible — 3 were managers on leave), 52 reviewed-and-unlocked by Wednesday, 9 HR-data tickets. The Security Lead executed the policy personally.",
+  "steps": [
+   "Apply the pre-approved exemption list (documented, re-review dates).",
+   "Send the pre-written communication TWO HOURS before action: what happens, when, how to fix, who to call.",
+   "Execute via REVERSIBLE actions (lock/suspend, never delete); verify a 5-user sample after execution.",
+   "Report same day upward: completion %, exemption list, suspension count, unlock SLA.",
+   "Process unlocks same-day as reviews complete; convert non-responsive remainder into data-fix tickets (HR), with access staying suspended until fixed."
+  ],
+  "verification": [
+   "Exemptions documented",
+   "Comms before act",
+   "Suspensions reversible + sampled",
+   "Same-day report",
+   "Remainder ticketed (not lingering)"
+  ],
+  "qualityBar": [
+   "When the risk owner personally executes the published consequence, policy becomes culture."
+  ],
+  "pitfalls": [
+   "Deleting instead of suspending (real life needs undo).",
+   "Silent actions then explanations (order matters)."
+  ],
+  "links": "PM Lesson Day 80",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 81,
+  "title": "Close the Audit and Redistribute the Credit",
+  "part": "Days 61–90",
+  "week": 12,
+  "isWeekReview": false,
+  "objective": "Close fieldwork with zero formal findings (management actions only); make the credit travel DOWN with specifics — mechanism + person.",
+  "context": "Day Eighty-One. Result: zero formal findings, three management actions (all self-identified, remediated). Lead auditor to the CIO: \"Cleanest access-control operation we've tested this year — and the fastest to evidence.\"",
+  "steps": [
+   "Confirm all findings/management actions have owners, dates, and evidence.",
+   "Send the team the result — with the quote and SPECIFICS: which mechanisms (transport board, evidence machine, quality rubric) and whose ideas produced them.",
+   "Name contributors to the client Security Lead in writing (not just \"the team\").",
+   "Tell your manager which mechanisms to defend at budget season — audits are won by systems, and systems have authors.",
+   "Log the whole arc in the failure-modes ledger (what would we do differently BEFORE next season)."
+  ],
+  "verification": [
+   "Actions closed with evidence",
+   "Team credited with specifics",
+   "Client told who built what",
+   "Lessons logged"
+  ],
+  "qualityBar": [
+   "Leaders who bank audit credit personally stop receiving it — credit travels down, results travel up."
+  ],
+  "pitfalls": [
+   "Accepting \"great audit\" as a personal win (it's a system win — name the system)."
+  ],
+  "links": "PM Lesson Day 81",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 82,
+  "title": "Run the Scheduled Residue Recovery",
+  "part": "Days 61–90",
+  "week": 12,
+  "isWeekReview": false,
+  "objective": "Execute the post-storm recovery that was pre-scheduled on Day 74: rest days, deadline moves, public recognition with specifics.",
+  "context": "Day Eighty-Two. Chloe: two recovery days + stretch deadline moved. Tom: surge recognized in the client review. Jordan: named in standup with a specific contribution. Grace: tired and proud — the correct combination.",
+  "steps": [
+   "Execute every recovery action scheduled on Day 74 (rest days taken, deadlines moved).",
+   "Give public recognition with SPECIFICS (\"your same-day rejection verification held the SLA at 100% during peak\" — not \"great job\").",
+   "Hold short check-ins with the heaviest carriers: acknowledgment, one strength, \"what do you need?\"",
+   "Update the surge roster: who thrived under pressure (your next storm's first calls)."
+  ],
+  "verification": [
+   "All recovery actions executed",
+   "≥3 specific recognitions delivered",
+   "Surge roster updated"
+  ],
+  "qualityBar": [
+   "The quarter's last impression on the team is the residue week, not the deadline day."
+  ],
+  "pitfalls": [
+   "Recovery days quietly cancelled under \"business as usual.\""
+  ],
+  "links": "PM Lesson Day 82",
+  "signoff": "Self-certified"
+ },
+ {
+  "day": 83,
+  "title": "Report the Quarter in Three Layers",
+  "part": "Days 61–90",
+  "week": 12,
+  "isWeekReview": false,
+  "objective": "Produce the quarterly numbers in three languages: the executive trio, the management tree, the team story.",
+  "context": "Day Eighty-Three. Quarter: tickets −14%, SLA 99.1%, zero production P1s, zero audit findings, SoD violations −21%, automation 14 hrs/month, cost/ticket −18%, zero attrition, one promotion, one turnaround. The trio Ellen repeats: zero findings, cost down, zero resignations.",
+  "steps": [
+   "Executive layer: three numbers, chosen because the executive will REPEAT them (risk, cost, people). Everything else is appendix.",
+   "Management layer: full KPI-tree deltas with causes annotated.",
+   "Team layer: the same data as a story in the team's vocabulary — what WE did, named contributions, what WE build next.",
+   "Distribute each layer through its channel (steering / service review / team meeting)."
+  ],
+  "verification": [
+   "Three layers produced",
+   "Each through its channel",
+   "Team story delivered in person"
+  ],
+  "qualityBar": [
+   "Same data, three languages — fluency in all three is the lead's job, not the analyst's."
+  ],
+  "pitfalls": [
+   "One 40-slide deck for all three audiences (each finds it useless in its own way)."
+  ],
+  "links": "PM Lesson Day 83",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 84,
+  "title": "Start the Successor's Question Ledger",
+  "part": "Days 61–90",
+  "week": 12,
+  "isWeekReview": false,
+  "objective": "Begin formal shadowing with a QUESTION LEDGER: the successor captures every question they can't answer from the room; triage each (documentation / shadowing / real gap).",
+  "context": "Day Eighty-Four. Sam's first day: eleven questions by day's end — half about WHY things worked. Six answered by assigned reading, three by scheduled shadowing, two were REAL gaps — filled into the ledger that night.",
+  "steps": [
+   "Have the successor attend every meeting with the single task: write every question they cannot answer from the room.",
+   "End of day, triage each question: (a) answerable from documentation — assign the reading with a date; (b) answerable by shadowing — schedule it; (c) REAL GAP — document it now, tonight.",
+   "The gaps define the handover's true scope — everything else is paperwork.",
+   "Repeat daily until handover; watch the question rate fall (it's your readiness metric)."
+  ],
+  "verification": [
+   "Ledger started",
+   "Every question triaged with an owner/date",
+   "≥1 real gap documented"
+  ],
+  "qualityBar": [
+   "Successor questions are the cheapest audit of your documentation you'll ever get."
+  ],
+  "pitfalls": [
+   "Answering questions verbally as they arise (they evaporate; the ledger makes them assets)."
+  ],
+  "links": "PM Lesson Day 84",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 85,
+  "title": "Complete the Succession Ledger",
+  "part": "Days 61–90",
+  "week": 12,
+  "isWeekReview": false,
+  "objective": "Finish the nine-section succession ledger, including the failure-modes section — written for a successor who is smart but has NO memory of your context.",
+  "context": "Day Eighty-Five. Nine sections completed: meetings, stakeholders, escalations, metrics, calendar-of-controls, risks, rosters, playbooks, failure modes. Rule: assume the reader is smart but context-free.",
+  "steps": [
+   "Verify all nine sections complete (template in Appendix C): meetings / stakeholders / escalations / metrics / calendar-of-controls / risks / rosters / playbooks / failure-modes.",
+   "The failure-modes section: every mistake this quarter + lesson — YOURS FIRST, named and dated.",
+   "Add the unwritten-rules annex: things never documented but always done (timezone respect, festival-calendar rota, the standing review question).",
+   "Test with the cold-read test: have someone OUTSIDE the workstream follow the ledger to run one recurring meeting. Confusion = rewrite that section.",
+   "Hand the ledger to your manager too — succession transparency is a retention argument."
+  ],
+  "verification": [
+   "9 sections complete",
+   "Failure modes include leader's own first",
+   "Unwritten-rules annex",
+   "Cold-read test passed"
+  ],
+  "qualityBar": [
+   "The ledger's quality is measured by how LITTLE assistance the successor needs — that's the bar."
+  ],
+  "pitfalls": [
+   "Ledgers written for an audience of yourself (you already know the context — the reader doesn't)."
+  ],
+  "links": "PM Lesson Day 85",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 86,
+  "title": "Week Twelve Review",
+  "part": "Days 61–90",
+  "week": 12,
+  "isWeekReview": true,
+  "objective": "",
+  "context": "",
+  "steps": [
+   "Five weekly answers; deferral audit.",
+   "Confirm the final week is staged: audit closed, campaign closed, quarter banked, ledger near-complete.",
+   "Name the one big thing: the successor runs everything next week."
+  ],
+  "verification": [
+   "Everything staged",
+   "Final week = successor-in-chair"
+  ],
+  "qualityBar": [],
+  "pitfalls": [],
+  "links": "PM Lesson Day 86",
+  "signoff": "Self-certified"
+ },
+ {
+  "day": 87,
+  "title": "Successor Runs the Standup",
+  "part": "Days 61–90",
+  "week": 13,
+  "isWeekReview": false,
+  "objective": "The successor runs the daily rhythm meeting — the first and most observable rite of passage.",
+  "context": "Day Eighty-Seven. Sam ran it: format intact, real-time reprioritization correct, one neutral clarifying question that made a defensive update self-correct. The informal verdict: \"He's ready.\"",
+  "steps": [
+   "Hand the standup to the successor with one instruction: \"Same format. It's yours.\"",
+   "Observe ONLY: format discipline, listening, real-time prioritization, tone. (Do not rescue.)",
+   "Debrief after: one praise (specific), one correction.",
+   "Note what they caught that you didn't — that's your ledger verification."
+  ],
+  "verification": [
+   "Successor ran full meeting",
+   "Zero rescues by you",
+   "Debrief done"
+  ],
+  "qualityBar": [
+   "The rhythm meeting exercises every leadership muscle and is 100% observable — everything else follows from it."
+  ],
+  "pitfalls": [
+   "Whispering corrections mid-meeting (you just taught the team to route around the new chair)."
+  ],
+  "links": "PM Lesson Day 87",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 88,
+  "title": "Simulate Then Vanish (Escalation Handover)",
+  "part": "Days 61–90",
+  "week": 13,
+  "isWeekReview": false,
+  "objective": "Transfer incident command with the exact sequence: one scripted bridge simulation → one real low-stakes ticket → vanish from the next one.",
+  "context": "Day Eighty-Eight. Sam ran a simulated P2 (declare, owners, checkpoints, phone confirmation before downgrade — the correct instinct), then a REAL P3 solo. The one correction: timeline notes written after the fact — during incidents, the log lives or it lies.",
+  "steps": [
+   "Script one bridge simulation with your successor commanding: declare, assign, facts-only, checkpoints, downgrade criteria.",
+   "Debrief: one praise / one correction (verify the timeline-logging habit specifically).",
+   "Assign one REAL low-stakes ticket, observed from a distance.",
+   "Debrief again.",
+   "VANISH from the next incident — no observation channel, no check-in. Confidence is transferred in exactly that sequence: simulate → observe real → solo."
+  ],
+  "verification": [
+   "Simulation commanded",
+   "Real ticket executed solo",
+   "Zero visibility on the next one"
+  ],
+  "qualityBar": [
+   "If you can't vanish without anxiety, the handover isn't done — theirs OR yours."
+  ],
+  "pitfalls": [
+   "Skipping the simulation (\"they've seen me do it\" — watching is not doing)."
+  ],
+  "links": "PM Lesson Day 88",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 89,
+  "title": "Successor Runs the Service Review",
+  "part": "Days 61–90",
+  "week": 13,
+  "isWeekReview": false,
+  "objective": "The successor delivers the stakeholder review — their numbers, their risks, their asks — and answers the standing question live.",
+  "context": "Day Eighty-Nine. Sam presented to the Security Lead; answered \"what problem haven't I asked about?\" with a self-identified gap plus his own fix; the approval came with one condition — the question stays on the agenda forever.",
+  "steps": [
+   "The successor builds the three slides themselves (numbers / risks / asks). Review once, edit lightly.",
+   "They present; you attend as a silent attendee in the client's eyes — let the stakeholder interact with THEM.",
+   "The standing question (\"what problem haven't I asked about?\") must be answered live with something self-identified.",
+   "Debrief: if the stakeholder added a CONDITION rather than a caveat, the handover is real."
+  ],
+  "verification": [
+   "Successor-authored deck",
+   "They delivered it",
+   "Standing question answered live",
+   "Stakeholder condition (not caveat) received"
+  ],
+  "qualityBar": [
+   "The rite of passage is the stakeholder relationship transferring — watch for the client speaking TO them, not through them."
+  ],
+  "pitfalls": [
+   "You answering questions mid-review (you just re-hired yourself as the interface)."
+  ],
+  "links": "PM Lesson Day 89",
+  "signoff": "Trainer"
+ },
+ {
+  "day": 90,
+  "title": "Sign the Handover",
+  "part": "Days 61–90",
+  "week": 13,
+  "isWeekReview": false,
+  "objective": "Execute the formal handover: four signatures (successor, outgoing lead, engagement manager, client Security Lead) on one page; the team passes the torch; the final commitment is made.",
+  "context": "Day Ninety. The one-page document states: the machine runs, the humans are healthy, the numbers are green, the storm playbook exists, the ledger answers the rest. The final commitment to the outgoing lead: find the thing that's FAKE in your own operation and fix it out loud — then write your successor a journal like this one.",
+  "steps": [
+   "Prepare the one-page handover summary: machine status (rhythms running), humans (roster/health), numbers (KPI tree latest), storm playbook reference, ledger location.",
+   "Get four signatures: successor, you, engagement manager, client Security Lead — same day, same document.",
+   "Facilitate the team's torch-passing (the cards, the trilogy inscription, the five-part handoff note from the offshore pod — addressed to the successor).",
+   "Extract your final commitment from the outgoing lead in writing (their challenge to you).",
+   "Schedule your OWN day-30/60/90 checkpoints with your manager — the takeover cycle restarts with you as the incumbent."
+  ],
+  "verification": [
+   "Four signatures same day",
+   "One-pager archived",
+   "Team torch-pass done",
+   "Your 30/60/90 checkpoints calendared"
+  ],
+  "qualityBar": [
+   "A handover is complete when the successor runs the review, the bridge, and the standup — and the client treats them as the interface."
+  ],
+  "pitfalls": [
+   "\"Handover\" as a meeting instead of signatures and succession of visible authority."
+  ],
+  "links": "FINAL PM LESSON Day 90",
+  "signoff": "All four parties"
+ }
+]

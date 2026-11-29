@@ -1,0 +1,218 @@
+[
+ {
+  "day": 5,
+  "title": "Pull today's values for the KPI tree",
+  "cards": [
+   {
+    "metric": "Risk branch: SoD violations and aging",
+    "where": [
+     {
+      "app": "GRC 12 (Fiori / NWBC)",
+      "path": "Access Control > Access Management > Reports and Analytics > Risk Analysis and Remediation > Access Risk Analysis (confirm)"
+     }
+    ],
+    "read": "Run at user or role level, risk level High and Critical. Record the count and the date as the baseline.",
+    "watch": "Save the report variant so the same query is rerun next quarter."
+   },
+   {
+    "metric": "Risk branch: mitigations expiring under 60 days",
+    "where": [
+     {
+      "app": "GRC 12",
+      "path": "Access Control > Access Management > Reports and Analytics > Mitigation reports (confirm)"
+     }
+    ],
+    "read": "Filter on valid-to date within 60 days.",
+    "watch": "Blank owner or monitor columns are findings by themselves."
+   },
+   {
+    "metric": "Service branch: ticket volume, SLA %, reopen rate",
+    "where": [
+     {
+      "app": "Your ITSM tool (not SAP)",
+      "path": "Standard dashboard or report export"
+     }
+    ],
+    "read": "Take the figure for the last full quarter and date it.",
+    "watch": "Do not mix months. One baseline period for every metric."
+   }
+  ]
+ },
+ {
+  "day": 9,
+  "title": "Evidence for the Transport Review Board",
+  "cards": [
+   {
+    "metric": "What is queued for production",
+    "where": [
+     {
+      "app": "SAP GUI",
+      "path": "STMS > Import Overview > production system > import queue"
+     }
+    ],
+    "read": "Each request number, owner, description and target. This is the agenda list.",
+    "watch": "Anything in the queue without a ticket reference is a send-back."
+   },
+   {
+    "metric": "What a transport contains",
+    "where": [
+     {
+      "app": "SAP GUI",
+      "path": "SE09 or SE10 (Transport Organizer) > request > objects list"
+     }
+    ],
+    "read": "Object types: roles, authorization objects, programs or customizing.",
+    "watch": "Role transports: also confirm the profile generated green (PFCG > Authorizations tab)."
+   }
+  ]
+ },
+ {
+  "day": 10,
+  "title": "Raw EAM evidence",
+  "cards": [
+   {
+    "metric": "Sessions, reason codes, durations, review timeliness",
+    "where": [
+     {
+      "app": "GRC 12",
+      "path": "Access Control > Access Management > Emergency Access Management > Reports (log summary and consolidated log) (confirm)"
+     }
+    ],
+    "read": "Export the quarter. Compute the four stats on the Day 10 page from the raw rows.",
+    "watch": "Use the export, not the dashboard tile."
+   },
+   {
+    "metric": "Standing firefighter assignments",
+    "where": [
+     {
+      "app": "GRC 12",
+      "path": "Emergency Access Management > Firefighter ID and owner assignments (confirm)"
+     },
+     {
+      "app": "SAP GUI",
+      "path": "SUIM > Users by Complex Selection Criteria, filter on the FF role"
+     }
+    ],
+    "read": "Any user holding an FF role outside an active request.",
+    "watch": "Record owner and removal date in the one-pager."
+   },
+   {
+    "metric": "Four raw session logs",
+    "where": [
+     {
+      "app": "GRC 12",
+      "path": "Emergency Access Management > Log Report > open a session > Executed Transactions and Changed Data (confirm)"
+     }
+    ],
+    "read": "Every action in the session, classified in-scope, out-of-scope or read-only.",
+    "watch": "Open the full log. The summary hides the detail."
+   }
+  ]
+ },
+ {
+  "day": 11,
+  "title": "Modelling the access review campaign",
+  "cards": [
+   {
+    "metric": "Projected rejection volume",
+    "where": [
+     {
+      "app": "GRC 12",
+      "path": "Access Control > Access Management > Reports and Analytics > Access Risk Analysis, full user population (confirm)"
+     }
+    ],
+    "read": "Total users, violation count and the managers who own the most users.",
+    "watch": "Peak load follows the managers with large teams. Plan removals around them."
+   },
+   {
+    "metric": "Campaign configuration",
+    "where": [
+     {
+      "app": "GRC 12",
+      "path": "Access Control > Access Management > User Access Review > Review requests and the periodic review setup (confirm)"
+     }
+    ],
+    "read": "Reviewer assignment, reminder schedule and reviewer-less users.",
+    "watch": "Reviewer-less users are the cause of most late campaigns."
+   }
+  ]
+ },
+ {
+  "day": 23,
+  "title": "Where each audit artifact lives",
+  "cards": [
+   {
+    "metric": "Evidence inventory",
+    "where": [
+     {
+      "app": "GRC 12",
+      "path": "ARM: Access Request Management > Reports > request audit trail (confirm)"
+     },
+     {
+      "app": "GRC 12",
+      "path": "UAR: User Access Review > completed review requests (confirm)"
+     },
+     {
+      "app": "GRC 12",
+      "path": "EAM: log reports (see Day 10)"
+     },
+     {
+      "app": "SAP GUI",
+      "path": "Change samples: SE09 / STMS history"
+     }
+    ],
+    "read": "One row per artifact: source, report path, owner, production date.",
+    "watch": "Date every export. Undated evidence is rejected by auditors."
+   }
+  ]
+ },
+ {
+  "day": 32,
+  "title": "Scheduling the evidence routines",
+  "cards": [
+   {
+    "metric": "Scheduled exports",
+    "where": [
+     {
+      "app": "GRC 12",
+      "path": "Access Control > Access Management > Reports and Analytics > report variant > Schedule in background (confirm)"
+     },
+     {
+      "app": "SAP GUI",
+      "path": "SM36 to define a job, SM37 to check results"
+     }
+    ],
+    "read": "Job status, last run and recipient list. Add yourself as a recipient.",
+    "watch": "A job that finished with no output file is a failed job. Check the file."
+   }
+  ]
+ },
+ {
+  "day": 33,
+  "title": "Checking mitigations are alive",
+  "cards": [
+   {
+    "metric": "List of open mitigations",
+    "where": [
+     {
+      "app": "GRC 12",
+      "path": "Access Control > Access Management > Reports and Analytics > Mitigation assignment reports (confirm)"
+     }
+    ],
+    "read": "Per mitigation: owner, monitor, valid-to date, linked violations.",
+    "watch": "Expired but still assigned is the main finding."
+   },
+   {
+    "metric": "Reassigning a dead owner or monitor",
+    "where": [
+     {
+      "app": "GRC 12",
+      "path": "Access Control > Master Data > Mitigation Controls > Monitors and approvers (confirm)"
+     }
+    ],
+    "read": "Update the same day and record the change.",
+    "watch": "Backfilled evidence is labelled RETROSPECTIVE. Never date it earlier."
+   }
+  ]
+ }
+]

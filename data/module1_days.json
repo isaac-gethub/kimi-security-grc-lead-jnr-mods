@@ -1,0 +1,3150 @@
+[
+ {
+  "day": 1,
+  "title": "Survive Day One: Access, Safety Rules, and the Notebook",
+  "part": "Learning the Gate",
+  "week": 1,
+  "isWeekReview": false,
+  "objective": "Survive day one: get your access, learn the safety rules, and start the notebook you will keep for ninety days.",
+  "context": "Your first day on a security workstream sets the habits the whole engagement will audit later. The account provides a laptop, a badge, and a stack of requests; your job is to convert chaos into a roster, a notebook, and three safety rules you never break.",
+  "steps": [
+   "Collect and inventory every access item: laptop, badge, VPN, SAP GUI, ARM, and the war-room roster; log each with its request reference and date received.",
+   "Open the notebook (physical or approved digital) and create the standing sections: daily log, questions, errors-and-lessons, wins, and the escalation rule.",
+   "Read the account's three safety rules aloud and copy them into the notebook's front page: never touch production access without a ticket, never share credentials, never close anything without evidence.",
+   "Meet your lead and confirm the watch roster cell you own this week (morning check, queue triage, or shadowing).",
+   "Write the day's one-page summary before leaving: what you got, what you touched, what you don't understand yet."
+  ],
+  "verification": [
+   "All access items logged with request references",
+   "Notebook opened with five standing sections",
+   "Safety rules copied to the front page",
+   "Watch roster cell confirmed with the lead",
+   "One-page day summary written",
+   "No production system touched without a ticket"
+  ],
+  "qualityBar": [
+   "Every access item has a request reference, not just a verbal 'you're set'.",
+   "The notebook exists before the first task starts — habits precede work.",
+   "The question list is honest; day-one confusion is data, not shame."
+  ],
+  "pitfalls": [
+   "Logging access from memory at day's end instead of as it arrives",
+   "Writing safety rules as intentions rather than front-page constraints",
+   "Waiting to be told what your roster cell is"
+  ],
+  "links": "STORY: Day 1 — The Gate and the Notebook · REGISTER: watch roster · TOOLKIT: notebook template, escalation rule"
+ },
+ {
+  "day": 2,
+  "title": "Learn the Access Request Lifecycle",
+  "part": "Learning the Gate",
+  "week": 1,
+  "isWeekReview": false,
+  "objective": "Learn the access request lifecycle end to end, from business need to provisioned role.",
+  "context": "Everything on a security workstream is downstream of the request lifecycle: need, approval, risk check, provisioning, verification. Learn it as a machine with stages and failure points, not as a form.",
+  "steps": [
+   "Trace one real request from submission to provisioning: record each stage, its owner, its system, and its timestamp.",
+   "Identify where SoD risk analysis happens in the flow and what happens when the check returns a conflict.",
+   "Record the request states (submitted, approved, risk-checked, provisioned, closed) and who can move each transition.",
+   "Find the lifecycle's two known leak points (your lead will name them; verify them against one real stalled request).",
+   "Draw the lifecycle on one notebook page with owners and systems labeled."
+  ],
+  "verification": [
+   "One request traced end to end with timestamps",
+   "Risk-check stage located and conflict path recorded",
+   "All states and transition owners listed",
+   "Two leak points verified against a real request",
+   "Lifecycle diagram on one page",
+   "Diagram confirmed accurate by the lead"
+  ],
+  "qualityBar": [
+   "The diagram fits one page and a stranger could trace a request from it.",
+   "Leak points are verified against real data, not just repeated from the briefing.",
+   "Owners are named people, not departments."
+  ],
+  "pitfalls": [
+   "Drawing the idealized flow from documentation instead of the real one from a traced request",
+   "Skipping the conflict path because it 'rarely happens'",
+   "Recording departments where names belong"
+  ],
+  "links": "STORY: Day 2 — The Request Machine · TOOLKIT: request lifecycle map · SYSTEM: ARM"
+ },
+ {
+  "day": 3,
+  "title": "Handle Your First 1:1 With the Security Lead",
+  "part": "Learning the Gate",
+  "week": 1,
+  "isWeekReview": false,
+  "objective": "Handle your first 1:1 with the security lead and leave with a working contract.",
+  "context": "The first 1:1 sets expectations both directions: what the lead needs from you (reliability, escalation speed, evidence) and what you need from the lead (the twenty-minute rule, a watch roster cell, honest review).",
+  "steps": [
+   "Prepare three items before the meeting: your notebook's question list, your understanding of your roster cell, and one thing you want to own by Day 90.",
+   "Ask for the escalation rule explicitly: how long you struggle before raising a hand, and through which channel.",
+   "Confirm the review rhythm (weekly scorecard, mid-program review) and how growth areas will be stated.",
+   "Write the working contract down afterward and confirm it by message: roster cell, escalation rule, review rhythm, Day-90 goal."
+  ],
+  "verification": [
+   "Three items prepared before the meeting",
+   "Escalation rule stated in minutes and channel",
+   "Review rhythm confirmed with dates",
+   "Day-90 goal named aloud",
+   "Contract written and confirmed same day",
+   "Next 1:1 scheduled"
+  ],
+  "qualityBar": [
+   "The contract is written, dated, and confirmed — verbal agreements evaporate.",
+   "Your Day-90 goal is concrete enough to be checked (run one campaign lane alone, not 'grow').",
+   "You asked at least one question that risked sounding basic."
+  ],
+  "pitfalls": [
+   "Leaving the 1:1 with vibes instead of a written contract",
+   "Nominating a Day-90 goal too vague to verify",
+   "Hiding your question list to seem prepared"
+  ],
+  "links": "STORY: Day 3 — The First Contract · TOOLKIT: 1:1 agenda template · REGISTER: watch roster"
+ },
+ {
+  "day": 4,
+  "title": "Deliver Your First Standup Update",
+  "part": "Learning the Gate",
+  "week": 1,
+  "isWeekReview": false,
+  "objective": "Deliver your first standup update in the account's format: done, doing, blocked, all in ninety seconds.",
+  "context": "Standups run on the register, not on memory. Your update is a micro-report: short, evidence-flavored, and honest about blocks — the format you'll use for ninety days.",
+  "steps": [
+   "Watch one full standup before your first update; note the order, the time per person, and how blocks are phrased.",
+   "Prepare your update from your notebook: yesterday's done (with references), today's doing, your block (with what you've tried).",
+   "Deliver it inside ninety seconds; end blocks with a question or an owner, never with a shrug.",
+   "Log the update in your notebook afterward, including anything you forgot to say."
+  ],
+  "verification": [
+   "One standup observed before speaking",
+   "Update prepared from the notebook",
+   "Delivered inside ninety seconds",
+   "Block stated with attempts and an owner",
+   "Update logged afterward",
+   "No surprises raised that the lead first heard at standup"
+  ],
+  "qualityBar": [
+   "Blocks arrive with what you tried and who you need — never naked.",
+   "Done items carry references (ticket, log, document), not adjectives.",
+   "Ninety seconds is a hard ceiling; practice out loud once."
+  ],
+  "pitfalls": [
+   "Reporting from memory instead of the notebook",
+   "Letting a block end without a named owner or question",
+   "Exceeding the time because 'today was complicated'"
+  ],
+  "links": "STORY: Day 4 — Ninety Seconds · TOOLKIT: standup format card · REGISTER: action log"
+ },
+ {
+  "day": 5,
+  "title": "Read the SoD Risk Rulebook",
+  "part": "Learning the Gate",
+  "week": 1,
+  "isWeekReview": false,
+  "objective": "Read the SoD risk rulebook well enough to explain five risks to a stranger.",
+  "context": "The rulebook is the security workstream's physics: which transaction combinations create which risks, rated how, mitigated by what. You will use it daily; start by owning five risks cold.",
+  "steps": [
+   "Read the rulebook's structure first: how risks are numbered, rated, and mapped to business functions.",
+   "Pick the five highest-rated risks in your estate's scope and write each as a plain-language sentence (who could do what, and why it matters).",
+   "For each of the five, find one real conflicting user from the current user data and record the example (anonymized) in your notebook.",
+   "Explain the five risks to a colleague or your lead in two minutes total; note every place you stumbled.",
+   "File the rulebook version and date in your notebook — rulebooks change, and version is evidence."
+  ],
+  "verification": [
+   "Rulebook structure summarized in the notebook",
+   "Five top risks written in plain language",
+   "One real example found per risk",
+   "Two-minute explanation delivered",
+   "Stumble points logged for review",
+   "Rulebook version and date recorded"
+  ],
+  "qualityBar": [
+   "Plain-language sentences pass the stranger test — a non-SAP manager could act on them.",
+   "Real examples come from actual user data, not the rulebook's illustrations.",
+   "The version is recorded; a rulebook citation without a version is a rumor."
+  ],
+  "pitfalls": [
+   "Memorizing risk IDs without the plain-language meaning",
+   "Using the vendor's generic examples instead of estate data",
+   "Ignoring the version stamp"
+  ],
+  "links": "STORY: Day 5 — The Physics of Conflict · TOOLKIT: rulebook summary sheet · SYSTEM: rulebook, user master data"
+ },
+ {
+  "day": 6,
+  "title": "Set Up Your Study System and Learn EAM",
+  "part": "Learning the Gate",
+  "week": 1,
+  "isWeekReview": false,
+  "objective": "Set up your study system and learn the EAM module's purpose, flow, and vocabulary.",
+  "context": "Firefighter operations (EAM) are the security workstream's highest-risk daily duty. Before you touch the queue, build the study system that will carry all ninety days: spaced review, error log, and a growing glossary.",
+  "steps": [
+   "Set up the study system: thirty minutes daily, a spaced-review list, and the error log that will become your best teacher.",
+   "Learn the EAM flow's four legs: checkout (with reason code), session (the work), report (what was done), review (independent sign-off within the standard).",
+   "Write the EAM glossary: firefighter ID, owner, controller, reviewer, delegate, session log, reason code.",
+   "Find the review timeliness standard for this estate (hours) and record it with its source.",
+   "Add three EAM questions to your question list for the next 1:1."
+  ],
+  "verification": [
+   "Study system running with daily slot",
+   "Four legs written from memory",
+   "Glossary started with seven terms",
+   "Review standard recorded with source",
+   "Three questions queued",
+   "Error log created and dated"
+  ],
+  "qualityBar": [
+   "The four legs are explainable from memory, with the why: independence between doing and reviewing.",
+   "The timeliness standard carries its source (policy, contract, or lead), not folklore.",
+   "The error log exists before the first error — it is a net, not a confession."
+  ],
+  "pitfalls": [
+   "Reading about EAM without writing the four legs down",
+   "Treating the review leg as paperwork instead of the control's point",
+   "Deferring the study system until 'things calm down'"
+  ],
+  "links": "STORY: Day 6 — The Firefighter's Four Legs · SYSTEM: EAM · TOOLKIT: study system, glossary"
+ },
+ {
+  "day": 7,
+  "title": "Week One Review",
+  "part": "Learning the Gate",
+  "week": 1,
+  "isWeekReview": true,
+  "objective": "Run your first week review: scorecard, lessons, and next week's one priority.",
+  "context": "Sundays are for the review: what got done, what got learned, what changes next week. The weekly review is the habit that compounds; week one sets the template.",
+  "steps": [
+   "Gather the week's artifacts: notebook daily pages, question list, error log, wins column.",
+   "Score the week honestly: tasks completed versus committed, escalations made versus needed, errors logged.",
+   "Write three lessons in the lessons column, each as a rule future-you can execute.",
+   "Pick next week's single priority and write it where Monday-morning-you will see it.",
+   "Send your lead the two-line version: week's headline and next week's priority."
+  ],
+  "verification": [
+   "Week's artifacts gathered in one place",
+   "Scorecard completed honestly",
+   "Three executable lessons written",
+   "Next week's one priority chosen",
+   "Two-line summary sent to lead",
+   "Review done before Monday"
+  ],
+  "qualityBar": [
+   "Lessons are rules ('escalate confusion at minute twenty'), not observations ('things were confusing').",
+   "The scorecard records misses; a clean first-week scorecard is a red flag, not a triumph.",
+   "One priority, not five — the review's job is focus."
+  ],
+  "pitfalls": [
+   "Skipping the review because week one felt unproductive",
+   "Writing lessons as observations instead of executable rules",
+   "Carrying five priorities into week two"
+  ],
+  "links": "STORY: Day 7 — The First Review · TOOLKIT: weekly scorecard · REGISTER: none yet"
+ },
+ {
+  "day": 8,
+  "title": "Interview HR and Map the JML Process",
+  "part": "Learning the Gate",
+  "week": 2,
+  "isWeekReview": false,
+  "objective": "Interview HR and map the joiner-mover-leaver process as the security machine sees it.",
+  "context": "Half of access risk is HR data in disguise: leavers with live access, movers carrying old roles, joiners over-provisioned 'temporarily'. Map the JML process from HR's mouth, not from the documentation.",
+  "steps": [
+   "Book thirty minutes with the HR operations owner; bring five questions, not a survey.",
+   "Map the leaver flow: resignation to HR record to notification to access removal — with the systems and the handoffs labeled.",
+   "Find the leaver-notification lag: how long between HR record and the security team's knowledge, in real cases.",
+   "Map movers and joiners the same way; note where 'temporary' access is born.",
+   "Write the map on one page and confirm it with HR: 'Is this what actually happens?'"
+  ],
+  "verification": [
+   "HR interview completed with notes",
+   "Leaver flow mapped with handoffs",
+   "Notification lag quantified from real cases",
+   "Mover and joiner flows mapped",
+   "Map confirmed by HR",
+   "One improvement candidate logged"
+  ],
+  "qualityBar": [
+   "The lag is measured from real leaver cases (dates), not from the process document's promises.",
+   "HR confirms the map — the point is what actually happens.",
+   "Handoffs show who notifies whom, in which system, with what trigger."
+  ],
+  "pitfalls": [
+   "Mapping from the process document instead of the interview",
+   "Accepting 'we notify them immediately' without checking real dates",
+   "Ignoring movers because leavers feel riskier"
+  ],
+  "links": "STORY: Day 8 — Where Access Risk Is Born · SYSTEM: HR feed, ARM · TOOLKIT: JML map template"
+ },
+ {
+  "day": 9,
+  "title": "Shadow the Support Ticket Queue",
+  "part": "Learning the Gate",
+  "week": 2,
+  "isWeekReview": false,
+  "objective": "Shadow the support ticket queue to learn what actually breaks and how users actually behave.",
+  "context": "The ticket queue is the estate's unfiltered voice: access errors, password storms, 'urgent' requests that aren't, and the patterns no report shows. A day in the queue teaches more than a week of documents.",
+  "steps": [
+   "Sit with the queue owner for a full shift; log every ticket category that appears and its frequency.",
+   "Identify the top three ticket types and ask what root cause each one signals.",
+   "Watch how the queue owner spots a suspicious request versus a routine one; write down the tells.",
+   "Find one ticket that should never have reached the queue (a process failure upstream) and trace where it was born.",
+   "Write the day's patterns page: categories, frequencies, tells, and the one upstream fix candidate."
+  ],
+  "verification": [
+   "Full shift shadowed with category log",
+   "Top three types mapped to root causes",
+   "Suspicion tells written down",
+   "One upstream-borne ticket traced",
+   "Patterns page written",
+   "Observations reviewed with queue owner"
+  ],
+  "qualityBar": [
+   "Frequencies are counted, not estimated — the queue's reality is in the distribution.",
+   "The tells list is concrete (urgency plus novelty, missing ticket references) and reusable.",
+   "The traced ticket names its birth process, not just its symptoms."
+  ],
+  "pitfalls": [
+   "Shadowing passively without counting categories",
+   "Accepting 'users are careless' as a root cause",
+   "Skipping the upstream trace because the ticket got resolved"
+  ],
+  "links": "STORY: Day 9 — The Queue's Voice · SYSTEM: ticket queue · TOOLKIT: patterns page template"
+ },
+ {
+  "day": 10,
+  "title": "Support the EAM Remediation Re-Performance",
+  "part": "Learning the Gate",
+  "week": 2,
+  "isWeekReview": false,
+  "objective": "Support the EAM remediation re-performance: rebuild the review-timeliness claim from raw timestamps.",
+  "context": "The account's first finding was firefighter reviews completed late; the remediation claims a perfect streak now. Your job: re-perform the claim from raw session logs — the audit move, learned on home turf.",
+  "steps": [
+   "Get the population: every firefighter session in the claim period, exported from the session log with its timestamps.",
+   "Rebuild the review-lag calculation yourself: session close to review completion, per session, in hours.",
+   "Handle the seams explicitly: delegates, time zones, sessions whose reports failed to generate.",
+   "Compare your rebuilt numbers to the claimed numbers; investigate every difference before asking about it.",
+   "Write the re-performance workpaper: population, method, results, seams, conclusion."
+  ],
+  "verification": [
+   "Population exported with row count",
+   "Lag calculation rebuilt independently",
+   "Seams handled and documented",
+   "Differences investigated before escalating",
+   "Workpaper written to template",
+   "Conclusion stated verdict-first"
+  ],
+  "qualityBar": [
+   "Your calculation is reproducible: another person with your workpaper gets your numbers.",
+   "Seams (delegates, time zones, failed reports) are documented, not smoothed.",
+   "The workpaper's first sentence is the verdict."
+  ],
+  "pitfalls": [
+   "Trusting the claim's workbook instead of rebuilding from raw logs",
+   "Smoothing over a seam to keep the streak pretty",
+   "Burying the verdict under four paragraphs of method"
+  ],
+  "links": "STORY: Day 10 — Re-Performing the Streak · SYSTEM: EAM session logs · TOOLKIT: re-performance workpaper template"
+ },
+ {
+  "day": 11,
+  "title": "Support the SoD Baseline Run",
+  "part": "Learning the Gate",
+  "week": 2,
+  "isWeekReview": false,
+  "objective": "Support the SoD baseline run: the conflict census the whole program will be measured against.",
+  "context": "The baseline run counts every user's rulebook conflicts — the estate's 312-conflicted-users moment. Juniors don't run the engine; juniors make the run trustworthy: parameters documented, population verified, results reproducible.",
+  "steps": [
+   "Record the run's parameters before execution: rulebook version, user population scope, transaction usage window, and date.",
+   "Verify the population: user count in scope matches an independent count from the user master.",
+   "Watch the run and log its outputs: total conflicts, conflicted users, risk rating distribution.",
+   "Spot-check three conflicted users by hand against the rulebook: do their role contents actually produce the flagged combination?",
+   "File the baseline: parameters, outputs, spot-check evidence, and the stored query for reproduction."
+  ],
+  "verification": [
+   "Parameters documented before the run",
+   "Population independently verified",
+   "Outputs logged with distributions",
+   "Three users spot-checked by hand",
+   "Baseline filed with reproduction query",
+   "Numbers match the program's announced baseline"
+  ],
+  "qualityBar": [
+   "The run is reproducible: parameters plus stored query equal the same output next quarter.",
+   "Spot-checks use the rulebook directly, not the tool's own explanation.",
+   "The distribution (highs, mediums, lows) is recorded, not just the headline count."
+  ],
+  "pitfalls": [
+   "Documenting parameters after the run from memory",
+   "Trusting the tool's user count without an independent check",
+   "Filing only the headline number"
+  ],
+  "links": "STORY: Day 11 — The Census of Conflicts · SYSTEM: SoD engine, user master · REGISTER: baseline entry"
+ },
+ {
+  "day": 12,
+  "title": "Execute the Mitigation Health-Check Calls",
+  "part": "Learning the Gate",
+  "week": 2,
+  "isWeekReview": false,
+  "objective": "Execute the mitigation health-check calls: the three-question census of all 148 mitigation assignments.",
+  "context": "Mitigations on paper die of bounced emails and vacant owners. The health check is a phone-and-message census: every assignment's owner asked three questions — do you know it, can you do it, is the evidence landing?",
+  "steps": [
+   "Get the assignment list (all 148) with owner names, mitigations, and control references.",
+   "Script the three questions and the follow-ups; keep calls under five minutes.",
+   "Log every answer in the census sheet: healthy, stale, vacant, or zombie (owner unaware), with quotes where useful.",
+   "Treat every bounced email or departed owner as a finding, not a dead end — route to the register.",
+   "Summarize the census: counts by category, the worst five cases, and the fix routes."
+  ],
+  "verification": [
+   "All 148 assignments attempted",
+   "Three-question script used consistently",
+   "Answers logged by category",
+   "Bounced contacts routed as findings",
+   "Census summarized with counts",
+   "Worst five cases have named fix routes"
+  ],
+  "qualityBar": [
+   "Every assignment has an outcome — 'couldn't reach' is logged and escalated, not silently skipped.",
+   "Categories use the program's definitions (healthy/stale/vacant/zombie), consistently applied.",
+   "The summary names fix routes, not just problems."
+  ],
+  "pitfalls": [
+   "Marking unreachable owners as healthy to finish the list",
+   "Freelancing the questions differently per call",
+   "Ending the day with findings unrouted"
+  ],
+  "links": "STORY: Day 12 — The Hundred and Forty-Eight · REGISTER: mitigation census · TOOLKIT: health-check script"
+ },
+ {
+  "day": 13,
+  "title": "Learn Offshore Collaboration Etiquette",
+  "part": "Learning the Gate",
+  "week": 2,
+  "isWeekReview": false,
+  "objective": "Learn offshore collaboration etiquette: the handoffs, the hours, and the written-first discipline.",
+  "context": "The security team spans time zones; the junior's calendar is where collaboration succeeds or silently fails. Learn the overlap hours, the async conventions, and how to write handoffs that survive sleep.",
+  "steps": [
+   "Map the team's time zones and mark the daily overlap windows on your calendar.",
+   "Learn the async convention: what gets a message, what gets a ticket, what waits for a meeting.",
+   "Write your first end-of-day handoff note: done, blocked, next, with links — for the colleague who wakes up to it.",
+   "Review a good historical handoff thread and note what made it work.",
+   "Set your status and working hours honestly in the team's tools."
+  ],
+  "verification": [
+   "Time zones and overlaps on the calendar",
+   "Async convention written in the notebook",
+   "First handoff note sent with links",
+   "One good thread studied",
+   "Working hours set in tools",
+   "No meeting scheduled outside overlap without asking"
+  ],
+  "qualityBar": [
+   "Handoff notes pass the stranger test: the receiver acts without a follow-up call.",
+   "You know which decisions need overlap time and which don't.",
+   "Your working hours in the tools match reality."
+  ],
+  "pitfalls": [
+   "Scheduling meetings in someone else's midnight without checking",
+   "Writing handoffs that require a call to decode",
+   "Letting questions sit overnight when the answer was one ticket away"
+  ],
+  "links": "STORY: Day 13 — The Overlap Hours · TOOLKIT: handoff note template · TEAM: offshore roster"
+ },
+ {
+  "day": 14,
+  "title": "Week Two Review",
+  "part": "Learning the Gate",
+  "week": 2,
+  "isWeekReview": true,
+  "objective": "Run the week two review: scorecard, the census lessons, and your first self-found process gap.",
+  "context": "Two weeks in, the review shifts from survival to pattern-finding: what did the baseline and the health check teach, and what did you spot that nobody asked you to spot?",
+  "steps": [
+   "Gather week two's artifacts: baseline filing, census sheet, handoff notes, error log.",
+   "Score the week: committed versus done, escalations, errors and their lessons.",
+   "Write three lessons as executable rules — at least one from the census's zombie findings.",
+   "Log your first self-found gap (a leak point, a documentation hole, a stale owner) with a proposed route.",
+   "Send the lead the two-line summary plus the gap."
+  ],
+  "verification": [
+   "Artifacts gathered",
+   "Scorecard honest",
+   "Three executable lessons",
+   "One self-found gap logged with route",
+   "Summary sent",
+   "Review done before Monday"
+  ],
+  "qualityBar": [
+   "The self-found gap is real and routed — the review's job is now finding, not just surviving.",
+   "Census lessons connect to the register's categories.",
+   "The scorecard shows week-over-week movement."
+  ],
+  "pitfalls": [
+   "Reporting activity instead of patterns",
+   "Keeping the self-found gap to yourself as 'not my place'",
+   "Copying last week's lessons forward"
+  ],
+  "links": "STORY: Day 14 — Week Two Review · TOOLKIT: weekly scorecard · REGISTER: findings register (first entry)"
+ },
+ {
+  "day": 15,
+  "title": "Help Build the Findings Register",
+  "part": "Learning the Gate",
+  "week": 3,
+  "isWeekReview": false,
+  "objective": "Help build the findings register: the program's single spine for every gap, owner, and date.",
+  "context": "The findings register is where observations become governable: ID, description, species, severity, owner, dates, status. Juniors build rows; the discipline learned building them is the profession.",
+  "steps": [
+   "Learn the register's schema: every column's definition and allowed values.",
+   "Enter this week's candidate findings from the census and your self-found gap, one row each, fully populated.",
+   "Apply the severity rubric to each row and record the reasoning in one line.",
+   "Check every row against the completeness rule: no row without an owner, a date, and a next action.",
+   "Review your rows with the lead and absorb every edit as a schema lesson."
+  ],
+  "verification": [
+   "Schema understood column by column",
+   "Week's findings entered completely",
+   "Severity reasoning recorded per row",
+   "Completeness rule checked",
+   "Rows reviewed with the lead",
+   "Edits logged as lessons"
+  ],
+  "qualityBar": [
+   "Every row passes the completeness rule before review.",
+   "Severity reasoning is one line of rubric logic, not a paragraph of feelings.",
+   "Edits from review get written into your schema notes."
+  ],
+  "pitfalls": [
+   "Leaving owner or date blank 'until we know more'",
+   "Rating severity by how the finding feels",
+   "Treating the lead's edits as corrections instead of curriculum"
+  ],
+  "links": "STORY: Day 15 — The Spine · REGISTER: findings register · TOOLKIT: severity rubric"
+ },
+ {
+  "day": 16,
+  "title": "Execute Your First Mitigation Verification",
+  "part": "Learning the Gate",
+  "week": 3,
+  "isWeekReview": false,
+  "objective": "Execute your first mitigation verification: prove one named mitigation actually operates.",
+  "context": "The census said who's healthy; verification says which mitigations work. Pick one assignment, define what 'operating' means for it, gather the evidence, and reach a verdict you could defend.",
+  "steps": [
+   "Choose the mitigation with the lead; write its operating definition (what exists, how often, evidenced how).",
+   "Collect the evidence: the control's outputs for the period, owner confirmation, and one independent trace.",
+   "Test the evidence against the definition row by row; note every place reality thins.",
+   "Reach a verdict (operating / partially / not operating) with the reasons in one paragraph.",
+   "File the verification: definition, evidence, verdict, and route if the verdict isn't clean."
+  ],
+  "verification": [
+   "Operating definition written before gathering",
+   "Evidence collected with an independent trace",
+   "Row-by-row test performed",
+   "Verdict reached with reasons",
+   "Verification filed",
+   "Unclean verdicts routed"
+  ],
+  "qualityBar": [
+   "The operating definition exists before evidence — no retrofitting the bar.",
+   "The independent trace doesn't come from the owner's say-so.",
+   "The verdict is a word plus reasons, not a mood."
+  ],
+  "pitfalls": [
+   "Defining 'operating' after seeing the evidence",
+   "Accepting the owner's assurance as the evidence",
+   "Writing 'seems fine' where a verdict belongs"
+  ],
+  "links": "STORY: Day 16 — The First Verdict · REGISTER: mitigation census · TOOLKIT: verification template"
+ },
+ {
+  "day": 17,
+  "title": "Start the Legacy-Role Inventory",
+  "part": "Learning the Gate",
+  "week": 3,
+  "isWeekReview": false,
+  "objective": "Start the legacy-role inventory: the three acquisition-era roles and their blast radius.",
+  "context": "The estate carries three legacy roles from an acquisition, never re-cut, sitting on 89 users. The inventory page you start today becomes the roadmap's first argument in week seven.",
+  "steps": [
+   "Identify the three legacy roles and record their IDs, descriptions, and last content-change dates.",
+   "Count assigned users per role from the user master; record active versus dormant by last logon.",
+   "List each role's transaction contents; flag anything the rulebook wants separated.",
+   "Record the roles' provenance: which acquisition, why they've never been re-cut (ask; the answer is evidence).",
+   "File the inventory page with a refresh date — inventories decay."
+  ],
+  "verification": [
+   "Three roles identified with IDs and dates",
+   "User counts split active versus dormant",
+   "Transaction contents listed per role",
+   "Provenance recorded from a human source",
+   "Inventory page filed",
+   "Refresh date set"
+  ],
+  "qualityBar": [
+   "Active versus dormant uses usage data (last logon, executions), not assignment data alone.",
+   "Contents are listed transaction-by-transaction — 'broad' is not an inventory.",
+   "The page has a refresh date from birth."
+  ],
+  "pitfalls": [
+   "Counting assignments and calling it exposure",
+   "Summarizing contents as 'extensive access'",
+   "Building the page once with no refresh date"
+  ],
+  "links": "STORY: Day 17 — The Three Dinosaurs · SYSTEM: role contents, user master · REGISTER: legacy-role inventory"
+ },
+ {
+  "day": 18,
+  "title": "Take the Action Log at the Rationalization Meeting",
+  "part": "Learning the Gate",
+  "week": 3,
+  "isWeekReview": false,
+  "objective": "Take the action log at the control-rationalization meeting: decisions, owners, dates, live.",
+  "context": "The rationalization meeting decides which of 94 controls survive, merge, or die. Your job is the action log — the meeting's memory — captured live and confirmed before the room empties.",
+  "steps": [
+   "Prepare the log template before the meeting: decision, rationale-in-five-words, owner, date, register reference.",
+   "During the meeting, log every decision as it's made; read back anything ambiguous immediately.",
+   "Distinguish decisions from discussion — log the former, note the latter only when it explains a decision.",
+   "Before the room empties, read the log aloud: every decision confirmed by its owner.",
+   "Distribute the log within the hour; file it in the register."
+  ],
+  "verification": [
+   "Template prepared before the meeting",
+   "Every decision captured live",
+   "Ambiguities read back in the moment",
+   "Log confirmed aloud before adjournment",
+   "Distributed within the hour",
+   "Filed in the register same day"
+  ],
+  "qualityBar": [
+   "Zero decisions missing — confirmed by the read-aloud, not by your confidence.",
+   "Each entry has owner and date; 'the team' owns nothing.",
+   "Distribution is same-hour; action logs age like fish."
+  ],
+  "pitfalls": [
+   "Taking minutes as prose instead of decisions with owners",
+   "Letting an ambiguous decision pass unconfirmed",
+   "Distributing the log the next day"
+  ],
+  "links": "STORY: Day 18 — The Meeting's Memory · REGISTER: action log, control register · TOOLKIT: action log template"
+ },
+ {
+  "day": 19,
+  "title": "Draft Your First Risk Register Entry",
+  "part": "Learning the Gate",
+  "week": 3,
+  "isWeekReview": false,
+  "objective": "Draft your first risk register entry: the campaign-removal collision, with cause, consequence, and mitigation.",
+  "context": "The risk register is where 'this could go wrong' becomes engineering. Your first entry: the campaign's rejection-removal link — reviews completed, removals forgotten — and the check that will prevent it.",
+  "steps": [
+   "Use the register's risk schema: title, description, cause, consequence, likelihood, impact, rating, mitigation, owner, review date.",
+   "Write the description as a mechanism: during campaigns, rejections and removals travel in different systems with no reconciliation.",
+   "State the consequence concretely: access the business believes removed stays live, invisibly, for weeks.",
+   "Propose the mitigation as a designed counter: a daily reconciliation check with a 48-hour tolerance and an exception queue.",
+   "Get the entry reviewed and signed by the lead; record the entry's ID for future reference."
+  ],
+  "verification": [
+   "Schema fully populated",
+   "Description written as mechanism",
+   "Consequence concrete and falsifiable",
+   "Mitigation is a designed counter",
+   "Owner and review date set",
+   "Lead review and sign-off obtained"
+  ],
+  "qualityBar": [
+   "The mechanism description lets a stranger test whether the risk is real.",
+   "The mitigation is buildable — someone could start tomorrow from your text.",
+   "The review date is welded to an event (campaign launch), not a mood."
+  ],
+  "pitfalls": [
+   "Writing the risk as a worry ('removals might be missed')",
+   "Proposing 'increased vigilance' as a mitigation",
+   "Leaving the review date floating"
+  ],
+  "links": "STORY: Day 19 — R-19 · REGISTER: risk register · TOOLKIT: risk entry template"
+ },
+ {
+  "day": 20,
+  "title": "Shadow a Security Administrator",
+  "part": "Learning the Gate",
+  "week": 3,
+  "isWeekReview": false,
+  "objective": "Shadow a security administrator: the leaver process, the twelfth leaver, and the queue's real rhythm.",
+  "context": "Security administration is where policy meets fingers. Shadow the admin through a leaver batch and learn the process's real rhythm — including its informal steps, which are where the risk hides.",
+  "steps": [
+   "Shadow a full leaver batch: notification receipt, account locks, role removals, confirmations.",
+   "Record every step with its system and its evidence artifact (ticket, log entry, email).",
+   "Ask about the informal steps — the things done from memory or habit — and write them down.",
+   "Count the batch and compare to the HR notification list: any leaver notified but not processed?",
+   "Write the process-as-observed map, marking where observed differs from documented."
+  ],
+  "verification": [
+   "Full batch shadowed step by step",
+   "Evidence artifacts recorded per step",
+   "Informal steps captured",
+   "Batch reconciled to the HR list",
+   "Process-as-observed map written",
+   "Differences from documentation flagged"
+  ],
+  "qualityBar": [
+   "The map is observed, not documented — the differences are the finding.",
+   "Every step names its evidence artifact.",
+   "The batch reconciliation is exact: notified equals processed, or the gap is logged."
+  ],
+  "pitfalls": [
+   "Shadowing the documentation instead of the admin",
+   "Skipping the HR-list reconciliation",
+   "Writing down informal steps as criticism instead of data"
+  ],
+  "links": "STORY: Day 20 — The Twelfth Leaver · SYSTEM: ARM, user master · TOOLKIT: process-as-observed map"
+ },
+ {
+  "day": 21,
+  "title": "Week Three Review",
+  "part": "Learning the Gate",
+  "week": 3,
+  "isWeekReview": true,
+  "objective": "Run the week three review: scorecard, register rows, and your escalation-speed baseline.",
+  "context": "Week three closes the learning-the-gate phase's first act. The review now includes your register contributions and a first measurement of how fast you escalate — the metric your mid-program review will grade.",
+  "steps": [
+   "Gather week three's artifacts: register rows, verification filing, inventory page, shadow maps.",
+   "Score the week honestly; count your escalations and their timing.",
+   "Estimate your average time-stuck-before-asking from the error log; record it as the baseline.",
+   "Write three lessons as executable rules.",
+   "Send the two-line summary plus your escalation baseline to the lead."
+  ],
+  "verification": [
+   "Artifacts gathered",
+   "Scorecard honest",
+   "Escalation baseline measured",
+   "Three executable lessons",
+   "Summary sent",
+   "Review done before Monday"
+  ],
+  "qualityBar": [
+   "The escalation baseline is measured from the error log's timestamps, not guessed.",
+   "Register rows referenced by ID in the review.",
+   "Lessons include at least one about asking faster."
+  ],
+  "pitfalls": [
+   "Estimating escalation speed from memory",
+   "Reviewing outputs without referencing register IDs",
+   "Skipping the baseline because the number feels unflattering"
+  ],
+  "links": "STORY: Day 21 — Week Three Review · TOOLKIT: weekly scorecard · REGISTER: findings register"
+ },
+ {
+  "day": 22,
+  "title": "Time the Access-Review Evidence Assembly",
+  "part": "Learning the Gate",
+  "week": 4,
+  "isWeekReview": false,
+  "objective": "Time the access-review evidence assembly: the 31-minute measurement that becomes an argument.",
+  "context": "How long does it take one person to assemble one access review's evidence package? Time it honestly — that number (31 minutes here) becomes the evidence-tax argument the automation case stands on.",
+  "steps": [
+   "Pick a routine access-review assignment and agree the start and end definitions of 'assembly'.",
+   "Time the full assembly with a stopwatch discipline: log each sub-step's minutes (find the report, verify the scope, capture the approval, file the package).",
+   "Repeat for a second assignment to see the variance.",
+   "Multiply by the estate's review population to get the quarterly evidence tax.",
+   "File the measurement: method, raw times, sub-step breakdown, and the multiplication."
+  ],
+  "verification": [
+   "Start and end definitions agreed",
+   "First assembly timed with sub-steps",
+   "Second assembly timed for variance",
+   "Quarterly tax computed",
+   "Measurement filed with raw data",
+   "Method reproducible by a stranger"
+  ],
+  "qualityBar": [
+   "The timing includes everything the assembler really does — hunting, verifying, filing — not just the click.",
+   "Two samples minimum; one timing is an anecdote.",
+   "The multiplication shows its arithmetic."
+  ],
+  "pitfalls": [
+   "Timing only the happy path and skipping the hunt",
+   "Reporting one sample as the standard",
+   "Hiding the arithmetic behind a rounded total"
+  ],
+  "links": "STORY: Day 22 — Thirty-One Minutes · TOOLKIT: timing sheet · REGISTER: evidence-tax baseline"
+ },
+ {
+  "day": 23,
+  "title": "Map SoD Risks to the SOX Key Controls",
+  "part": "Learning the Gate",
+  "week": 4,
+  "isWeekReview": false,
+  "objective": "Map the estate's high SoD risks to the SOX key controls: which conflicts live in scope.",
+  "context": "Not all conflicts are equal: the ones inside SOX scope carry audit consequences. Build the map from risk to key control — the page that tells the program where the unmitigated highs hurt most.",
+  "steps": [
+   "List the program's SOX key controls with their financial-statement assertions.",
+   "Take the 61 unmitigated high risks and tag each: does its transaction combination touch a SOX-scope process?",
+   "Count the overlap (19 of 61 here) and list them explicitly with their control references.",
+   "Note the mapping judgment calls — the risks that could be argued either way — with your reasoning.",
+   "File the map with rulebook version and date."
+  ],
+  "verification": [
+   "Key controls listed with assertions",
+   "All 61 highs tagged in or out",
+   "Overlap counted and listed",
+   "Judgment calls documented",
+   "Map filed with version",
+   "Counts reconcile to the register"
+  ],
+  "qualityBar": [
+   "In-scope calls cite the process the transactions touch, not vibes.",
+   "Judgment calls are documented — the auditors will ask about exactly those.",
+   "The count reconciles to the register's risk list, no orphans."
+  ],
+  "pitfalls": [
+   "Mapping by risk title instead of transaction content",
+   "Leaving judgment calls undocumented",
+   "Reporting the overlap count without the list"
+  ],
+  "links": "STORY: Day 23 — Nineteen in Scope · REGISTER: risk-to-SOX map · SYSTEM: rulebook"
+ },
+ {
+  "day": 24,
+  "title": "Compile the Security Baseline Numbers",
+  "part": "Learning the Gate",
+  "week": 4,
+  "isWeekReview": false,
+  "objective": "Compile the security baseline numbers: the dashboard's first honest dataset.",
+  "context": "Programs get believed through baselines: conflict counts, review timeliness, removal SLAs, evidence tax. Compile the security workstream's baseline numbers into one page with sources and dates.",
+  "steps": [
+   "List the numbers the program will be measured by: conflicted users, unmitigated highs, EAM timeliness, removal SLA, evidence tax.",
+   "For each number, find its source system and pull it fresh; record the pull date and query.",
+   "Reconcile each number against any existing report; investigate every difference before choosing.",
+   "Write the one-page baseline: number, value, source, date, method.",
+   "Review with the lead; log every correction."
+  ],
+  "verification": [
+   "Metric list agreed with the lead",
+   "Each number pulled fresh with query",
+   "Differences investigated",
+   "One-page baseline written",
+   "Lead review completed",
+   "Baseline filed with pull dates"
+  ],
+  "qualityBar": [
+   "Every number carries source, date, and method — an assertion without those is a rumor.",
+   "Differences from existing reports are resolved by investigation, not preference.",
+   "The page fits one page; baselines are read, not admired."
+  ],
+  "pitfalls": [
+   "Copying numbers from last quarter's deck",
+   "Averaging away a difference instead of investigating it",
+   "Compiling a ten-page baseline nobody opens"
+  ],
+  "links": "STORY: Day 24 — The Baseline Page · REGISTER: security baseline · SYSTEM: all source systems"
+ },
+ {
+  "day": 25,
+  "title": "Walk the EAM Process End to End",
+  "part": "Learning the Gate",
+  "week": 4,
+  "isWeekReview": false,
+  "objective": "Walk the EAM process end to end and name its three leaks: hand-offs, delegates, silent reports.",
+  "context": "You've studied the four legs; now walk them live and find where they leak. The estate's three leak species — reviewer hand-offs, unauthorized delegates, reports that never generate — become Rule #3's design inputs.",
+  "steps": [
+   "Trace five real sessions end to end: checkout reason, session activity, report generation, review completion.",
+   "For each session, check the review chain: was the reviewer the assigned one, a delegate, or a hand-off?",
+   "Verify report generation independently — a session without a generated report is a silent leak.",
+   "Classify every anomaly by leak species; count each.",
+   "Write the leak memo: three species, counts, five-session evidence, and the monitoring implications."
+  ],
+  "verification": [
+   "Five sessions traced fully",
+   "Review chains verified per session",
+   "Report generation independently checked",
+   "Anomalies classified by species",
+   "Leak memo written",
+   "Counts verified against logs"
+  ],
+  "qualityBar": [
+   "The reviewer-of-record check uses the assignment data, not the review's own signature field.",
+   "Silent-report checks test existence, not just absence of errors.",
+   "The memo ends in design implications — leaks are requirements."
+  ],
+  "pitfalls": [
+   "Trusting the review signature without checking the assignment",
+   "Assuming no error means a report exists",
+   "Listing leaks without counts"
+  ],
+  "links": "STORY: Day 25 — The Three Leaks · SYSTEM: EAM · REGISTER: leak memo"
+ },
+ {
+  "day": 26,
+  "title": "Review the Freeze Exception Path",
+  "part": "Learning the Gate",
+  "week": 4,
+  "isWeekReview": false,
+  "objective": "Review the freeze exception path: history, rates, and the ratification clock.",
+  "context": "Emergency transports during freezes are governed by the exception path: approved in advance, ratified within five days. Review the path's history (11 emergencies, 10 on-time, 1 at day 7) — the pattern that matters later.",
+  "steps": [
+   "Pull the exception-path history: every emergency transport in the last two freezes with timestamps.",
+   "Compute the ratification lag per case: deployment time to ratification record, in days.",
+   "Check each case's two records: the advance approval and the ratification — both must exist.",
+   "Note the outliers and their explanations; the late case gets its story written down.",
+   "File the history with the method; flag anything the current rules don't catch."
+  ],
+  "verification": [
+   "Full history pulled with timestamps",
+   "Ratification lags computed",
+   "Both records verified per case",
+   "Outliers explained in writing",
+   "History filed with method",
+   "Gaps in current rules flagged"
+  ],
+  "qualityBar": [
+   "Lags are computed from timestamps, not taken from the tracker status.",
+   "Missing ratification records are findings, not footnotes.",
+   "The review asks what the rules DON'T catch — that's the forward-looking part."
+  ],
+  "pitfalls": [
+   "Trusting the tracker's status field",
+   "Treating a missing record as 'probably fine'",
+   "Ending at the history without the rules-gap question"
+  ],
+  "links": "STORY: Day 26 — The Exception Path's History · SYSTEM: transport logs, ARM · REGISTER: freeze-path review"
+ },
+ {
+  "day": 27,
+  "title": "Self-Study Risk Analysis Fundamentals",
+  "part": "Learning the Gate",
+  "week": 4,
+  "isWeekReview": false,
+  "objective": "Self-study day: risk analysis fundamentals — likelihood, impact, ratings, and the honest use of matrices.",
+  "context": "A study day in the program's rhythm: consolidate risk-analysis fundamentals so the register work stops being formula-following and becomes judgment. Output: a teach-back page.",
+  "steps": [
+   "Review likelihood and impact scales: their definitions, their anchors, their failure modes.",
+   "Work three real register entries and re-derive their ratings from the scales; note disagreements.",
+   "Learn the matrix's known sins: false precision, compression at the top, rating-by-negotiation.",
+   "Write a one-page teach-back: how ratings work here, where they bend, how to defend one.",
+   "Teach it back to a colleague in five minutes; log their questions."
+  ],
+  "verification": [
+   "Scales reviewed with anchors",
+   "Three entries re-derived",
+   "Matrix sins listed with local examples",
+   "Teach-back page written",
+   "Teach-back delivered",
+   "Questions logged"
+  ],
+  "qualityBar": [
+   "Re-derivations use the scale anchors, not the original rater's conclusion.",
+   "The teach-back page survives a skeptical reader.",
+   "Questions from the audience become notebook entries."
+  ],
+  "pitfalls": [
+   "Studying definitions without re-deriving real entries",
+   "Treating the matrix as arithmetic instead of argument",
+   "Skipping the teach-back"
+  ],
+  "links": "STORY: Day 27 — The Matrix and Its Sins · TOOLKIT: teach-back template · REGISTER: risk register"
+ },
+ {
+  "day": 28,
+  "title": "Week Four Review",
+  "part": "Learning the Gate",
+  "week": 4,
+  "isWeekReview": true,
+  "objective": "Run the week four review: the baseline month closes, and the assessment week begins.",
+  "context": "Month one ends with the assessment next week. This review consolidates: your artifacts so far, your escalation baseline's trend, and what the assessment will need from you.",
+  "steps": [
+   "Gather the month's artifacts: baseline page, register rows, maps, memos, timings.",
+   "Score the week and the month; compute the escalation-speed trend.",
+   "List what the assessment grading will examine in your areas; pre-check each item.",
+   "Write three lessons; pick next week's priority (assessment support).",
+   "Send the summary; confirm your assessment-week duties with the lead."
+  ],
+  "verification": [
+   "Month's artifacts inventoried",
+   "Week and month scored",
+   "Escalation trend computed",
+   "Assessment items pre-checked",
+   "Priority set and summary sent",
+   "Duties confirmed"
+  ],
+  "qualityBar": [
+   "The artifact inventory is a list with locations, not a memory.",
+   "Assessment pre-checks produce fixes before the grading, not after.",
+   "The trend line moves the right direction, or the review says why."
+  ],
+  "pitfalls": [
+   "Reviewing the week and skipping the month",
+   "Waiting for the assessment to find your gaps",
+   "Leaving assessment duties unconfirmed"
+  ],
+  "links": "STORY: Day 28 — Week Four Review · TOOLKIT: weekly scorecard · REGISTER: all of it"
+ },
+ {
+  "day": 29,
+  "title": "Survive the Assessment Grading",
+  "part": "Learning the Gate",
+  "week": 5,
+  "isWeekReview": false,
+  "objective": "Survive the assessment grading — and your scar: the transposed user ID, caught by cross-check.",
+  "context": "Grading day: the assessors sample your workpapers. Today you transpose two digits in a user ID on a working sheet — and learn the habit that will define your career: read identifiers back phonetically.",
+  "steps": [
+   "Prepare your graded items the night before: workpapers indexed, evidence linked, versions final.",
+   "During grading, answer from the paper — never from memory; the paper is the thing being graded.",
+   "When the transposition is caught (by a cross-check, as it should be), own it within the minute and trace the blast radius.",
+   "Write the error-log entry that evening: what happened, how it was caught, the fix, the habit change.",
+   "Adopt the phonetic readback: every identifier read aloud, digit by digit, before it's committed."
+  ],
+  "verification": [
+   "Graded items indexed and linked",
+   "Answers given from the paper",
+   "Error owned within the minute",
+   "Blast radius traced and confirmed clean",
+   "Error-log entry written",
+   "Readback habit adopted in writing"
+  ],
+  "qualityBar": [
+   "The error's blast radius is traced, not assumed — what else did the wrong ID touch?",
+   "The habit change is specific (phonetic readback), not 'be more careful'.",
+   "The error log entry is written the same day."
+  ],
+  "pitfalls": [
+   "Defending the sheet instead of owning the error",
+   "Assuming the wrong ID touched nothing else",
+   "Resolving to 'be careful' instead of changing the habit"
+  ],
+  "links": "STORY: Day 29 — The Scar · TOOLKIT: error log, phonetic readback · REGISTER: grading record"
+ },
+ {
+  "day": 30,
+  "title": "Serve Mandate Day: Action Log and Exhibits",
+  "part": "Learning the Gate",
+  "week": 5,
+  "isWeekReview": false,
+  "objective": "Serve mandate day: action log, exhibits, and the program's public birth.",
+  "context": "Mandate day is where the program becomes official: the remediation mandate presented, committed, signed. You serve as log-keeper and exhibit-runner — invisible, essential, watching how governance gets born.",
+  "steps": [
+   "Prepare the exhibit set the night before: every document the meeting references, labeled and ordered.",
+   "Take the action log live: commitments, owners, dates — read back before adjournment.",
+   "Track which exhibits actually got referenced; note the ones challenged.",
+   "Capture the mandate's exact commitments verbatim — the words will be measured later.",
+   "File the log, the exhibits, and the verbatim commitments before end of day."
+  ],
+  "verification": [
+   "Exhibits prepared and ordered",
+   "Action log captured and confirmed",
+   "Exhibit usage tracked",
+   "Commitments captured verbatim",
+   "Everything filed same day",
+   "Log distributed within the hour"
+  ],
+  "qualityBar": [
+   "Verbatim means verbatim — commitments get quoted, not paraphrased.",
+   "The log distinguishes commitments from aspirations.",
+   "Every challenged exhibit has its challenge recorded."
+  ],
+  "pitfalls": [
+   "Paraphrasing commitments into softer words",
+   "Letting the log lag behind the meeting",
+   "Filing tomorrow what should be filed today"
+  ],
+  "links": "STORY: Day 30 — Mandate Day · REGISTER: mandate record, action log · TOOLKIT: exhibit index"
+ },
+ {
+  "day": 31,
+  "title": "Log the Org-Skeleton Decisions for Security",
+  "part": "Building the Watch",
+  "week": 5,
+  "isWeekReview": false,
+  "objective": "Log the org-skeleton decisions for security: who owns what after the restructure.",
+  "context": "The org redesign redraws ownership lines; every security control, queue, and approval route needs its new owner's name. You log the skeleton decisions as they're made and flag every security item left ownerless.",
+  "steps": [
+   "Attend the skeleton sessions with the security inventory in hand: every control, queue, rule, and role needing an owner.",
+   "Log each ownership decision live: item, new owner, effective date, confirmation.",
+   "Maintain the ownerless list — items the restructure hasn't assigned — and raise it at each session's end.",
+   "Check the approval routes: do the new owners sit where the approval flows expect?",
+   "File the security ownership map with its gaps."
+  ],
+  "verification": [
+   "Security inventory prepared",
+   "Decisions logged live with dates",
+   "Ownerless list raised each session",
+   "Approval routes checked",
+   "Ownership map filed",
+   "Gaps escalated before the session series ends"
+  ],
+  "qualityBar": [
+   "The ownerless list is empty by the end — or every remaining item is escalated in writing.",
+   "Approval routes are checked against the new org, not assumed.",
+   "Every decision carries an effective date."
+  ],
+  "pitfalls": [
+   "Assuming ownership follows the org chart automatically",
+   "Letting the ownerless list wait for the next session",
+   "Logging decisions without effective dates"
+  ],
+  "links": "STORY: Day 31 — The New Skeleton · REGISTER: ownership map · TOOLKIT: decision log"
+ },
+ {
+  "day": 32,
+  "title": "Verify the Mitigating-Control Load",
+  "part": "Building the Watch",
+  "week": 5,
+  "isWeekReview": false,
+  "objective": "Verify the mitigating-control load: do the assignments match the new org and the register?",
+  "context": "Post-restructure, the 148 mitigation assignments need re-verification: owners still valid, loads still sane, register still true. A census re-run, focused on deltas.",
+  "steps": [
+   "Pull the current assignment list and diff against the pre-restructure census.",
+   "Verify every changed owner: confirmed, briefed, and evidenced.",
+   "Check load balance: any owner holding more mitigations than the sanity threshold?",
+   "Confirm the register's counts match the verified list; reconcile every difference.",
+   "File the delta report: changes, confirmations, overloads, reconciliations."
+  ],
+  "verification": [
+   "Assignment diff computed",
+   "Changed owners verified with evidence",
+   "Load balance checked",
+   "Register reconciled",
+   "Delta report filed",
+   "Zero unreconciled differences"
+  ],
+  "qualityBar": [
+   "Changed owners are verified with the new owner directly — the org chart is not evidence.",
+   "Overloads get named and routed, not admired.",
+   "The register ends the day true."
+  ],
+  "pitfalls": [
+   "Trusting the org chart as ownership evidence",
+   "Ignoring load because 'someone has to hold them'",
+   "Leaving the register a version behind"
+  ],
+  "links": "STORY: Day 32 — The Load Check · REGISTER: mitigation census · SYSTEM: ARM"
+ },
+ {
+  "day": 33,
+  "title": "Run the Vacant-Owner Verification",
+  "part": "Building the Watch",
+  "week": 5,
+  "isWeekReview": false,
+  "objective": "Run the vacant-owner verification: every security-relevant role in the new org has a living name.",
+  "context": "Vacant owners are the census's worst species. Post-restructure, verify that every security-relevant position — control owners, reviewers, approvers — maps to a living, named, accepting human.",
+  "steps": [
+   "List every security-relevant position from the register and the ownership map.",
+   "Verify each position's incumbent: named, in-post, and confirmed accepting the duty.",
+   "Route every vacancy with a cover plan (who acts meanwhile) and a fill date.",
+   "Check the delegation records: every acting arrangement documented and authorized.",
+   "File the verification with the vacancy list and cover plans."
+  ],
+  "verification": [
+   "Position list complete",
+   "Every incumbent verified by contact",
+   "Vacancies routed with cover and dates",
+   "Delegations checked for authorization",
+   "Verification filed",
+   "Zero unowned positions"
+  ],
+  "qualityBar": [
+   "Verification is by contact with the human, not by HR extract alone.",
+   "Cover plans are documented and time-boxed.",
+   "Acting arrangements without authorization are findings."
+  ],
+  "pitfalls": [
+   "Verifying from the HR extract without contacting owners",
+   "Leaving vacancies with 'TBD' covers",
+   "Accepting undocumented acting arrangements"
+  ],
+  "links": "STORY: Day 33 — The Vacancy Hunt · REGISTER: ownership map · SYSTEM: HR extract"
+ },
+ {
+  "day": 34,
+  "title": "Run ARM Notification Failure-Mode Tests",
+  "part": "Building the Watch",
+  "week": 5,
+  "isWeekReview": false,
+  "objective": "Run ARM notification failure-mode tests: does the workflow actually tell the humans?",
+  "context": "Notifications are the workflow's nervous system; when they fail, work dies silently. Test every failure mode: bad addresses, full mailboxes, disabled accounts, rule misroutes — and verify the alerts reach a living inbox.",
+  "steps": [
+   "List the notification events: request submitted, approved, rejected, escalated, removal executed.",
+   "Design failure-mode tests per event: what breaks delivery, and would anyone know?",
+   "Execute tests in the test tenant: bounce an address, disable an account, misroute a rule.",
+   "For each failure, record whether the failure itself was detected anywhere.",
+   "File the test report with fixes routed for silent failures."
+  ],
+  "verification": [
+   "Notification events listed",
+   "Failure modes designed per event",
+   "Tests executed in the tenant",
+   "Detection verified per failure",
+   "Report filed",
+   "Silent failures routed for fixes"
+  ],
+  "qualityBar": [
+   "Tests run in the test tenant — production is not a lab.",
+   "The key question per failure: would anyone KNOW? Detection is the finding.",
+   "Silent failures get fixes with owners and dates."
+  ],
+  "pitfalls": [
+   "Testing only the happy path",
+   "Running failure tests in production",
+   "Reporting failures without the detection verdict"
+  ],
+  "links": "STORY: Day 34 — The Nervous System · SYSTEM: ARM test tenant · REGISTER: notification test report"
+ },
+ {
+  "day": 35,
+  "title": "Week Five Review",
+  "part": "Building the Watch",
+  "week": 5,
+  "isWeekReview": true,
+  "objective": "Run the week five review: the restructure absorbed, the machine's nervous system tested.",
+  "context": "Week five closes the restructure month: ownership remapped, loads verified, vacancies routed, notifications tested. The review measures your escalation speed against the baseline and sets the build month's tone.",
+  "steps": [
+   "Gather the week's verification artifacts: ownership map, delta report, vacancy list, test report.",
+   "Score the week; update the escalation-speed trend.",
+   "Write three lessons — at least one about verification-by-contact.",
+   "Pick next week's priority (evidence standards adoption).",
+   "Send the summary; confirm week six duties."
+  ],
+  "verification": [
+   "Artifacts gathered",
+   "Scorecard honest",
+   "Escalation trend updated",
+   "Three executable lessons",
+   "Priority set",
+   "Summary sent and duties confirmed"
+  ],
+  "qualityBar": [
+   "The verification artifacts cross-reference each other (map, delta, vacancies).",
+   "Lessons are executable rules.",
+   "The trend is reported even when flat — flat is data."
+  ],
+  "pitfalls": [
+   "Reviewing artifacts in isolation from each other",
+   "Hiding a flat trend",
+   "Setting three priorities instead of one"
+  ],
+  "links": "STORY: Day 35 — Week Five Review · TOOLKIT: weekly scorecard · REGISTER: ownership map"
+ },
+ {
+  "day": 36,
+  "title": "Adopt the Evidence Standards in Your Daily Work",
+  "part": "Building the Watch",
+  "week": 6,
+  "isWeekReview": false,
+  "objective": "Adopt the evidence standards in your own daily work: naming, freshness, retrieval.",
+  "context": "The program's evidence standards — naming convention, 45-day freshness, 5-minute retrieval — only matter if the juniors live them first. Convert your own output today, permanently.",
+  "steps": [
+   "Learn the naming standard exactly: system_report_range_date_initials; apply it to everything you file from today.",
+   "Retrofit your existing files: rename, re-date, re-file to the standard.",
+   "Set the freshness rule: anything you own older than 45 days gets refreshed or flagged.",
+   "Test your own retrieval SLA: can you produce any of your artifacts in five minutes? Time three attempts.",
+   "Write the standards into your notebook's front section as personal law."
+  ],
+  "verification": [
+   "Naming standard learned exactly",
+   "Existing files retrofitted",
+   "Freshness rule set with flags",
+   "Three retrieval tests timed",
+   "Standards in the notebook",
+   "Retrieval under five minutes"
+  ],
+  "qualityBar": [
+   "Retrofitting is complete — one old-style file is one too many.",
+   "Retrieval is timed, not assumed.",
+   "Freshness flags are visible in your own system."
+  ],
+  "pitfalls": [
+   "Adopting the standard for new files only",
+   "Assuming retrieval speed without timing it",
+   "Keeping the standards in the program doc instead of your habits"
+  ],
+  "links": "STORY: Day 36 — The Standards Become Yours · TOOLKIT: naming standard, freshness rule · REGISTER: evidence store"
+ },
+ {
+  "day": 37,
+  "title": "Support the Access-Change Rule Baseline",
+  "part": "Building the Watch",
+  "week": 6,
+  "isWeekReview": false,
+  "objective": "Support the access-change rule baseline: the 34-case answer key that teaches the machine.",
+  "context": "Rule #1 (access changes versus the ARM baseline) needs its calibration: a known set of cases with known verdicts. Help build the 34-case baseline — 31 matched, 3 investigated — that the rule will be graded against.",
+  "steps": [
+   "Pull the period's access changes and the ARM baseline for the same period.",
+   "Match changes to baseline entries; classify every case: matched, legitimate-exception, or investigate.",
+   "Hand-verify the classifications with the lead — this set is the answer key.",
+   "Run the rule against the baseline and score it: does the machine agree with the key?",
+   "File the baseline: cases, verdicts, rule score, and the three investigations' stories."
+  ],
+  "verification": [
+   "Changes and baseline pulled for the same period",
+   "All 34 cases classified",
+   "Classifications hand-verified",
+   "Rule scored against the key",
+   "Three investigations written up",
+   "Baseline filed as the rule's answer key"
+  ],
+  "qualityBar": [
+   "The key is hand-verified before the machine is trusted — calibration precedes automation.",
+   "The three investigated cases get full stories, not just dispositions.",
+   "The rule's score is recorded honestly, misses included."
+  ],
+  "pitfalls": [
+   "Letting the machine grade itself without a hand-verified key",
+   "Skipping the investigation stories",
+   "Retuning the key to flatter the rule"
+  ],
+  "links": "STORY: Day 37 — The Answer Key · SYSTEM: ARM, access logs · REGISTER: Rule #1 baseline"
+ },
+ {
+  "day": 38,
+  "title": "Classify Your First Rule Cases",
+  "part": "Building the Watch",
+  "week": 6,
+  "isWeekReview": false,
+  "objective": "Classify your first rule cases: the triage codes and the evidence-or-it-doesn't-close rule.",
+  "context": "The rule now queues cases daily; juniors classify with countersign. Learn the codes — MATCHED, EXPLAINED, VIOLATION, RULE-ERROR — and the iron rule: EXPLAINED requires filed evidence, always.",
+  "steps": [
+   "Read the disposition code definitions and two worked examples per code.",
+   "Classify your first supervised batch: state the code and the evidence for each.",
+   "For every EXPLAINED, attach the filed document before countersign — no exceptions.",
+   "Log any classification the lead reverses, with the reason, in the error log.",
+   "Record the batch in the disposition log."
+  ],
+  "verification": [
+   "Code definitions and examples studied",
+   "First batch classified",
+   "Every EXPLAINED evidence-backed",
+   "Reversals logged with reasons",
+   "Disposition log updated",
+   "Zero unsupported explanations"
+  ],
+  "qualityBar": [
+   "An EXPLAINED without a filed document does not close — ever.",
+   "Reversals are tuition: logged, understood, not repeated.",
+   "VIOLATION candidates escalate untouched by junior hands."
+  ],
+  "pitfalls": [
+   "Closing plausible explanations without documents",
+   "Treating a reversal as criticism instead of curriculum",
+   "Classifying a VIOLATION down to keep the queue pretty"
+  ],
+  "links": "STORY: Day 38 — The Triage Codes · SYSTEM: rule queue · REGISTER: disposition log"
+ },
+ {
+  "day": 39,
+  "title": "Assemble the Transport Security Screen",
+  "part": "Building the Watch",
+  "week": 6,
+  "isWeekReview": false,
+  "objective": "Assemble the transport security screen: which transports touch role content, and is scope drifting?",
+  "context": "Transports move code and config; a few move role content — the security-relevant minority. Build the screen that flags role-content transports and watches for scope drift in what's being moved.",
+  "steps": [
+   "Define the screen's criteria: object types that constitute role content; scope boundaries for the release.",
+   "Scan the period's transports (41 here): flag role-content carriers (3) and out-of-scope objects.",
+   "Verify each flag against the transport's ticket: approved, expected, documented?",
+   "Log scope-drift flags for the change board with evidence.",
+   "File the screen: criteria, flags, verifications, drift log — and save the query for reuse."
+  ],
+  "verification": [
+   "Criteria defined and approved",
+   "Period's transports scanned",
+   "Role-content flags verified against tickets",
+   "Scope drift logged with evidence",
+   "Screen filed",
+   "Query saved for reuse"
+  ],
+  "qualityBar": [
+   "The screen's criteria are explicit and reusable — not a one-off eyeball.",
+   "Every flag is verified against its ticket before escalation.",
+   "The saved query is the artifact: the screen runs again on demand."
+  ],
+  "pitfalls": [
+   "Eyeballing transports without explicit criteria",
+   "Escalating flags before verifying tickets",
+   "Building a one-time scan with no reusable query"
+  ],
+  "links": "STORY: Day 39 — The Screen · SYSTEM: transport logs · REGISTER: transport screen, scope-drift log"
+ },
+ {
+  "day": 40,
+  "title": "Observe a Refusal Done Right",
+  "part": "Building the Watch",
+  "week": 6,
+  "isWeekReview": false,
+  "objective": "Observe a refusal done right: the professional no, security edition.",
+  "context": "A senior consultant declines an out-of-scope request — firmly, constructively, with alternatives — and keeps the relationship. Watch, take notes, and draft your own refusal script for the day you need it.",
+  "steps": [
+   "Attend (or debrief) the refusal: what was asked, why it's out of scope, how it was declined.",
+   "Note the structure: acknowledge the need, state the boundary, offer the alternative, confirm in writing.",
+   "Observe what the senior did NOT do: no apology spiral, no maybe, no silent compliance.",
+   "Draft your own script for your likeliest refusal scenario; get it reviewed.",
+   "File the script and the observation notes in the notebook's tools section."
+  ],
+  "verification": [
+   "Refusal observed or debriefed",
+   "Structure noted in four moves",
+   "Counter-examples listed",
+   "Own script drafted",
+   "Script reviewed by the lead",
+   "Script filed for use"
+  ],
+  "qualityBar": [
+   "The script acknowledges the requester's need before stating the boundary.",
+   "Alternatives are real and specific, not 'maybe later'.",
+   "Everything confirms in writing — verbal boundaries evaporate."
+  ],
+  "pitfalls": [
+   "Learning the no without the alternative",
+   "Leaving the refusal verbal",
+   "Drafting a script that's all boundary and no help"
+  ],
+  "links": "STORY: Day 40 — The Professional No · TOOLKIT: refusal script · REGISTER: scope decisions"
+ },
+ {
+  "day": 41,
+  "title": "Build the EAM Timeliness Data Feed",
+  "part": "Building the Watch",
+  "week": 6,
+  "isWeekReview": false,
+  "objective": "Build the EAM timeliness data feed: the joins, the leaks, and the 20-hour threshold.",
+  "context": "Rule #3 watches the firefighter review clock; your job is its data feed. Design from the Day-25 leaks: delegate coverage that alerts, time-zone-aware closes, and missing reports flagged as missing — with the threshold at 20 hours, not 24.",
+  "steps": [
+   "Map the three source streams: checkouts, session reports, review records — with keys and timestamps.",
+   "Design the joins: session to report (must exist), report to review (must complete), reviewer to assignment (must match, delegates allowed and logged).",
+   "Handle time zones explicitly at the schema level; test with a Denver-close case.",
+   "Set the flag threshold at 20 hours against the 24-hour standard; route alerts to reviewer AND pod.",
+   "Test the feed end to end; file the design decisions with the lineage (finding → remediation → verification → rule)."
+  ],
+  "verification": [
+   "Three streams mapped with keys",
+   "Joins designed for all leak species",
+   "Time zones handled and tested",
+   "Threshold set at 20 with dual routing",
+   "End-to-end test passed",
+   "Lineage documented in four lines"
+  ],
+  "qualityBar": [
+   "Delegate coverage ALERTS on unassigned reviewers — silence is designed out.",
+   "Missing reports flag as missing; absence is never success.",
+   "The two auditor questions (threshold, routing) are answered in the design doc before they're asked."
+  ],
+  "pitfalls": [
+   "Setting the flag at the limit (24) instead of before it (20)",
+   "Treating no-report as no-problem",
+   "Routing alerts to a single human"
+  ],
+  "links": "STORY: Day 41 — The Rule With My Name in the Margins · SYSTEM: EAM, rule engine · REGISTER: Rule #3 feed design"
+ },
+ {
+  "day": 42,
+  "title": "Week Six Review",
+  "part": "Building the Watch",
+  "week": 6,
+  "isWeekReview": true,
+  "objective": "Run the week six review and your mid-program review: strengths, the asking-speed number, and the new bar.",
+  "context": "Mid-program: the scorecard plus the conversation. Expect strengths first, then the growth area stated as a number (55 minutes stuck versus the 20-minute rule) — and the Day-90 goal sharpened with a teaching requirement.",
+  "steps": [
+   "Prepare the scorecard evidence: artifacts, dispositions, reversals, feed design, the refusal draft.",
+   "Receive the growth-area number without defending it; restate it accurately to confirm understanding.",
+   "Agree the measurement: time-stuck-before-escalating, tracked in the error log, reviewed at week eight.",
+   "Note the confusion-versus-block distinction; write the new rule (escalate both at minute twenty).",
+   "Update the Day-90 goal in the notebook: run one campaign lane alone AND teach the EAM drill once."
+  ],
+  "verification": [
+   "Scorecard evidence prepared",
+   "Growth number restated accurately",
+   "Measurement method agreed",
+   "Confusion rule written",
+   "Day-90 goal updated",
+   "Week eight review date confirmed"
+  ],
+  "qualityBar": [
+   "The growth area is received as data, not verdict — restate it, don't argue it.",
+   "The updated goal is written where you'll see it daily.",
+   "The confusion rule distinguishes nothing by size: twenty minutes is twenty minutes."
+  ],
+  "pitfalls": [
+   "Defending the 55 minutes instead of absorbing it",
+   "Leaving the goal in the meeting instead of the notebook",
+   "Treating confusion as more excusable than blocks"
+  ],
+  "links": "STORY: Day 42 — The Number, Not the Mood · TOOLKIT: weekly scorecard · REGISTER: review record"
+ },
+ {
+  "day": 43,
+  "title": "Earn Your Case-Disposition Authority",
+  "part": "Building the Watch",
+  "week": 7,
+  "isWeekReview": false,
+  "objective": "Earn your case-disposition authority: solo on MATCHED and EXPLAINED, evidence attached.",
+  "context": "Rung three of the authority ladder: solo dispositions on the safe codes, EXPLAINED still requiring filed evidence, VIOLATIONS still escalating. Authority arrives documented, in layers.",
+  "steps": [
+   "Confirm the ladder's rungs and your current rung in writing with the lead.",
+   "Run your first solo batch; file evidence links on every EXPLAINED before closing.",
+   "Watch for the smooth-story trap: the more plausible the explanation, the more the filing matters.",
+   "Log the batch in the disposition log; note the review mode change (lead reads weekly now).",
+   "Record the rung change in the notebook with its date."
+  ],
+  "verification": [
+   "Ladder rungs confirmed in writing",
+   "First solo batch completed",
+   "Every EXPLAINED evidence-backed",
+   "Smooth stories filed anyway",
+   "Disposition log current",
+   "Rung change recorded with date"
+  ],
+  "qualityBar": [
+   "Plausibility is irrelevant to filing — the document confirms or the case stays open.",
+   "The review-mode change (watched to read-weekly) is noticed and logged — it's the trajectory.",
+   "VIOLATIONS escalate untouched, no matter how obvious they look."
+  ],
+  "pitfalls": [
+   "Skipping the file when the story is smooth",
+   "Not noticing your review mode changed",
+   "Pre-judging VIOLATIONS to save the escalation"
+  ],
+  "links": "STORY: Day 43 — Rung Three · SYSTEM: rule queue · REGISTER: disposition log"
+ },
+ {
+  "day": 44,
+  "title": "Wire the Security Attachment Points",
+  "part": "Building the Watch",
+  "week": 7,
+  "isWeekReview": false,
+  "objective": "Wire the security attachment points: the drips that end the scavenger hunts.",
+  "context": "Evidence should arrive as a drip, not a hunt. Wire the security attachment points — EAM records, leaver batches, health-check log — each with an acceptance test, and catch the silent failure the test exists for.",
+  "steps": [
+   "List the recurring evidence needs and their sources; design one drip per need.",
+   "Wire each drip with the controls pod's attachment tooling.",
+   "Write the acceptance test per drip: trigger the event, confirm the landing, file the test evidence.",
+   "When a drip reports success into a void (zero-byte outputs, revoked permissions), treat it as the real finding it is; fix the handler, not just the permission.",
+   "Measure the payoff: time your next evidence duty before and after the drip."
+  ],
+  "verification": [
+   "Drips designed per evidence need",
+   "All points wired",
+   "Acceptance test per drip",
+   "Silent failures treated as findings",
+   "Handlers fixed, not just permissions",
+   "Payoff measured in minutes"
+  ],
+  "qualityBar": [
+   "Every drip has an acceptance test; unwired tests are how voids go unnoticed.",
+   "Zero-byte outputs are failures — write it into every handler.",
+   "The payoff is measured: gathering minutes become reading seconds."
+  ],
+  "pitfalls": [
+   "Wiring drips without acceptance tests",
+   "Fixing the permission and skipping the handler",
+   "Trusting 'export complete' without checking the landing"
+  ],
+  "links": "STORY: Day 44 — The Drips · SYSTEM: attachment tooling, scheduler · REGISTER: attachment-point log"
+ },
+ {
+  "day": 45,
+  "title": "Build the UAR Reconciliation Check",
+  "part": "Building the Watch",
+  "week": 7,
+  "isWeekReview": false,
+  "objective": "Build the UAR reconciliation check: the campaign's seatbelt and your signature artifact.",
+  "context": "The campaign machine's core: every rejection becomes a removal, machine-verified. Build the check — daily exports, user-plus-role match key, 48-hour tolerance, exception queue — and dry-run it against last quarter's horror.",
+  "steps": [
+   "Design the match: rejections export daily, removals export daily, key on user-plus-role.",
+   "Set the tolerance at 48 hours rejection-to-execution; queue exceptions oldest-first.",
+   "Build and unit-test the check with synthetic cases (matched, late, orphaned).",
+   "Dry-run against last quarter's data; write the before-picture (7 removals, 5 to 40 days late).",
+   "File the check: design, tests, dry-run results, operator notes — the artifact auditors will cite."
+  ],
+  "verification": [
+   "Match design documented",
+   "Tolerance and queue implemented",
+   "Synthetic unit tests passed",
+   "Dry-run executed on historical data",
+   "Before-picture written and filed",
+   "Operator notes included"
+  ],
+  "qualityBar": [
+   "The check's principle outranks its code: the weakest historical link cannot fail silently.",
+   "The dry-run on real history is mandatory — it quantifies the leak and predicts the audit finding.",
+   "Operator notes let a stranger run it."
+  ],
+  "pitfalls": [
+   "Building the match without the tolerance window",
+   "Skipping the historical dry-run",
+   "Writing operator notes only you understand"
+  ],
+  "links": "STORY: Day 45 — The Campaign Machine · SYSTEM: ARM, tracker · REGISTER: reconciliation check"
+ },
+ {
+  "day": 46,
+  "title": "Execute Your First Solo Mitigation Test",
+  "part": "Building the Watch",
+  "week": 7,
+  "isWeekReview": false,
+  "objective": "Execute your first solo mitigation test: population, sampling, evidence, verdict.",
+  "context": "The security equivalent of the solo control test: one mitigating control, start to finish, your name on the workpaper. The liturgy: documented population, reproducible sampling, row-by-row evidence, investigation before reporting.",
+  "steps": [
+   "Write the population: source, parameters, count — before touching samples.",
+   "Select the sample by script with the seed recorded; never pick your own.",
+   "Test row by row against the operating definition; gather evidence per row.",
+   "Investigate anomalies before concluding; route findings to systems, not people.",
+   "Write the workpaper verdict-first; take the debrief's praise and correction as tuition."
+  ],
+  "verification": [
+   "Population documented",
+   "Sample script-selected with seed",
+   "Rows tested with evidence",
+   "Anomalies investigated first",
+   "Verdict written first",
+   "Debrief absorbed and logged"
+  ],
+  "qualityBar": [
+   "The finding routes to the system (handover checklist) rather than the neck.",
+   "The workpaper's first sentence is the verdict.",
+   "Praise and correction both go in the notebook."
+  ],
+  "pitfalls": [
+   "Picking your own sample 'for convenience'",
+   "Concluding before investigating",
+   "Burying the verdict in the method section"
+  ],
+  "links": "STORY: Day 46 — Solo · TOOLKIT: test workpaper template · REGISTER: self-test log"
+ },
+ {
+  "day": 47,
+  "title": "Plant a Security Canary",
+  "part": "Building the Watch",
+  "week": 7,
+  "isWeekReview": false,
+  "objective": "Plant a security canary: a synthetic firefighter session that tests the watch.",
+  "context": "Meta-control day: test the testing machinery. Plant a synthetic session designed to flag at hour 20 — and watch which human actually moves. Then institutionalize the drill calendar.",
+  "steps": [
+   "Design the canary with the lead's blessing: plausible reason code, short session, review allowed to approach the deadline.",
+   "Plant it in the production watch (documented, authorized, reversible).",
+   "Observe the full chain: flag at 20, routing to reviewer AND pod, human pickup, review filed, disposition logged.",
+   "Record WHO moved — the human layer is information no dashboard shows.",
+   "Propose the drill calendar: one canary per lane per quarter, lead-randomized, results filed."
+  ],
+  "verification": [
+   "Canary designed and authorized",
+   "Planted with documentation",
+   "Full chain observed",
+   "Human-layer response recorded",
+   "Drill calendar proposed",
+   "Results filed in the disposition log"
+  ],
+  "qualityBar": [
+   "The canary is authorized and documented — synthetic doesn't mean sneaky.",
+   "Watch the humans, not just the flags.",
+   "A single canary proves the machine once; the calendar makes it a discipline."
+  ],
+  "pitfalls": [
+   "Planting without authorization because 'it's harmless'",
+   "Watching only the flags",
+   "Declaring victory from one drill"
+  ],
+  "links": "STORY: Day 47 — The Canary · SYSTEM: EAM watch · REGISTER: canary calendar"
+ },
+ {
+  "day": 48,
+  "title": "Support a Plant-Level Access Review",
+  "part": "Building the Watch",
+  "week": 7,
+  "isWeekReview": false,
+  "objective": "Support a plant-level access review: rewrite for the busiest reader in the estate.",
+  "context": "Plant reviews happen between production runs, on shared terminals, in operations hands. Support Denver's review by rewriting the instructions for the busiest reader — and fixing the procedure's shift-boundary flaw.",
+  "steps": [
+   "Study the current review instructions as a plant operator would receive them: count the pages, find the fiction.",
+   "Rewrite to one page: what you're reviewing, two questions to ask, one line to sign, one number to call.",
+   "Test the rewrite with one plant user; time their comprehension.",
+   "Fix the timing design: reviews complete at shift boundaries, in one sitting.",
+   "File both versions with the rationale; log the design-gap species (procedure unfit for context)."
+  ],
+  "verification": [
+   "Current instructions assessed",
+   "One-page rewrite drafted",
+   "Rewrite tested with a plant user",
+   "Shift-boundary fix designed",
+   "Both versions filed",
+   "Design gap logged by species"
+  ],
+  "qualityBar": [
+   "The rewrite is tested with a real plant user, not admired in the office.",
+   "Two questions, one signature line, one phone number — no more.",
+   "The shift-boundary fix changes the procedure, not the exhortation."
+  ],
+  "pitfalls": [
+   "Shortening the PDF and calling it a rewrite",
+   "Testing the rewrite on colleagues instead of operators",
+   "Telling plants to 'find time' instead of fitting the shift"
+  ],
+  "links": "STORY: Day 48 — Denver, From a Distance · SITE: Denver plant · REGISTER: design-gap log"
+ },
+ {
+  "day": 49,
+  "title": "Week Seven Review",
+  "part": "Building the Watch",
+  "week": 7,
+  "isWeekReview": true,
+  "objective": "Run the week seven review, human-factors edition: what will the managers do wrong?",
+  "context": "Before the campaign launches, the review adds a new instrument: predict the human failures and design their counters. Rubber stamps, unsafe delegation, cosmetic reviews, stalls — each gets a designed response in the playbook.",
+  "steps": [
+   "Score the week: feed live, dispositions clean, drips wired, machine armed, solo test survived, canary answered.",
+   "List the predicted manager failure modes with evidence from the dry run.",
+   "Design a counter per failure: spot-check warning, you-sign-you-own, random deep-sample, dated escalation ladder.",
+   "Build the decision-velocity instrument to detect rubber stamps live.",
+   "File the human-factors playbook section; send the summary."
+  ],
+  "verification": [
+   "Week scored honestly",
+   "Failure modes predicted with evidence",
+   "Counter designed per failure",
+   "Velocity instrument built",
+   "Playbook section filed",
+   "Summary sent"
+  ],
+  "qualityBar": [
+   "Every counter is designed and built, not just described.",
+   "Predictions are written before the launch — that's what makes them predictions.",
+   "The velocity instrument measures attention, not just completion."
+  ],
+  "pitfalls": [
+   "Predicting failures without designing counters",
+   "Writing predictions after seeing launch data",
+   "Measuring completion and calling it quality"
+  ],
+  "links": "STORY: Day 49 — The Human-Factors Review · TOOLKIT: campaign playbook · REGISTER: review record"
+ },
+ {
+  "day": 50,
+  "title": "Analyze the Legacy Roles' Contents",
+  "part": "Building the Watch",
+  "week": 8,
+  "isWeekReview": false,
+  "objective": "Analyze the legacy roles' contents: the archaeology that sequences the roadmap.",
+  "context": "Why does role redesign come first? Because three containers manufacture 13 of the estate's unmitigated highs. Do the archaeology: contents, risk mapping, and the killer layer — usage data.",
+  "steps": [
+   "List each legacy role's transaction contents completely.",
+   "Map every transaction to rulebook risks; count the conflicts each role manufactures.",
+   "Pull usage data: which assigned users actually EXECUTE the conflict-relevant transactions monthly (34 of 89).",
+   "Date each role's last content change; record the acquisition provenance.",
+   "Write the analysis: 13 risks, one action — with the migration split (34 working, 55 dormant) as the plan's skeleton."
+  ],
+  "verification": [
+   "Contents listed per role",
+   "Risks mapped and counted",
+   "Usage layer pulled and split",
+   "Provenance and dates recorded",
+   "Analysis written",
+   "Roadmap sequencing argument delivered"
+  ],
+  "qualityBar": [
+   "Usage data separates executed risk (real) from assigned risk (theoretical) — the argument-clincher.",
+   "The 34/55 split writes the migration plan: conversations for the 34, clean removal for the 55.",
+   "The analysis ends in a sequencing recommendation, not just findings."
+  ],
+  "pitfalls": [
+   "Counting assignments and skipping usage",
+   "Mapping roles by name instead of contents",
+   "Presenting archaeology without the sequencing argument"
+  ],
+  "links": "STORY: Day 50 — Transaction Archaeology · SYSTEM: role contents, usage logs · REGISTER: legacy-role analysis, roadmap"
+ },
+ {
+  "day": 51,
+  "title": "Compile the Security Cost Inputs",
+  "part": "Building the Watch",
+  "week": 8,
+  "isWeekReview": false,
+  "objective": "Compile the security cost inputs: the program's work, priced in named units.",
+  "context": "Budget season: finance will cut what it can't see. Price the security work in person-hours — the campaign's 210 manager-hours versus 90 with better packaging, the watch's honest premium — and survive the red pen.",
+  "steps": [
+   "List the cost lines: UAR effort, firefighter operation review load, remediation surge capacity.",
+   "Measure or estimate each line in hours with the method shown (the Day-22 timing discipline).",
+   "Build the comparisons: manual versus packaged campaign, leaky versus leak-free watch.",
+   "Purge every slogan ('cost avoidance') for a named unit: the fine, the breach, or the hour.",
+   "Submit to the finance review; log every red-pen strike and rewrite accordingly."
+  ],
+  "verification": [
+   "Cost lines listed",
+   "Hours estimated with methods",
+   "Comparisons built",
+   "Slogans purged for units",
+   "Submitted and red-penned",
+   "Rewrites completed"
+  ],
+  "qualityBar": [
+   "Every number carries its method; every claim carries a named unit.",
+   "The leak-free premium is stated honestly — credibility buys more than hidden costs.",
+   "Red-pen strikes go in the notebook as the house style."
+  ],
+  "pitfalls": [
+   "Pricing with adjectives instead of units",
+   "Hiding the premium of doing it right",
+   "Taking the red pen personally instead of transcriptionally"
+  ],
+  "links": "STORY: Day 51 — The Cost of the Gate · TOOLKIT: cost-line template · REVIEWER: finance"
+ },
+ {
+  "day": 52,
+  "title": "Process Risk-Acceptance Forms",
+  "part": "Building the Watch",
+  "week": 8,
+  "isWeekReview": false,
+  "objective": "Process risk-acceptance forms: baselines, numbers, milestone dates, and the signature hierarchy.",
+  "context": "A risk acceptance is where security language gets cross-examined. Draft forms that survive the red pen: risk named with its baseline, likelihood as usage data, duration welded to a milestone, and the business owner's signature.",
+  "steps": [
+   "Draft the form: risk with baseline, likelihood as data, duration tied to the migration milestone, owner identified.",
+   "Verify dormancy claims with usage data (55 dormant assignments, zero executions in 90 days) — never assert.",
+   "Respect the signature hierarchy: junior recommends, lead accepts, business owner signs.",
+   "Submit for the red pen; log every strike; rewrite.",
+   "File the signed form with its review date calendared."
+  ],
+  "verification": [
+   "Form drafted with baseline and data",
+   "Dormancy verified from usage",
+   "Signature hierarchy respected",
+   "Red pen absorbed",
+   "Form signed by the business owner",
+   "Review date calendared"
+  ],
+  "qualityBar": [
+   "'Elevated' names its baseline; 'minimal' becomes a number; review dates weld to milestones.",
+   "The signature block is the control — wrong signer, wrong form.",
+   "The test: the form must be read before it can be signed."
+  ],
+  "pitfalls": [
+   "Writing 'elevated risk' without a baseline",
+   "Asserting dormancy without usage data",
+   "Letting the wrong level sign"
+  ],
+  "links": "STORY: Day 52 — Risk Acceptance, in Red Ink · REGISTER: risk register · TOOLKIT: acceptance form"
+ },
+ {
+  "day": 53,
+  "title": "Re-Perform the UAR-Readiness Metric",
+  "part": "Building the Watch",
+  "week": 8,
+  "isWeekReview": false,
+  "objective": "Re-perform the UAR-readiness metric: rebuild the number from raw data, find the seams.",
+  "context": "The readiness metric the lead will defend gets rebuilt by hands that didn't build it — yours. Work from register definitions and raw data; report disagreements as gifts.",
+  "steps": [
+   "Pull the raw data: assignments, decisions logged, removals reconciled.",
+   "Rebuild the metric from the register's definition, not from the workbook.",
+   "Test the seams: delegation authority, timing boundaries, definition edge cases.",
+   "Report the seam (11 delegate decisions without filed authority) with the fix: verify authority at assignment time.",
+   "File the re-performance: raw data, method, agreement or seam, fix."
+  ],
+  "verification": [
+   "Raw data pulled independently",
+   "Metric rebuilt from definition",
+   "Seams tested explicitly",
+   "Seam reported as a gift",
+   "Fix adopted",
+   "Re-performance filed"
+  ],
+  "qualityBar": [
+   "The rebuild ignores the workbook — that's the point.",
+   "Seams are reported with fixes, in the tone of gifts.",
+   "Definitional footnotes strengthen the metric; they don't shame it."
+  ],
+  "pitfalls": [
+   "Rebuilding from the workbook and calling it independent",
+   "Sitting on a seam to protect the number",
+   "Reporting a seam as a gotcha"
+  ],
+  "links": "STORY: Day 53 — Re-Proving the Metric · SYSTEM: tracker, ARM · REGISTER: metric definition"
+ },
+ {
+  "day": 54,
+  "title": "Co-Teach the EAM Operator Session",
+  "part": "Building the Watch",
+  "week": 8,
+  "isWeekReview": false,
+  "objective": "Co-teach the EAM operator session: drills over slides, skepticism as the goal.",
+  "context": "Ownership that can't teach is custody. Co-teach the operator session: run a live canary drill, tell the leak stories, make the clock physical — and harvest the skeptical questions that mean adoption.",
+  "steps": [
+   "Plan three moves: the live drill, the leak stories, the whiteboard clock — no slide lectures.",
+   "Run the canary live in the training tenant; let the room watch the flag fire.",
+   "Invite the skeptical question ('what if BOTH are out?') and answer it by demonstration.",
+   "Collect feedback; take the harsh lines whole (plant examples, not finance).",
+   "File the session: plan, drill evidence, questions, feedback, patches."
+  ],
+  "verification": [
+   "Three-move plan prepared",
+   "Live drill executed",
+   "Skeptical questions harvested",
+   "Demonstrations over assertions",
+   "Feedback collected whole",
+   "Session filed with patches"
+  ],
+  "qualityBar": [
+   "The session's goal is the skeptical question — skepticism answered by demonstration is adoption.",
+   "Feedback's harsh lines become patches with dates.",
+   "Examples come from the audience's world."
+  ],
+  "pitfalls": [
+   "Lecturing slides at people who use the machine daily",
+   "Dodging the skeptical question",
+   "Dismissing harsh feedback as style"
+  ],
+  "links": "STORY: Day 54 — Teaching the Watch · SYSTEM: EAM training tenant · REGISTER: training log"
+ },
+ {
+  "day": 55,
+  "title": "Document a Retirement; Onboard Cross-Team",
+  "part": "Building the Watch",
+  "week": 8,
+  "isWeekReview": false,
+  "objective": "Document a retirement's residue protocol and hand off the watch to a cross-team reader.",
+  "context": "Controls and roles die by quiet resurrection; the residue protocol keeps them dead. Write the watch (queries, sweeps, template purges, the canary clause) and hand your package to its first external reader.",
+  "steps": [
+   "Write the residue protocol per retired item: weekly assignment queries (must be zero), documentation sweeps, template purges.",
+   "Add the canary clause: a test provisioning from the OLD template whose expected failure proves the purge.",
+   "Schedule the protocol for six months with named owners.",
+   "Hand your watch package to a cross-team reader (Maya); observe what confuses them.",
+   "Patch every confusion point; file the handoff with the reader's notes."
+  ],
+  "verification": [
+   "Residue protocol written per item",
+   "Canary clause included",
+   "Six-month schedule with owners",
+   "Package handed to an external reader",
+   "Confusions patched",
+   "Handoff filed with reader notes"
+  ],
+  "qualityBar": [
+   "The canary clause is the sharpest test: expected failure proves the purge real.",
+   "The external reader's confusions are documentation bugs — patch, don't explain.",
+   "Write for the reader's 3 a.m."
+  ],
+  "pitfalls": [
+   "Declaring retirement without a residue watch",
+   "Skipping the canary clause",
+   "Explaining confusions away instead of patching"
+  ],
+  "links": "STORY: Day 55 — Retirement Paperwork · REGISTER: retirement log, residue watch · READER: cross-team"
+ },
+ {
+  "day": 56,
+  "title": "Week Eight Review",
+  "part": "Building the Watch",
+  "week": 8,
+  "isWeekReview": true,
+  "objective": "Run the week eight review: the asking-speed measurement and the prove-phase frame.",
+  "context": "The measurement is due: time-stuck-before-escalating, week eight versus baseline. Expect 26 against 55 — and the harder lesson: approach-doubts sit longer than technical blocks, and the economics are inverted.",
+  "steps": [
+   "Measure the asking speed from the error log's timestamps; compare to the 55-minute baseline.",
+   "Split the remaining drag by type: technical blocks versus approach-doubts.",
+   "Adopt the reframe: escalate the expensive doubt FASTER — a wrong approach costs the account a week.",
+   "Score the week; write three lessons; set the prove-phase priority.",
+   "Send the summary with the measurement."
+  ],
+  "verification": [
+   "Asking speed measured from timestamps",
+   "Split by doubt type",
+   "Reframe adopted in writing",
+   "Week scored",
+   "Three lessons written",
+   "Summary sent with the number"
+  ],
+  "qualityBar": [
+   "The measurement is from the log, not memory.",
+   "The split by type is the insight — averages hide it.",
+   "The prove phase gets framed: the machine is armed; now it must survive witnesses."
+  ],
+  "pitfalls": [
+   "Reporting the average without the split",
+   "Treating 26 as failure instead of trajectory",
+   "Entering the prove phase without naming what changes"
+  ],
+  "links": "STORY: Day 56 — Twenty-Six Minutes · TOOLKIT: weekly scorecard · REGISTER: review record"
+ },
+ {
+  "day": 57,
+  "title": "Compile the Security Deltas",
+  "part": "Building the Watch",
+  "week": 9,
+  "isWeekReview": false,
+  "objective": "Compile the security deltas: how the unmitigated-high count improved, by exit route.",
+  "context": "The count moved 61 to 47 — and HOW it improved is the content. Decompose the delta: 9 by mitigation, 3 by redesign, 2 by re-rating. Celebrate the nine, schedule the three, audit the two.",
+  "steps": [
+   "Pull the before/after risk lists and compute the 14-risk delta.",
+   "Classify each exit by route: mitigation assigned, container redesign, rulebook re-rating.",
+   "Verify the mitigations' health (owners, evidence drips).",
+   "Audit the re-ratings: confirm the rulebook change is real, versioned, and reasoned; add the two to the watch file with 90-day dates.",
+   "File the delta table as the weekly standard."
+  ],
+  "verification": [
+   "Delta computed from lists",
+   "Exits classified by route",
+   "Mitigation health verified",
+   "Re-ratings audited with versions",
+   "Watch file updated with dates",
+   "Delta table adopted as standard"
+  ],
+  "qualityBar": [
+   "Re-ratings get the canary treatment — 'the rulebook changed' has laundered wishful thinking before.",
+   "The exit-route decomposition is the table, not a footnote.",
+   "Celebrate/schedule/audit — all three verbs, every delta."
+  ],
+  "pitfalls": [
+   "Reporting the new count without the decomposition",
+   "Accepting re-ratings at face value",
+   "Skipping the mitigation health check"
+  ],
+  "links": "STORY: Day 57 — Celebrate, Schedule, Audit · SYSTEM: SoD engine, rulebook · REGISTER: delta table"
+ },
+ {
+  "day": 58,
+  "title": "Absorb the Prove Charter",
+  "part": "Building the Watch",
+  "week": 9,
+  "isWeekReview": false,
+  "objective": "Absorb the prove charter and write the security annex: structured independence.",
+  "context": "The self-test program gets its charter; you write the security annex. The hard question: can a workstream self-test what it operates? Yes, with separation — design tests need distance, operation tests need only integrity.",
+  "steps": [
+   "Read the charter's spine: named independence, defined severity, re-performable paper trail.",
+   "Draft the security annex: which controls self-test, by whom, with what independence rules.",
+   "Write the design/operation split: design tests execute outside the workstream; operation tests (machine-generated, tamper-evident) may execute inside it.",
+   "Cite the canary program as the design-test mechanism.",
+   "Sign the annex as author; calendar its review."
+  ],
+  "verification": [
+   "Charter spine absorbed",
+   "Security annex drafted",
+   "Design/operation split written",
+   "Canary cited as mechanism",
+   "Annex signed and dated",
+   "Review calendared"
+  ],
+  "qualityBar": [
+   "Independence is structured, not declared — the split is the argument.",
+   "Machine-generated evidence can be tested by its operators; design judgment cannot.",
+   "The annex will be wrong somewhere; the review calendar is where it's found."
+  ],
+  "pitfalls": [
+   "Declaring independence without structuring it",
+   "Letting operators grade their own design",
+   "Signing without a review date"
+  ],
+  "links": "STORY: Day 58 — The Prove Charter · REGISTER: prove charter, security annex · TOOLKIT: cross-assignment chart"
+ },
+ {
+  "day": 59,
+  "title": "Re-Perform Security Claims for the Done-Walk",
+  "part": "Building the Watch",
+  "week": 9,
+  "isWeekReview": false,
+  "objective": "Re-perform the security claims for the done-walk: the streak and the SLA, from raw logs.",
+  "context": "Before the program claims done, its two most attackable claims get rebuilt from raw logs: the firefighter timeliness streak and the leaver-removal SLA. Disclose the near-misses — claims with edges read as measured.",
+  "steps": [
+   "Pull raw session logs and rebuild the streak: every session, review lag in hours, delegates with filed authority.",
+   "Find the near-misses (23.5, 23.8 hours) and write them into the footnote — don't smooth them.",
+   "Rebuild the leaver SLA from Grace's files to ARM executions; match daily.",
+   "Report seams as gifts; verdicts first.",
+   "File both re-performances with raw data and methods."
+  ],
+  "verification": [
+   "Streak rebuilt from raw logs",
+   "Near-misses disclosed in footnote",
+   "SLA rebuilt and matched",
+   "Seams reported as gifts",
+   "Verdicts written first",
+   "Both filed with methods"
+  ],
+  "qualityBar": [
+   "The footnote is mandatory: the auditors' histogram finds near-misses anyway.",
+   "A claim that discloses its edges is believed about its center.",
+   "Rigor in the rebuild, generosity in the report — both."
+  ],
+  "pitfalls": [
+   "Rebuilding from the claim's own workbook",
+   "Smoothing the near-misses",
+   "Reporting seams with a gotcha tone"
+  ],
+  "links": "STORY: Day 59 — Re-Performing the Claims · SYSTEM: EAM logs, ARM · REGISTER: re-performance workpapers"
+ },
+ {
+  "day": 60,
+  "title": "Survive the Red-Team People Attack",
+  "part": "Building the Watch",
+  "week": 9,
+  "isWeekReview": false,
+  "objective": "Survive the red-team people attack: report the phish, then learn what the near-misses reveal.",
+  "context": "A simulated phish lands; your job is to spot it and report fast. Then study the debrief: the near-misses reveal process gaps (session IDs circulating too widely) wearing human costumes.",
+  "steps": [
+   "Apply the tell: urgency plus novelty — slow down at anything that asks you to click.",
+   "Report the phish to the security alias within minutes; file the screenshot.",
+   "Attend the debrief; record the spread (6-minute catch, 9-minute report, 40-minute near-miss).",
+   "Trace the near-miss to its process gap; route the fix to the system (ticket IDs in outbound mail), not the neck.",
+   "Write the lesson: simulations measure systems wearing human costumes."
+  ],
+  "verification": [
+   "The tell applied",
+   "Report filed within minutes",
+   "Debrief spread recorded",
+   "Near-miss traced to process",
+   "Fix routed to the system",
+   "Lesson written"
+  ],
+  "qualityBar": [
+   "Reporting speed is a trained reflex — the queue instinct applied to the inbox.",
+   "Every near-miss gets a process trace; people are rarely the root cause.",
+   "The debrief's findings route to systems."
+  ],
+  "pitfalls": [
+   "Clicking 'to check' instead of reporting",
+   "Blaming the 40-minute manager",
+   "Skipping the process trace"
+  ],
+  "links": "STORY: Day 60 — The Red Team · SYSTEM: mail, security alias · REGISTER: simulation record"
+ },
+ {
+  "day": 61,
+  "title": "Draft Security Test Procedures",
+  "part": "Proving the Wall",
+  "week": 9,
+  "isWeekReview": false,
+  "objective": "Draft the security test procedures: register-derived, ToD/ToE split, stranger-proof.",
+  "context": "Part Three opens with procedure-writing: every control gets a test of design and a test of effectiveness, each step executable by a stranger. 'Verify rejections became removals' is a wish; the rewrite is a test.",
+  "steps": [
+   "Derive each procedure from the control's own design statement.",
+   "Split ToD (is it built to catch what it claims) from ToE (did it catch them, all period, with evidence).",
+   "Apply the sampling standards: monthly 2-3, weekly 5-8, daily 25 — script-selected, seeds recorded.",
+   "Write every step stranger-proof: named queries, dated exports, explicit tolerances.",
+   "Confirm your cross-assignments: your builds tested under another hand's plan; theirs under yours."
+  ],
+  "verification": [
+   "Procedures derived from design statements",
+   "ToD/ToE split per control",
+   "Sampling standards applied",
+   "Steps stranger-proofed",
+   "Cross-assignments confirmed",
+   "Procedures filed in the charter"
+  ],
+  "qualityBar": [
+   "The stranger test: if the procedure needs you in the room, it's a reminder.",
+   "Seeds are recorded for every sample — reproducibility is the argument.",
+   "The cross-assignment chart is the independence made visible."
+  ],
+  "pitfalls": [
+   "Writing procedures only the author can execute",
+   "Sampling by convenience",
+   "Testing your own build under your own plan"
+  ],
+  "links": "STORY: Day 61 — The Test-Design Liturgy · REGISTER: test procedures · TOOLKIT: sampling standards"
+ },
+ {
+  "day": 62,
+  "title": "Open Your Question Ledger",
+  "part": "Proving the Wall",
+  "week": 9,
+  "isWeekReview": false,
+  "objective": "Open your question ledger — and help the newest analyst start the program's.",
+  "context": "Newcomer questions are documentation bug reports. Open your ledger (question, asker, verbal answer, patch reference, close date) and retro-file your week-one questions before they're lost again.",
+  "steps": [
+   "Open the ledger with its five columns.",
+   "Retro-file your own unanswered-documentation questions from weeks one through nine — eleven of them.",
+   "Answer the newest analyst's questions verbally AND file the patch; the filing is the point.",
+   "Fix what the ledger exposes (the two status columns bug) with history noted.",
+   "Set the ledger's review rhythm: weekly, in the workstream review."
+  ],
+  "verification": [
+   "Ledger opened with columns",
+   "Week-one questions retro-filed",
+   "Answers paired with patches",
+   "Exposed bugs fixed",
+   "Rhythm set",
+   "Ledger linked from the register"
+  ],
+  "qualityBar": [
+   "Every verbal answer gets a documentation patch, or the next newcomer asks again.",
+   "Retro-filing is honest work — do it even late.",
+   "The newest member is the best documentation auditor."
+  ],
+  "pitfalls": [
+   "Answering verbally and moving on",
+   "Treating old questions as water under the bridge",
+   "Keeping the ledger private"
+  ],
+  "links": "STORY: Day 62 — The Question Ledger · TOOLKIT: ledger template · REGISTER: documentation patches"
+ },
+ {
+  "day": 63,
+  "title": "Week Nine Review",
+  "part": "Proving the Wall",
+  "week": 9,
+  "isWeekReview": true,
+  "objective": "Run the week nine review: charter signed, procedures written, and the pilot sized honestly.",
+  "context": "The prove phase's first review: the charter is signed, procedures are stranger-proof, the ledger lives — and the capacity math says the UAR pilot shrinks to one business unit, fully instrumented.",
+  "steps": [
+   "Score the week against the prove-phase artifacts.",
+   "Run the capacity math for pilot-versus-calendar honestly.",
+   "Decide the pilot scope in the open: one business unit (38 assignments), instrumentation whole.",
+   "Record the decision and its rationale like a control.",
+   "Set next week's priorities: round one execution, pilot launch."
+  ],
+  "verification": [
+   "Week scored on prove artifacts",
+   "Capacity math run",
+   "Pilot scoped to one unit",
+   "Decision documented",
+   "Priorities set",
+   "Instrumentation preserved"
+  ],
+  "qualityBar": [
+   "A pilot is an instrument for learning, not a miniature of success.",
+   "Small and instrumented beats big and hopeful — write it down.",
+   "Capacity collisions get decided in reviews, not in corridors."
+  ],
+  "pitfalls": [
+   "Keeping the pilot big and dropping instrumentation",
+   "Making the scope decision silently",
+   "Treating capacity as a mood instead of math"
+  ],
+  "links": "STORY: Day 63 — Small and Instrumented · TOOLKIT: weekly scorecard · REGISTER: pilot plan"
+ },
+ {
+  "day": 64,
+  "title": "Run the UAR Pilot With the Warehouse Team",
+  "part": "Proving the Wall",
+  "week": 10,
+  "isWeekReview": false,
+  "objective": "Run the UAR pilot with the warehouse team: launch, watch, instrument, learn.",
+  "context": "Opening night with training wheels: 38 real assignments in Kenji's warehouse organization. Launch the machine, watch the first decisions land, and let the instruments tell you what the humans are doing.",
+  "steps": [
+   "Execute the launch checklist: canary test, templates, tracker, reconciliation armed.",
+   "Watch the first decisions in near-real time; classify each against the predicted failure modes.",
+   "Deploy the counters as designed (spot-check notices, velocity dashboard).",
+   "Log every anomaly and every surprise — the pilot exists to produce them.",
+   "Debrief with the lead: what the instruments showed, what the playbook missed."
+  ],
+  "verification": [
+   "Launch checklist executed",
+   "First decisions watched live",
+   "Failure modes classified",
+   "Counters deployed as designed",
+   "Anomalies and surprises logged",
+   "Debrief held with lessons filed"
+  ],
+  "qualityBar": [
+   "The instruments run from minute one — a pilot without telemetry is just a small launch.",
+   "Surprises are the product; log them gratefully.",
+   "The debrief converts telemetry into playbook patches."
+  ],
+  "pitfalls": [
+   "Launching without the instruments running",
+   "Treating anomalies as failures instead of curriculum",
+   "Skipping the debrief because 'it worked'"
+  ],
+  "links": "STORY: Day 64 — Opening Night · SYSTEM: campaign machine · REGISTER: pilot log"
+ },
+ {
+  "day": 65,
+  "title": "Work Under Auditor Observation",
+  "part": "Proving the Wall",
+  "week": 10,
+  "isWeekReview": false,
+  "objective": "Work under auditor observation: let the observer pick, and show failures with pass-quality paper.",
+  "context": "Marcus observes the self-test machinery. He will sample the junior's papers first — write yours like the program's reputation sits on them, and show your failures with the same rigor as your passes.",
+  "steps": [
+   "Prepare your workpapers for sampling: complete, cross-referenced, verdict-first.",
+   "When the observer picks the sample, produce it at SLA speed — the retrieval is part of the grade.",
+   "Answer questions from the paper; never improvise beyond it.",
+   "Present failed items with identical paper quality when asked.",
+   "File the observation: what was sampled, what was asked, the credibility judgment."
+  ],
+  "verification": [
+   "Workpapers prepared for sampling",
+   "Samples produced at SLA",
+   "Answers given from the paper",
+   "Failures shown with equal rigor",
+   "Observation filed",
+   "Credibility judgment recorded"
+  ],
+  "qualityBar": [
+   "The observer judges independence (chart, seeds, closure discipline), not your conclusions.",
+   "Equal paper quality for failures is the trust test.",
+   "Retrieval speed is credibility in motion."
+  ],
+  "pitfalls": [
+   "Pre-selecting what the observer sees",
+   "Improvising answers beyond the paper",
+   "Prettying up passes and hiding failures"
+  ],
+  "links": "STORY: Day 65 — The Observer · REGISTER: observation record · TOOLKIT: workpaper standards"
+ },
+ {
+  "day": 66,
+  "title": "Classify Security Findings by Species",
+  "part": "Proving the Wall",
+  "week": 10,
+  "isWeekReview": false,
+  "objective": "Classify security findings by species: design, execution, evidence — three fix queues.",
+  "context": "The taxonomy makes findings actionable: DESIGN routes to redesign, EXECUTION to coaching and handovers, EVIDENCE to attachment points. Reclassify the workstream's entries and feel the queues separate.",
+  "steps": [
+   "Learn the three species' definitions and the severity formula (exposure × duration × blast radius).",
+   "Reclassify every open security finding by species with one line of reasoning.",
+   "Route each species to its queue; verify the routes differ.",
+   "Watch your own bias: everything looks like EXECUTION because it's kindest to designers.",
+   "File the reclassified register with the taxonomy version."
+  ],
+  "verification": [
+   "Species definitions learned",
+   "Findings reclassified with reasoning",
+   "Routes verified distinct",
+   "Naming bias checked",
+   "Register filed",
+   "Severity formula applied"
+  ],
+  "qualityBar": [
+   "A design finding named early is a rescue; named late, a scandal.",
+   "The species chooses the fix — misclassify and the fix queue lies.",
+   "Severity is computed, not felt."
+  ],
+  "pitfalls": [
+   "Defaulting everything to EXECUTION",
+   "Grading severity by vibes",
+   "Reclassifying without re-routing"
+  ],
+  "links": "STORY: Day 66 — The Taxonomy · REGISTER: findings register · TOOLKIT: species rubric"
+ },
+ {
+  "day": 67,
+  "title": "Verify Security Residue After a Control Retires",
+  "part": "Proving the Wall",
+  "week": 10,
+  "isWeekReview": false,
+  "objective": "Verify security residue after a control retires: queries, sweeps, and the metric-feed audit.",
+  "context": "ACC-14 dies today, redundant with Rule #1; your job is the grave check. Weekly queries (must be zero), documentation sweeps, and the subtlest residue: the dashboard still counting the dead.",
+  "steps": [
+   "Run the new-artifact query: any evidence still being produced for the retired control (must be zero).",
+   "Sweep documentation for references; kill every one.",
+   "Audit metric feeds and dashboards: does any denominator still count the retired control?",
+   "Verify the retirement document: rationale citing the replacement's evidence, owner signature, register count updated.",
+   "Schedule the six-month residue watch with named owners."
+  ],
+  "verification": [
+   "Artifact query returns zero",
+   "Documentation swept clean",
+   "Metric feeds audited",
+   "Retirement document verified",
+   "Register count updated same day",
+   "Residue watch scheduled"
+  ],
+  "qualityBar": [
+   "The metric-feed audit is where retirements actually fail — check the denominators.",
+   "Subtraction, documented, is an evidence type.",
+   "The register count moves the same day as the signature."
+  ],
+  "pitfalls": [
+   "Retiring on paper without the residue queries",
+   "Forgetting the dashboards",
+   "Leaving the register count stale"
+  ],
+  "links": "STORY: Day 67 — Checking the Grave · REGISTER: control register, retirement log · SYSTEM: dashboards"
+ },
+ {
+  "day": 68,
+  "title": "Learn Your Rung on the Escalation Ladder",
+  "part": "Proving the Wall",
+  "week": 10,
+  "isWeekReview": false,
+  "objective": "Learn your rung on the escalation ladder — and draft the security triggers and facts pack.",
+  "context": "The ladder publishes today: owner 3 days, lead same-day plus plan, business 48 hours, executive facts pack. Write the security triggers (violations don't queue; freeze-path jumps a rung) and the one-page facts pack.",
+  "steps": [
+   "Learn the ladder's rungs, clocks, and auto-escalation rules.",
+   "Write the security triggers: VIOLATION dispositions escalate immediately; campaign stalls route with full history; freeze-path events jump a rung.",
+   "Draft the facts pack: fact, exposure, containment, two priced options, one argued recommendation — one page, no adjectives.",
+   "Get the pack blessed by its intended reader; absorb the edit.",
+   "Publish to the workstream and to the auditors — governance sent early is a defense."
+  ],
+  "verification": [
+   "Ladder learned with clocks",
+   "Security triggers written",
+   "Facts pack drafted to one page",
+   "Reader's blessing obtained",
+   "Published to workstream",
+   "Published to auditors early"
+  ],
+  "qualityBar": [
+   "Trigger classes beat day-counts — some things never wait three days.",
+   "The facts pack is written for a principal who reads one page.",
+   "Early publication preempts the 'escalation unclear' finding."
+  ],
+  "pitfalls": [
+   "Letting violations queue with everything else",
+   "Writing a three-page facts pack",
+   "Publishing governance only when asked"
+  ],
+  "links": "STORY: Day 68 — The Ladder's Security Rung · REGISTER: escalation ladder · TOOLKIT: facts pack template"
+ },
+ {
+  "day": 69,
+  "title": "Provision Fieldwork and the Campaign Launch",
+  "part": "Proving the Wall",
+  "week": 10,
+  "isWeekReview": false,
+  "objective": "Provision fieldwork and the campaign launch: the freeze, the canary, the theater ban.",
+  "context": "Two storms need staging: the register freezes (definitions locked), the launch gets a 06:00 end-to-end canary, the hotline gets staffed and scripted, and everyone hears the theater ban read aloud.",
+  "steps": [
+   "Freeze the register: no new controls, no scope changes, definitions locked and communicated.",
+   "Run the launch canary at 06:00: one test assignment end-to-end through the REAL system, all green.",
+   "Staff and script the hotline; prepare the operator's kit (runbook page, triage script, decision tree, wallet card).",
+   "Pre-brief the operators and read the theater ban aloud: no staged evidence, no rehearsed answers, no pre-cleared requests.",
+   "File the staging record: freeze, canary results, staffing, the ban's acknowledgment."
+  ],
+  "verification": [
+   "Register frozen and communicated",
+   "06:00 canary all green",
+   "Hotline staffed and scripted",
+   "Operator kit assembled",
+   "Theater ban read aloud",
+   "Staging record filed"
+  ],
+  "qualityBar": [
+   "The canary runs through the real system — staging against mocks proves mocks.",
+   "The ban is read aloud, not emailed — the hearing is the control.",
+   "Boring is the design goal; stage for it."
+  ],
+  "pitfalls": [
+   "Freezing the register without telling anyone",
+   "Canarying against the test tenant",
+   "Emailing the theater ban"
+  ],
+  "links": "STORY: Day 69 — Provisioning Both Storms · SYSTEM: campaign machine · REGISTER: staging record"
+ },
+ {
+  "day": 70,
+  "title": "Week Ten Review",
+  "part": "Proving the Wall",
+  "week": 10,
+  "isWeekReview": true,
+  "objective": "Run the week ten review at the freeze line: the confidence arithmetic, honestly computed.",
+  "context": "On fieldwork's eve, compute confidence as arithmetic: (tested × witnessed) − (assumed × unwitnessed). Name the remaining assumptions — 500-assignment scale, a real collision, the junior's first hotline — with owners and witnesses.",
+  "steps": [
+   "Score the program: 34 controls tested, 6 findings with closure tests, 1 retired with residue checked.",
+   "Run the confidence arithmetic; list every untested assumption explicitly.",
+   "Assign each assumption an owner and a scheduled witness.",
+   "Print the campaign watch roster, including your solo coverage slots.",
+   "Send the review summary; close with the design goal stated plainly: make the buttons boring."
+  ],
+  "verification": [
+   "Program scorecard computed",
+   "Confidence arithmetic run",
+   "Assumptions listed explicitly",
+   "Owners and witnesses assigned",
+   "Roster printed with solo slots",
+   "Summary sent"
+  ],
+  "qualityBar": [
+   "The right side of the arithmetic shrinks by naming, not by hoping.",
+   "Solo coverage is scheduled, not granted — the ladder's next rung.",
+   "The honesty IS the confidence."
+  ],
+  "pitfalls": [
+   "Counting assumptions as tested",
+   "Leaving assumptions ownerless",
+   "Hiding the untested scale question"
+  ],
+  "links": "STORY: Day 70 — The Confidence Arithmetic · TOOLKIT: weekly scorecard · REGISTER: review record"
+ },
+ {
+  "day": 71,
+  "title": "Launch the UAR Campaign",
+  "part": "Proving the Wall",
+  "week": 11,
+  "isWeekReview": false,
+  "objective": "Launch the UAR campaign: 500 assignments live, instruments running, counters armed.",
+  "context": "Launch morning: the full campaign goes live alongside fieldwork. Execute the checklist, watch the first decisions land, and let the predicted failure modes arrive on schedule to meet their counters.",
+  "steps": [
+   "Execute the launch checklist: pipes verified, templates sent, tracker live, reconciliation armed.",
+   "Watch the first hour's decisions; classify each against the failure-mode predictions.",
+   "Let the counters deploy automatically: spot-check notices, velocity dashboard live.",
+   "Staff the hotline from minute one; log every call.",
+   "File the launch record: checklist, first-hour telemetry, counter deployments."
+  ],
+  "verification": [
+   "Checklist executed",
+   "First hour watched live",
+   "Predictions confirmed or surprised",
+   "Counters deployed",
+   "Hotline staffed from minute one",
+   "Launch record filed"
+  ],
+  "qualityBar": [
+   "The rubber stamp will arrive in the first hour — the counter, not the surprise, is the design.",
+   "Predictions become dashboard curves; watch them, don't just log them.",
+   "The launch record is the campaign's first evidence row."
+  ],
+  "pitfalls": [
+   "Launching and walking away",
+   "Being surprised by predicted failures",
+   "Staffing the hotline 'once calls come in'"
+  ],
+  "links": "STORY: Day 71 — Launch Morning · SYSTEM: campaign machine · REGISTER: launch record"
+ },
+ {
+  "day": 72,
+  "title": "Staff the Campaign Hotline",
+  "part": "Proving the Wall",
+  "week": 11,
+  "isWeekReview": false,
+  "objective": "Staff the campaign hotline: every call is a bug report in disguise.",
+  "context": "The hotline rings; the script meets reality. Answer with the playbook (rejecting is reversible; blind approving isn't), route real issues to their systems, and log every call as a documentation or design bug.",
+  "steps": [
+   "Open the hotline log: caller, question, answer given, bug species, patch reference.",
+   "Answer with the script's core truths: reversibility of rejection, irreversibility of blind approval.",
+   "Route real issues (HR lags, data errors) to their owners with documentation.",
+   "Feed the day-one rejections to the reconciliation check; verify every match.",
+   "Close the day with the log reviewed: which patches, which design fixes."
+  ],
+  "verification": [
+   "Hotline log opened",
+   "Script truths applied",
+   "Issues routed with documentation",
+   "Rejections reconciled same day",
+   "Log reviewed for patches",
+   "Zero calls unanswered"
+  ],
+  "qualityBar": [
+   "'Never heard of this user' is an HR data bug — route it, don't soothe it.",
+   "Every rejection matched to a removal inside tolerance is the machine's proof.",
+   "The log's patches are the hotline's real output."
+  ],
+  "pitfalls": [
+   "Soothing callers instead of routing bugs",
+   "Letting rejections wait for batch reconciliation",
+   "Answering from memory instead of the script"
+  ],
+  "links": "STORY: Day 72 — The Hotline · SYSTEM: hotline, reconciliation check · REGISTER: hotline log"
+ },
+ {
+  "day": 73,
+  "title": "Run the Campaign Midpoint Triage",
+  "part": "Proving the Wall",
+  "week": 11,
+  "isWeekReview": false,
+  "objective": "Run the campaign midpoint triage: read the curves, prove the attention, state the limits.",
+  "context": "Day three: the velocity curve bends (51 seconds to 3.8 minutes median), the reminder engine bites, and the campaign produces audit-grade attention evidence for the first time. Read the telemetry and state the scale limits honestly.",
+  "steps": [
+   "Pull the velocity curve; measure the rubber-stamp conversion.",
+   "Check the reminder engine's curve: reminder one, reminder two, escalations queued.",
+   "Compile the attention evidence: timestamps, delegations authorized, rejections reconciled.",
+   "State the scale limits beside the victory: pilot proved the machine; 500 prove the scale.",
+   "File the midpoint triage with curves and limits."
+  ],
+  "verification": [
+   "Velocity curve measured",
+   "Reminder curve checked",
+   "Attention evidence compiled",
+   "Scale limits stated",
+   "Triage filed",
+   "Stragglers projected"
+  ],
+  "qualityBar": [
+   "Attention is provable — the curve is the evidence quality argument.",
+   "Every victory sentence gets its limit sentence.",
+   "Project the straggler tail now, not at the deadline."
+  ],
+  "pitfalls": [
+   "Celebrating completion without measuring attention",
+   "Hiding scale limits",
+   "Discovering stragglers at the deadline"
+  ],
+  "links": "STORY: Day 73 — The Curve Bends · SYSTEM: campaign telemetry · REGISTER: midpoint triage"
+ },
+ {
+  "day": 74,
+  "title": "Run the Security Blast-Radius Check",
+  "part": "Proving the Wall",
+  "week": 11,
+  "isWeekReview": false,
+  "objective": "Run the security blast-radius check on the freeze finding: bounded claims, same-day answers.",
+  "context": "The freeze-week finding lands: four emergency transports, two ratified late. Your job is the blast radius: did any carry role content? Answer within the hour with a bounded claim — provable scope, stated boundary.",
+  "steps": [
+   "Pull the four transports' contents with the Day-39 screen.",
+   "Check each for role-content objects; verify all four match their tickets.",
+   "Write the bounded claim: 'no role-content changes in these four' — provable; 'no security impact anywhere' — not.",
+   "State method, evidence links, and the boundary explicitly.",
+   "Support the same-day response: rule extension, closure test scheduled, wording tracked."
+  ],
+  "verification": [
+   "Four transports screened",
+   "Role-content check completed",
+   "Tickets matched",
+   "Bounded claim written",
+   "Boundary stated explicitly",
+   "Response supported same day"
+  ],
+  "qualityBar": [
+   "The pipes pre-exist because you built the screen on Day 39 — calm weeks buy storm hours.",
+   "Bounded claims are believed; unbounded ones are challenged.",
+   "Watch the finding's wording improve as the response ships."
+  ],
+  "pitfalls": [
+   "Claiming 'no impact anywhere'",
+   "Screening ad hoc because the screen wasn't built",
+   "Letting the analysis wait for tomorrow"
+  ],
+  "links": "STORY: Day 74 — The Blast Radius · SYSTEM: transport screen · REGISTER: finding response"
+ },
+ {
+  "day": 75,
+  "title": "Execute the 41-of-41 Reconciliation",
+  "part": "Proving the Wall",
+  "week": 11,
+  "isWeekReview": false,
+  "objective": "Execute the 41-of-41 reconciliation: the collision day your Day-45 check was built for.",
+  "context": "Peak collision: 41 removals against simultaneous auditor requests. Run the reconciliation continuously, match every removal to its ARM chain inside tolerance, and answer requests before they arrive.",
+  "steps": [
+   "Run the reconciliation check continuously through the day, not in batches.",
+   "Match every removal: rejection, request, execution, timestamps, tolerance.",
+   "Cross-reference the auditors' request log against the machine; pre-document every answer.",
+   "Mine the near-misses same day: the longest chains (41, 46 hours) trace to an approver with no delegate.",
+   "Route the fix (delegate coverage at workflow-build time) before the debrief ends."
+  ],
+  "verification": [
+   "Check run continuously",
+   "41 of 41 matched",
+   "Zero orphans",
+   "Auditor answers pre-documented",
+   "Near-misses mined same day",
+   "Fix routed by debrief"
+  ],
+  "qualityBar": [
+   "The seatbelt was built in the calm of Day 45 — collision day is collection day.",
+   "Answers documented before requests arrive are the strongest credibility signal.",
+   "The day improves the machine; route it before the debrief ends."
+  ],
+  "pitfalls": [
+   "Batching the reconciliation to end-of-day",
+   "Answering auditor requests reactively",
+   "Mining near-misses next week"
+  ],
+  "links": "STORY: Day 75 — Collision Day, Summit Day · SYSTEM: reconciliation check · REGISTER: collision log"
+ },
+ {
+  "day": 76,
+  "title": "Coach a Manager Through a Rejection",
+  "part": "Proving the Wall",
+  "week": 11,
+  "isWeekReview": false,
+  "objective": "Coach a manager through a rejection: reversibility, shared risk, practical unblocking.",
+  "context": "The hesitant manager holds 14 assignments: afraid to approve, afraid to reject. Coach with the three moves — then harvest the design gaps his stall revealed.",
+  "steps": [
+   "Listen for the real blocker ('it's my name either way') before prescribing.",
+   "Deploy reversibility: rejections are 48-hour reversible; blind approvals built the estate's scar tissue.",
+   "Deploy shared risk: an unactioned assignment at escalation is also a decision — made loudly, by the ladder.",
+   "Work three rows together live: one approve, one reject, one escalate.",
+   "Harvest the gaps: the HR leaver lag and the missing 'escalate this row' button — both routed."
+  ],
+  "verification": [
+   "Blocker heard before prescribing",
+   "Reversibility deployed",
+   "Shared risk deployed",
+   "Three rows worked live",
+   "Eleven remaining done same day",
+   "Two design gaps routed"
+  ],
+  "qualityBar": [
+   "The hesitator is the campaign's best customer — stalls reveal what stamps conceal.",
+   "Every user behavior is a requirements document.",
+   "The fastest reconciliation of the campaign will be the row you coached."
+  ],
+  "pitfalls": [
+   "Prescribing before listening",
+   "Threatening escalation instead of explaining it",
+   "Coaching the person and missing the design gaps"
+  ],
+  "links": "STORY: Day 76 — The Hesitant Manager · TOOLKIT: coaching pattern · REGISTER: hotline log, design fixes"
+ },
+ {
+  "day": 77,
+  "title": "Week Eleven Review",
+  "part": "Proving the Wall",
+  "week": 11,
+  "isWeekReview": true,
+  "objective": "Run the week eleven review mid-collision: telemetry, the straggler tail, and the quiet milestone.",
+  "context": "Day seven of the campaign: 487 of 500 actioned, 34 rejections reconciled, attention holding at 3.5 minutes. Plan the straggler tail before it arrives — and log the milestone nobody announced: the lead reads the summary now, not the work.",
+  "steps": [
+   "Compile the telemetry: actioned rate, reconciliation, attention, hotline conversions.",
+   "Project the straggler tail; confirm the policy window and force-closure provisions.",
+   "Escalate the projected stragglers early, armed with the coaching pattern.",
+   "Prepare the Monday calls: four managers, facts packs ready for L3.",
+   "Log the operating-mode milestone in the review record."
+  ],
+  "verification": [
+   "Telemetry compiled",
+   "Straggler tail projected",
+   "Policy window confirmed",
+   "Early escalations sent",
+   "Monday calls prepared",
+   "Milestone logged"
+  ],
+  "qualityBar": [
+   "The numbers together tell the health story; no single metric does.",
+   "Force-closure is a designed outcome with documentation — not a failure.",
+   "The quiet milestone is real precisely because nobody made a speech."
+  ],
+  "pitfalls": [
+   "Reading one metric and calling it health",
+   "Treating force-closure as failure",
+   "Waiting for the deadline to escalate"
+  ],
+  "links": "STORY: Day 77 — Week Eleven, Mid-Collision · SYSTEM: campaign telemetry · REGISTER: review record"
+ },
+ {
+  "day": 78,
+  "title": "Support Closure Day From the Security Seat",
+  "part": "Proving the Wall",
+  "week": 12,
+  "isWeekReview": false,
+  "objective": "Support closure day from the security seat: the genre, the witnesses, the honest carry.",
+  "context": "Six findings close in front of witnesses; one carries open with a date — and the carried item makes the six credible. Close yours with the genre: finding, fix, closure test, tester, witness, date.",
+  "steps": [
+   "Prepare each closure package: finding restated, fix with implementation evidence, closure test with result.",
+   "Ensure the tester is never the fixer; witnesses are scheduled.",
+   "Close yours first if ready: three weeks of automatic run-logs, retention verified.",
+   "Carry honestly what can't close: fix shipped, test needs thirty days of data — owner, date, January.",
+   "File all packages in the register with the carried item's apparatus."
+  ],
+  "verification": [
+   "Packages prepared to genre",
+   "Tester-fixer separation held",
+   "Yours closed with retention verified",
+   "One item carried with date",
+   "Witnesses signed",
+   "Register updated"
+  ],
+  "qualityBar": [
+   "Six sections, one page, no adjectives — the genre is the credibility.",
+   "The carried item proves the closure bar is real.",
+   "An auditor sampling one honest closure believes the program about everything else."
+  ],
+  "pitfalls": [
+   "Closing on promises instead of data",
+   "Letting the fixer test their own fix",
+   "Padding packages with adjectives"
+  ],
+  "links": "STORY: Day 78 — Closure Day · REGISTER: closure log · TOOLKIT: closure package template"
+ },
+ {
+  "day": 79,
+  "title": "Close the Campaign and Compile the Report",
+  "part": "Proving the Wall",
+  "week": 12,
+  "isWeekReview": false,
+  "objective": "Close the campaign and compile the report: definitions welded, zero silent rows.",
+  "context": "The campaign closes at 98.2%: 491 actioned, 9 force-closed per policy, every rejection reconciled. Report it with definitions welded on — the headline isn't the percentage, it's zero silent rows.",
+  "steps": [
+   "Execute the close: final export, force-closure list signed, register entry filed.",
+   "Verify the final reconciliation: every rejection matched, zero orphans, campaign-long.",
+   "Compile the report numbers with definitions attached: actioned, force-closed, both documented.",
+   "Write the zero-silent-rows sentence as the headline.",
+   "Flag the nine for the January follow-up review."
+  ],
+  "verification": [
+   "Close executed per policy",
+   "Force-closure list signed",
+   "Final reconciliation zero-orphan",
+   "Definitions welded to numbers",
+   "Zero-silent-rows headline written",
+   "Nine flagged for January"
+  ],
+  "qualityBar": [
+   "The percentage travels with its definitions or not at all.",
+   "Force-closures are documented exceptions with follow-up dates.",
+   "Zero silent rows is the first time the sentence is true — say it precisely."
+  ],
+  "pitfalls": [
+   "Reporting 98.2% without definitions",
+   "Burying the force-closure nine",
+   "Claiming 'complete' the way last year did"
+  ],
+  "links": "STORY: Day 79 — Verdict Day · SYSTEM: campaign machine · REGISTER: campaign close record"
+ },
+ {
+  "day": 80,
+  "title": "Work the Campaign Residue",
+  "part": "Proving the Wall",
+  "week": 12,
+  "isWeekReview": false,
+  "objective": "Work the campaign residue: the straggler file, written for January's stranger.",
+  "context": "Residue day: build the straggler file for the nine force-closed assignments — full history, risk-screened access, policy explained, follow-up executable by whoever holds the desk in January. Then keep sweeping: two managers will come back.",
+  "steps": [
+   "Open the file: one section per straggler with full history and dates.",
+   "Risk-screen each user's current access; flag the two conflict-relevant ones for priority.",
+   "Write the policy explanation a stranger could execute from.",
+   "Calendar the January review with owner and escalation route.",
+   "Attach superseding evidence as late completions arrive — kindly."
+  ],
+  "verification": [
+   "File opened with nine sections",
+   "Access risk-screened per user",
+   "Two priority flags set",
+   "Policy explained for strangers",
+   "January calendared with route",
+   "Late completions attached"
+  ],
+  "qualityBar": [
+   "Zero assumed memory — the file teaches the campaign to its future reviewer.",
+   "The two priority flags are the file's sharpest content.",
+   "Some resistance is a buried person waiting for the shouting to stop; the file says so."
+  ],
+  "pitfalls": [
+   "Writing the file for people who were there",
+   "Skipping the risk screen on stragglers",
+   "Treating late completions as embarrassments instead of evidence"
+  ],
+  "links": "STORY: Day 80 — The Straggler File · REGISTER: straggler file · SYSTEM: risk screen"
+ },
+ {
+  "day": 81,
+  "title": "Compile the Executive Security Layer",
+  "part": "Proving the Wall",
+  "week": 12,
+  "isWeekReview": false,
+  "objective": "Compile the executive security layer: dated numbers as cash, adjectives as debt.",
+  "context": "The three-layer report assembles; your security numbers enter with provenance. Weld definitions and footnotes, kill adjectives before finance does, and build one argument at three reading speeds.",
+  "steps": [
+   "Draft the security layer's numbers: 98.2% with definitions, the streak with its near-miss footnote, the conflict trajectory as three dated points.",
+   "Apply the so-what read from the principal's chair to every number.",
+   "Kill every adjective; replace each with a dated number or a deletion.",
+   "Check the three layers' fit: executive survives forwarding, management finds any finding in a minute, operational needs no edit.",
+   "File the layer with its drill paths."
+  ],
+  "verification": [
+   "Numbers drafted with provenance",
+   "So-what read applied",
+   "Adjectives killed",
+   "Three-layer fit checked",
+   "Footnotes welded",
+   "Layer filed with drill paths"
+  ],
+  "qualityBar": [
+   "Claims that show their edges read as measured, not marketed.",
+   "A trajectory (three numbers, three dates, a direction) beats a state.",
+   "The operational layer needs no editing because the register was built right."
+  ],
+  "pitfalls": [
+   "Leading with adjectives",
+   "Reporting states instead of trajectories",
+   "Editing the operational layer to match the narrative"
+  ],
+  "links": "STORY: Day 81 — Three Reading Speeds · REGISTER: quarterly report · TOOLKIT: layer template"
+ },
+ {
+  "day": 82,
+  "title": "Build the Committee Source-Pack Pages",
+  "part": "Proving the Wall",
+  "week": 12,
+  "isWeekReview": false,
+  "objective": "Build the committee source-pack pages: every claim drills to evidence in three clicks.",
+  "context": "The deck is the map; the pack is the territory. Build the source-pack pages for your claims — campaign results and watch rules — then assign each claim its hostile question and rehearse the answer.",
+  "steps": [
+   "List every claim in your slides; design its drill path to register evidence.",
+   "Build the pack pages: tracker export, force-closure file, zero-orphan log, disposition logs, footnote sessions.",
+   "Test every drill path: three clicks maximum from claim to evidence.",
+   "Assign each claim a hostile question; rehearse the answers ('last year asserted; this year proves').",
+   "Freeze the deck and pack together."
+  ],
+  "verification": [
+   "Claims listed",
+   "Drill paths designed",
+   "Pack pages built",
+   "Three-click test passed",
+   "Hostile questions assigned",
+   "Deck and pack frozen together"
+  ],
+  "qualityBar": [
+   "Forty pages of pack under seven minutes of slides is the correct ratio.",
+   "Claims that can't drill get rewritten until they can.",
+   "The hostile question is the claim's final exam — schedule it yourself."
+  ],
+  "pitfalls": [
+   "Building the deck first and the pack never",
+   "Allowing a four-click drill path",
+   "Rehearsing only the friendly questions"
+  ],
+  "links": "STORY: Day 82 — The Map and the Territory · REGISTER: committee pack · TOOLKIT: drill-path template"
+ },
+ {
+  "day": 83,
+  "title": "Read Your Artifacts in the Succession Ledger",
+  "part": "Proving the Wall",
+  "week": 12,
+  "isWeekReview": false,
+  "objective": "Read your artifacts in the succession ledger: four rows, stranger-tested, signed.",
+  "context": "The succession ledger finalizes: twenty-three artifacts that survive any departure, four of them yours. Run the litmus test — a competent stranger executes from your manual — and sign the currency lines.",
+  "steps": [
+   "Confirm your four rows: reconciliation manual, campaign playbook, residue protocols, straggler file.",
+   "Run the stranger test: a cross-team colleague executes the reconciliation from the manual alone.",
+   "Time the run (35 minutes), count escalations (zero), harvest patches (screenshot labels).",
+   "Patch on the spot; retest the patched step.",
+   "Sign each row's currency line with the date."
+  ],
+  "verification": [
+   "Four rows confirmed",
+   "Stranger test executed",
+   "Run timed and escalations counted",
+   "Patches applied and retested",
+   "Currency lines signed",
+   "Ledger finalized"
+  ],
+  "qualityBar": [
+   "The stranger is chosen deliberately — friendly readers make friendly tests.",
+   "Every confusion is a documentation bug; patch, don't explain.",
+   "Ledger rows say the machine runs without you."
+  ],
+  "pitfalls": [
+   "Testing with someone who already knows the machine",
+   "Explaining confusions instead of patching",
+   "Signing currency lines without the test"
+  ],
+  "links": "STORY: Day 83 — The Ledger Rows · REGISTER: succession ledger · TOOLKIT: operator manual"
+ },
+ {
+  "day": 84,
+  "title": "Week Twelve Review",
+  "part": "Proving the Wall",
+  "week": 12,
+  "isWeekReview": true,
+  "objective": "Run the week twelve review: the keepers list — what stays, what sleeps, what dies.",
+  "context": "The last Sunday review decides the program's afterlife: watch rules stay as permanent residents, the reconciliation check becomes a quiet-months drip, the campaign apparatus sleeps with a wake-up checklist, and the shadow spreadsheet dies.",
+  "steps": [
+   "List every apparatus the workstream runs.",
+   "Classify each: stays (calendared), sleeps (wake-up checklist written), dies (register line).",
+   "Write the wake-up checklist for the sleeping campaign machine.",
+   "Execute the deaths: delete the shadow spreadsheet, file the register line.",
+   "Calendar the keepers: residue watches, canary quarters, the January straggler review."
+  ],
+  "verification": [
+   "Apparatus listed completely",
+   "Classifications decided",
+   "Wake-up checklist written",
+   "Deaths executed with register lines",
+   "Keepers calendared",
+   "Review filed"
+  ],
+  "qualityBar": [
+   "Sleeping without a wake-up checklist is dying slowly.",
+   "The shadow spreadsheet's retirement is a delete key and a register line.",
+   "Every keeper has a calendar entry, not an intention."
+  ],
+  "pitfalls": [
+   "Keeping everything 'just in case'",
+   "Letting the campaign machine sleep without instructions",
+   "Deleting the shadow without the register line"
+  ],
+  "links": "STORY: Day 84 — The Keepers List · REGISTER: keepers list · TOOLKIT: wake-up checklist"
+ },
+ {
+  "day": 85,
+  "title": "Deliver Your Update Under New Management",
+  "part": "Proving the Wall",
+  "week": 13,
+  "isWeekReview": false,
+  "objective": "Deliver your update under new management: risk-proportional airtime, register-first.",
+  "context": "Succession in action: the newest analyst runs standup. Your update models the discipline — run from the register, carried items sized by risk not size, ninety seconds.",
+  "steps": [
+   "Prepare the update from the register, not from memory.",
+   "Size each item's airtime by its risk: the straggler file gets thirty of ninety seconds.",
+   "Deliver inside the time; end with owners and dates.",
+   "Support the new presenter's authority publicly.",
+   "Log the moment: the teaching chain's newest link, working."
+  ],
+  "verification": [
+   "Update prepared from register",
+   "Airtime sized by risk",
+   "Delivered in ninety seconds",
+   "Owners and dates stated",
+   "New presenter supported",
+   "Moment logged"
+  ],
+  "qualityBar": [
+   "Carried items get airtime proportional to risk, not size.",
+   "Running from the register is the first discipline — model it.",
+   "Succession isn't an event at the end; it's the architecture."
+  ],
+  "pitfalls": [
+   "Preparing from memory",
+   "Giving the straggler file ten seconds",
+   "Undermining the new presenter with corrections in public"
+  ],
+  "links": "STORY: Day 85 — The Newest Link · TOOLKIT: standup format · REGISTER: watch roster"
+ },
+ {
+  "day": 86,
+  "title": "Supply the Finding-Simulation Evidence",
+  "part": "Proving the Wall",
+  "week": 13,
+  "isWeekReview": false,
+  "objective": "Supply the finding-simulation evidence: cross-examine the clean-looking log.",
+  "context": "The final exam: an EAM session log that passes every surface check conceals a 90-second review of a 40-minute high-risk session — by a reviewer running three reviews at once. Catch it by cross-examination.",
+  "steps": [
+   "Run the surface checks; note that the log passes them all — the trap is built for surface checks.",
+   "Cross-examine: review duration against activity volume (nobody reviews forty minutes of danger in ninety seconds).",
+   "Check the reviewer's concurrent records against the clock.",
+   "Write the analysis: cross-examination table, velocity argument, concurrent-review records.",
+   "Recommend the instrument: review-quality checklist plus a sub-5-minute dashboard flag."
+  ],
+  "verification": [
+   "Surface checks run and noted",
+   "Duration-versus-volume cross-examined",
+   "Concurrent records checked",
+   "Analysis written with evidence",
+   "Instrument recommended",
+   "Grade received and logged"
+  ],
+  "qualityBar": [
+   "Clean logs are built for surface checks; evidence convicts by cross-examination.",
+   "The rubber stamp moved from UAR to EAM — the counters move too.",
+   "When the grade arrives, underline it and write the next to-do list."
+  ],
+  "pitfalls": [
+   "Stopping at the surface checks",
+   "Reporting the finding without the instrument",
+   "Residing in the wins column"
+  ],
+  "links": "STORY: Day 86 — The Trap · SYSTEM: EAM logs · REGISTER: simulation record"
+ },
+ {
+  "day": 87,
+  "title": "Support the Committee Rehearsal",
+  "part": "Proving the Wall",
+  "week": 13,
+  "isWeekReview": false,
+  "objective": "Support the committee rehearsal: hostile internal audience, logged edit species.",
+  "context": "The deck performs for the account's own skeptics before the committee sees it. Log every edit by species — truncated axis, minimizing language, gratitude endings — and answer the unscripted follow-up with priced risk.",
+  "steps": [
+   "Present your slides to the internal hostile audience.",
+   "Field the scripted hostile question with the rehearsed answer.",
+   "Field the unscripted follow-up ('what does force-closure cost?') with priced, bounded, dated risk.",
+   "Log every edit by species: honest axis, no minimizing, end on the next action.",
+   "Apply the edits; freeze the final deck."
+  ],
+  "verification": [
+   "Slides presented internally",
+   "Scripted answer landed",
+   "Unscripted follow-up answered with priced risk",
+   "Edits logged by species",
+   "Edits applied",
+   "Deck frozen final"
+  ],
+  "qualityBar": [
+   "The honest axis starts at zero; the priced risk needs no 'only'.",
+   "Close on the next action's date, not on gratitude.",
+   "External committees are gentler than internal rehearsals — by design."
+  ],
+  "pitfalls": [
+   "Rehearsing only for friendly audiences",
+   "Saying 'only nine'",
+   "Ending on thank-you"
+  ],
+  "links": "STORY: Day 87 — The Rehearsal · REGISTER: committee pack · TOOLKIT: edit log"
+ },
+ {
+  "day": 88,
+  "title": "Formalize Your Carried Item",
+  "part": "Proving the Wall",
+  "week": 13,
+  "isWeekReview": false,
+  "objective": "Formalize your carried item: scope, policy, apparatus, handover clause.",
+  "context": "Loose-threads day: your nine stragglers become a formal carried item with your name on it. The register doesn't record failures and successes — it records truth, ownership, and dates.",
+  "steps": [
+   "Write the carried item: scope (nine assignments, four managers, two priority users), policy basis, apparatus, dates.",
+   "Read it aloud in the register review.",
+   "Add the handover clause: the stranger-tested file makes January executable by whoever holds the desk.",
+   "Distinguish the sweep's thread types: carried (risk with owner and date) versus calendared (conversation with a date).",
+   "Close or calendar every remaining thread; end with zero of the third kind."
+  ],
+  "verification": [
+   "Carried item written fully",
+   "Read aloud in review",
+   "Handover clause added",
+   "Thread types distinguished",
+   "All threads closed or calendared",
+   "Zero unowned threads"
+  ],
+  "qualityBar": [
+   "The formalization ritual is the control: scope, basis, apparatus, clause.",
+   "Threads that are neither carried nor calendared become findings.",
+   "Truth, ownership, dates — everything else is weather."
+  ],
+  "pitfalls": [
+   "Carrying an item without apparatus",
+   "Leaving threads in the third category",
+   "Reading the carried item as a failure"
+  ],
+  "links": "STORY: Day 88 — Truth, Ownership, Dates · REGISTER: carried items · TOOLKIT: straggler file"
+ },
+ {
+  "day": 89,
+  "title": "Write Your 90-Day Self-Assessment",
+  "part": "Proving the Wall",
+  "week": 13,
+  "isWeekReview": false,
+  "objective": "Write your 90-day self-assessment: evidence over feelings, gaps with dates.",
+  "context": "Audit yourself with the instrument you used on everything else: the register's artifacts as the baseline, gaps at the same paper quality as wins, and the day-one advice drafted for the letter.",
+  "steps": [
+   "List the evidence: dispositions, the machine's record, ledger rows, the annex, the blast-radius method.",
+   "List the gaps with next steps and dates: escalation at 24 versus 20, the plant-example debt, the checklist-driven scar habit.",
+   "Apply the trust test to yourself: failures at the same paper quality as passes.",
+   "Draft the day-one advice for the next junior.",
+   "Review with the lead; absorb the calibration."
+  ],
+  "verification": [
+   "Evidence listed from the register",
+   "Gaps listed with dates",
+   "Trust test self-applied",
+   "Day-one advice drafted",
+   "Lead review completed",
+   "Assessment filed"
+  ],
+  "qualityBar": [
+   "Feelings are not evidence; the register is.",
+   "Each gap has a named next step and a date.",
+   "The letter's draft is the assessment's real output."
+  ],
+  "pitfalls": [
+   "Assessing from memory and mood",
+   "Listing gaps without dates",
+   "Skipping the letter draft"
+  ],
+  "links": "STORY: Day 89 — The Honest Audit · TOOLKIT: self-assessment template · REGISTER: review record"
+ },
+ {
+  "day": 90,
+  "title": "Close the Program and Write Your Letter",
+  "part": "Proving the Wall",
+  "week": 13,
+  "isWeekReview": false,
+  "objective": "Close the program: four signatures, the card, and the letter to the next junior.",
+  "context": "Handover day: collect the four signatures in order, laminate the card, seal the letter. Then write the last notebook entry — the arithmetic of the whole program: evidence, argument, trust.",
+  "steps": [
+   "Collect the four signatures in order: workstream lead, program lead, business acceptance, account.",
+   "Finalize the laminated card: the rules, the ladder, the readback habit, the twenty-minute rule, zero silent rows.",
+   "Seal the letter to the next junior: the finding habits, the machine, the carried item, the scar.",
+   "Verify the carried item's January apparatus one last time.",
+   "Write the closing notebook entry; sign off."
+  ],
+  "verification": [
+   "Four signatures collected in order",
+   "Card finalized and laminated",
+   "Letter sealed",
+   "January apparatus verified",
+   "Closing entry written",
+   "Program closed"
+  ],
+  "qualityBar": [
+   "The card carries the quarter's disciplines in wallet form.",
+   "The letter is written to a stranger on purpose.",
+   "The number was the evidence, the evidence was the argument, the argument was the trust, and the trust is the job."
+  ],
+  "pitfalls": [
+   "Collecting signatures out of order",
+   "Packing the card with everything instead of the disciplines",
+   "Leaving the letter for 'someday'"
+  ],
+  "links": "STORY: Day 90 — The Handover and the Card · REGISTER: handover record · TOOLKIT: the card, the letter"
+ }
+]

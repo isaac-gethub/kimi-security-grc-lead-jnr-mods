@@ -1,0 +1,237 @@
+{
+ "intro": [
+  "This manual converts every activity from the Lead's 90-day story into executable instructions. Work the days in order — each week's instructions assume the previous week's artifacts exist. For each day: perform the INSTRUCTIONS in order, check yourself against VERIFICATION, compare your work to the QUALITY BAR, and get a SIGN-OFF from your trainer/coach before the next day. Each instruction is imperative: it tells you what to do and how. Security-domain terms are defined in Appendix D the first time they appear.",
+  "Coach's note: Do not skip the Sunday review days (7, 14, 21, ...). They install the leadership habits that make days 31-90 possible. A manual skipped on Sundays produces a leader who can follow steps but cannot run a quarter."
+ ],
+ "appendices": [
+  {
+   "id": "A",
+   "title": "The 90-Day Takeover Checklist (Week by Week)",
+   "kind": "check",
+   "items": [
+    {
+     "label": "Weeks 1–2",
+     "checks": [
+      "triage-before-email habit",
+      "queue economics (4 numbers)",
+      "6× 1:1s with covenant",
+      "stakeholder map",
+      "KPI tree + dated baselines",
+      "on-call shadow",
+      "quality rubric + sampling live",
+      "Sunday review habit."
+     ]
+    },
+    {
+     "label": "Weeks 3–4",
+     "checks": [
+      "transport review board",
+      "blameless postmortem run",
+      "RACI rewritten jointly",
+      "KB audit + sprint launched",
+      "performance plan on schedule",
+      "commercial scope check",
+      "audit calendar backwards",
+      "delivery risk register",
+      "freeze executed",
+      "month-1 baseline report",
+      "service review delivered",
+      "succession ledger OPENED."
+     ]
+    },
+    {
+     "label": "Weeks 5–6",
+     "checks": [
+      "minutes culture installed",
+      "evidence machine (dual-purpose reports)",
+      "mitigating-control liveness audit",
+      "walkthrough rehearsal",
+      "finding-response protocol executed",
+      "P1 drill commanded",
+      "vendor escalation disciplined",
+      "client escalation absorbed",
+      "severity matrix published",
+      "residue care scheduled."
+     ]
+    },
+    {
+     "label": "Weeks 7–8",
+     "checks": [
+      "two-question reviews",
+      "performance plan closed",
+      "junior second-chair",
+      "key-person mitigation verified",
+      "growth formalized",
+      "roster rebalanced",
+      "automation portfolio",
+      "executive dashboard forwarded",
+      "KB sprint verified",
+      "SLA coverage model",
+      "business control training",
+      "visible kill in improvement review."
+     ]
+    },
+    {
+     "label": "Weeks 9–10",
+     "checks": [
+      "month-2 deltas",
+      "memo red-teamed + sponsor-signed",
+      "defer-with-trigger logged",
+      "budget drafted",
+      "vendors scored",
+      "thought-day taken",
+      "stop-doing item killed",
+      "fragile/fake/bus-test",
+      "escalation ladder published",
+      "artifact substitution",
+      "storm provisioned",
+      "time budget documented."
+     ]
+    },
+    {
+     "label": "Weeks 11–13",
+     "checks": [
+      "structured onboarding",
+      "pre/post residue care",
+      "fieldwork posture held",
+      "campaign throughput managed",
+      "designed delegation",
+      "deadline day executed",
+      "credit redistributed",
+      "quarter reported in 3 layers",
+      "question ledger",
+      "succession ledger completed + cold-read tested",
+      "simulate→observe→vanish",
+      "successor service review",
+      "FOUR SIGNATURES."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Reusable Templates",
+   "kind": "text",
+   "items": [
+    {
+     "name": "Blameless postmortem",
+     "body": "timeline (timestamps only) → blast radius quantified → process root cause (\"what made the wrong action easy?\") → ONE corrective action (owner+date) → runbook line → 48h note → retro-review scheduled."
+    },
+    {
+     "name": "Finding response",
+     "body": "own the fact (no adjectives) → blast-radius evidence in one sentence → mechanism remediation (not promises) → propose closure test with date."
+    },
+    {
+     "name": "Performance plan",
+     "body": "dated facts → written standard → explicit gap → concrete support (who/how often/how long) → checkpoint date with defined bar → written plan same day."
+    },
+    {
+     "name": "Service review deck",
+     "body": "3 slides — NUMBERS (tree, RAG, owner+action per amber) / RISKS (client-relevant register rows) / ASKS (≤3, decision-ready, fallbacks drafted) → closing question: \"What would make next month's review more useful?\""
+    },
+    {
+     "name": "Decision memo (red-team)",
+     "body": "one page decision-ready prose + evidence annex → three named attackers (identity/network/process) → attacks become test criteria → sponsor signature above your logo."
+    },
+    {
+     "name": "Bridge card",
+     "body": "incident commander / comms lead (business updates every 15 min) / technical owners per angle / scribe (timeline lives or it lies) / checkpoint timer 10 min / downgrade criteria pre-agreed."
+    },
+    {
+     "name": "Succession ledger TOC",
+     "body": "meetings / stakeholders / escalations / metrics / calendar-of-controls / risks / rosters / playbooks / failure-modes / unwritten-rules annex."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "The KPI Tree (as installed Day 5, evolved by Day 83)",
+   "kind": "text",
+   "items": [
+    {
+     "name": "SERVICE",
+     "body": "ticket volume by class · first-response SLA % · resolution SLA % · reopen rate · backlog age · response-buffer health (leading)."
+    },
+    {
+     "name": "RISK",
+     "body": "SoD violations + aging · mitigations expiring <60d · EAM sessions >4h · late log reviews (0) · deprovisioning SLA."
+    },
+    {
+     "name": "VALUE",
+     "body": "cost/ticket · % preventable · automation hours saved · audit findings (0)."
+    },
+    {
+     "name": "PEOPLE",
+     "body": "attrition · growth events · open plans."
+    },
+    {
+     "name": "Reporting rule",
+     "body": "baseline → delta → cause. Audit quarterly for fakeness (Day 67)."
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "PM Glossary (security terms translated)",
+   "kind": "glossary",
+   "items": [
+    {
+     "term": "ARM",
+     "def": "the access order-counter: every request raised, approved, executed and logged here; the audit trail"
+    },
+    {
+     "term": "EAM / firefighting",
+     "def": "break-glass access: temporary powerful login with reason code + controller approval + logged review"
+    },
+    {
+     "term": "FFID",
+     "def": "the firefighter ID itself"
+    },
+    {
+     "term": "SoD / RAR",
+     "def": "checking that no one person holds two permissions whose combination enables fraud"
+    },
+    {
+     "term": "Ruleset",
+     "def": "the library of forbidden combinations the checker uses"
+    },
+    {
+     "term": "Mitigating control",
+     "def": "the named monthly check that compensates for an accepted risk (has owner + expiry — kill zombies)"
+    },
+    {
+     "term": "UAR / recertification",
+     "def": "the periodic \"does this person still need this access?\" campaign managers must answer"
+    },
+    {
+     "term": "Transport",
+     "def": "the package that moves changes DEV→test→production"
+    },
+    {
+     "term": "GRC",
+     "def": "the governance toolbox around all of the above"
+    },
+    {
+     "term": "SLA matrix",
+     "def": "P1 15 min … P4 days; the service promise"
+    },
+    {
+     "term": "Bridge",
+     "def": "the incident conference line with strict roles"
+    },
+    {
+     "term": "PBC",
+     "def": "the evidence list auditors send; your answer is filed manifests"
+    },
+    {
+     "term": "The trinity",
+     "def": "profile generated → user comparison → log off/on (why role changes \"don't take\")"
+    },
+    {
+     "term": "Four-gate Fiori walk",
+     "def": "FLIA → catalog/space → ICF/service → S_SERVICE."
+    }
+   ]
+  }
+ ]
+}

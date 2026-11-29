@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>90-Day Junior Security Consultant Runbook · TIB Systems</title>
+<style>
+:root{--ink:#1c2b3a;--mut:#5b6b7a;--line:#d8dee5;--acc:#0b5c8f;--accd:#08486f;--bg:#f4f6f8;--warn:#9a5b00}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--bg)}
+header{background:#fff;border-bottom:1px solid var(--line);padding:10px 12px;position:sticky;top:0;z-index:10}
+.brand{font-size:14px;font-weight:700;margin:0 0 8px;color:var(--accd)}
+.row{display:flex;gap:6px;align-items:center}
+select,button{font:inherit;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;min-height:42px;color:var(--ink)}
+select{flex:1;min-width:0}
+button{cursor:pointer}
+.tabs{display:flex;margin-top:8px}
+.tabs button{flex:1;font-weight:600;border-radius:0}
+.tabs button:first-child{border-radius:8px 0 0 8px}.tabs button:last-child{border-radius:0 8px 8px 0}
+.tabs .on{background:var(--acc);color:#fff;border-color:var(--acc)}
+#grid{display:none;padding:10px 12px;background:#fff;border-bottom:1px solid var(--line)}
+#grid.open{display:block}
+.gh{font-size:12px;font-weight:700;color:var(--acc);margin:8px 0 4px;letter-spacing:.05em}
+.gd{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.gd button{padding:6px 0;min-height:36px;font-size:13px}
+.gd .cur{background:var(--acc);color:#fff;border-color:var(--acc)}
+.gd .rev{font-weight:700;border-color:var(--acc)}
+main{padding:12px;max-width:880px;margin:0 auto}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:12px}
+h2{font-size:13px;letter-spacing:.08em;color:var(--acc);margin:0 0 6px}
+h1{font-size:18px;margin:2px 0 10px}
+.tag{font-size:12px;color:var(--mut)}
+ol,ul{margin:0;padding-left:20px}li{margin:6px 0}
+.chk{list-style:none;padding:0;display:grid;grid-template-columns:1fr;gap:4px}
+.chk label{display:flex;gap:8px;align-items:flex-start}
+.chk input{margin-top:4px;width:18px;height:18px;flex:none}
+.pit li::marker{content:"✗  ";color:#b3261e}
+.act{border-top:1px dashed var(--line);padding-top:8px;margin-top:8px}
+.app{font-weight:700}
+.path{font-family:ui-monospace,Consolas,monospace;font-size:13px;background:#eef3f7;padding:4px 6px;border-radius:5px;display:inline-block;margin:3px 0;word-break:break-word}
+.shot{border:2px dashed #aab7c4;border-radius:8px;background:#f8fafc;color:var(--mut);padding:18px 8px;text-align:center;font-size:13px;margin-top:8px}
+img.shot-img{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px;margin-top:8px}
+.note{background:#fff7e6;border:1px solid #f0d49b;color:var(--warn);padding:8px;border-radius:8px;font-size:13px;margin-top:8px}
+.off{color:var(--mut);font-style:italic}
+.jump{margin-top:6px;font-size:13px}
+a{color:var(--acc)}
+.nav{display:flex;gap:8px;margin:4px 0 24px}
+.nav button{flex:1}
+.err{padding:16px;color:#b3261e}
+#login,#noacc{max-width:380px;margin:40px auto;padding:0 12px}
+#login input,#people input,#people select,textarea{width:100%;font:inherit;padding:10px;border:1px solid var(--line);border-radius:8px;margin:4px 0 8px}
+.btn{background:var(--acc);color:#fff;border-color:var(--acc);width:100%;font-weight:600}
+.btn.sm{width:auto;padding:6px 12px;min-height:34px}
+.btn.alt{background:#fff;color:var(--ink);border-color:var(--line)}
+.who{display:flex;gap:6px;align-items:center;font-size:12px;color:var(--mut);margin:0 0 8px;flex-wrap:wrap}
+.who span{flex:1;min-width:120px;overflow:hidden;text-overflow:ellipsis}
+.who select{min-height:34px;padding:4px 6px;flex:none;max-width:60%}
+.who button{min-height:34px;padding:4px 10px}
+.gd .sig{background:#dff3e6;border-color:#1e7a46}
+.gd .dot::after{content:"•";color:var(--acc)}
+.gd .cur{background:var(--acc)!important;color:#fff}
+.signed{color:#1e7a46;font-weight:600}
+#people{display:none;padding:10px 12px;background:#fff;border-bottom:1px solid var(--line)}
+#people.open{display:block}
+#people table{width:100%;border-collapse:collapse;font-size:13px}
+#people td{padding:4px;border-bottom:1px solid var(--line)}
+.hide{display:none!important}
+.tabs button:not(.hide){min-width:0}dl{margin:0}dt{font-weight:700;margin-top:8px}dd{margin:2px 0 0 0}.chkl{list-style:none;padding:0}.chkl li::before{content:"☐ ";color:var(--acc)}
+@media (min-width:600px){main{padding:16px}h1{font-size:20px}.gd{grid-template-columns:repeat(10,1fr)}}
+@media (min-width:880px){.chk{grid-template-columns:1fr 1fr}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.gd{grid-template-columns:repeat(15,1fr)}}
+</style></head><body>
+<header>
+ <p class="brand" id="brand">TIB Systems · 90-Day Runbooks</p>
+ <div class="who" id="who"></div>
+ <select id="book" aria-label="Runbook" style="width:100%;margin-bottom:8px"></select>
+ <div class="row"><button id="prev" aria-label="Previous day">‹</button><select id="day" aria-label="Day"></select><button id="next" aria-label="Next day">›</button><button id="all" aria-label="All days">▦</button></div>
+ <div class="tabs"><button id="t1">Module 1 · Activities</button><button id="t2">Module 2 · SAP steps</button><button id="t3" class="hide">Appendices</button></div>
+</header>
+<div id="people"></div>
+<div id="grid"></div>
+<div id="login" class="hide"></div>
+<main id="m"><div class="tag">Loading…</div></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+var SB_URL='https://blfgwysgekfqhcafofhe.supabase.co',SB_KEY='sb_publishable_ThLetpd4hj49fjce-kXoFA_v4ghwIqV';
+var BOOKS={
+ security:{label:'90-Day Junior Security Consultant Runbook',base:'data/',m1:'module1_days.json',m2:'module2_all_90.json',ref:null,t1:'Module 1 · Activities'},
+ leadership:{label:'90-Day Leadership Runbook',base:'data/leadership/',m1:'days.json',m2:null,ref:'reference.json',wtl:'where_to_look.json',t1:'Daily runbook'}
+};
+var sb=null,me=null,enrol=null,subject=null,prog={},sign={},trainees=[],DATA={},M1=[],M2={},REF=null,book='security',view='day',mod=1,day=1,booted=false;
+function $(s){return document.querySelector(s)}
+function e(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(_){return null}}
+function isStaff(){return enrol&&(enrol.role==='admin'||enrol.role==='instructor')}
+function isAdmin(){return enrol&&enrol.role==='admin'}
+function canBook(b){return !!enrol&&(isStaff()||(enrol.books||['security']).indexOf(b)>-1)}
+function allowed(){return Object.keys(BOOKS).filter(canBook)}
+function viewingSelf(){return !isStaff()||!subject||subject===me.email}
+function parseHash(){
+ var h=location.hash,m;view='day';
+ if(m=/^#\/(security|leadership)\/ref/.exec(h)){book=m[1];view='ref'}
+ else if(m=/^#\/(security|leadership)\/m([12])\/(\d+)/.exec(h)){book=m[1];mod=+m[2];day=Math.min(90,Math.max(1,+m[3]))}
+ else if(m=/^#\/m([12])\/(\d+)/.exec(h)){book='security';mod=+m[1];day=Math.min(90,Math.max(1,+m[2]))}
+ else{var b=store('rb_book');if(b&&BOOKS[b])book=b;var l=+store('rb_last_'+book);if(l>=1&&l<=90)day=l}
+ if(!canBook(book)){book=allowed()[0]||'security'}
+ if(book==='leadership'||!BOOKS[book].m2)mod=1;
+}
+function go(m,d){location.hash='#/'+book+'/m'+m+'/'+d}
+/* ---------- auth ---------- */
+function showLogin(msg){
+ ['#who','.tabs','#grid','#people','#book'].forEach(function(q){var n=$(q);if(n)n.classList.add('hide')});
+ $('header .row').classList.add('hide');$('#m').classList.add('hide');
+ var l=$('#login');l.classList.remove('hide');
+ l.innerHTML='<div class="card"><h1>Sign in</h1><p class="tag">Use your TIB account email and password.</p><form id="lf"><label class="tag">Email</label><input id="em" type="email" autocomplete="username" required><label class="tag">Password</label><input id="pw" type="password" autocomplete="current-password" required><button class="btn" type="submit">Sign in</button></form><p id="lmsg" class="err" style="padding:8px 0 0">'+e(msg||'')+'</p><button id="fp" class="btn alt" type="button">Forgot password</button></div>';
+ $('#lf').onsubmit=function(ev){ev.preventDefault();signIn($('#em').value.trim().toLowerCase(),$('#pw').value)};
+ $('#fp').onclick=function(){var em=$('#em').value.trim().toLowerCase();if(!em){$('#lmsg').textContent='Enter your email first.';return}
+  sb.auth.resetPasswordForEmail(em,{redirectTo:location.origin+location.pathname}).then(function(r){$('#lmsg').textContent=r.error?'Could not send the reset email.':'If that email has an account, a reset link has been sent.'})};
+}
+function signIn(em,pw){sb.auth.signInWithPassword({email:em,password:pw}).then(function(r){if(r.error){$('#lmsg').textContent='Sign-in failed. Check your email and password.';return}start(r.data.session)})}
+function signOut(){sb.auth.signOut().then(function(){me=null;enrol=null;location.hash='';location.reload()})}
+function noAccess(){$('#login').classList.remove('hide');$('#m').classList.add('hide');$('header .row').classList.add('hide');
+ $('#login').innerHTML='<div class="card"><h1>No access yet</h1><p>'+e(me.email)+' is not enrolled in a runbook. Ask TIB to enrol you.</p><button class="btn alt" id="so">Sign out</button></div>';$('#so').onclick=signOut}
+function start(session){
+ me={id:session.user.id,email:(session.user.email||'').toLowerCase()};
+ sb.from('jsr_enrollments').select('email,full_name,role,books').eq('email',me.email).maybeSingle().then(function(r){
+  if(!r.data){noAccess();return}
+  enrol=r.data;subject=isStaff()?null:me.email;
+  if(!allowed().length){noAccess();return}
+  var jobs=[];if(isStaff())jobs.push(loadTrainees());
+  Promise.all(jobs).then(function(){parseHash();return ensureBook(book)}).then(function(){useBook();return loadSubject()}).then(function(){boot()})})
+}
+function ensureBook(b){
+ if(DATA[b])return Promise.resolve();var c=BOOKS[b];
+ function j(r){return r.json()}
+ var ps=[fetch(c.base+c.m1).then(j)];if(c.m2)ps.push(fetch(c.base+c.m2).then(j));if(c.ref)ps.push(fetch(c.base+c.ref).then(j));if(c.wtl)ps.push(fetch(c.base+c.wtl).then(j).catch(function(){return []}));
+ return Promise.all(ps).then(function(r){var o={M1:r[0],M2:{},REF:null,WTL:{}},i=1;if(c.m2){r[i].forEach(function(x){o.M2[x.day]=x});i++}if(c.ref){o.REF=r[i];i++}if(c.wtl){(r[i]||[]).forEach(function(x){o.WTL[x.day]=x})}DATA[b]=o})
+}
+var WTL={};function useBook(){var o=DATA[book];M1=o.M1;M2=o.M2;REF=o.REF;WTL=o.WTL||{}}
+function loadTrainees(){return sb.from('jsr_enrollments').select('email,full_name,role,books').order('email').then(function(r){trainees=r.data||[]})}
+function loadSubject(){
+ prog={};sign={};if(!subject)return Promise.resolve();
+ var q1=sb.from('jsr_progress').select('day,checked').eq('email',subject).eq('book',book),q2=sb.from('jsr_signoff').select('day,signed_by_name,signed_by_email,evidence_note,signed_at').eq('email',subject).eq('book',book);
+ return Promise.all([q1,q2]).then(function(r){(r[0].data||[]).forEach(function(x){prog[x.day]=x.checked||[]});(r[1].data||[]).forEach(function(x){sign[x.day]=x})})
+}
+/* ---------- boot / chrome ---------- */
+function fillDays(){
+ var sel=$('#day');sel.innerHTML='';var g='',og;
+ M1.forEach(function(d){if(d.part!==g){g=d.part;og=document.createElement('optgroup');og.label=g;sel.appendChild(og)}var o=document.createElement('option');o.value=d.day;o.textContent='Day '+d.day+' — '+d.title;og.appendChild(o)});
+}
+function boot(){
+ $('#login').classList.add('hide');$('#m').classList.remove('hide');$('header .row').classList.remove('hide');['#who','.tabs','#grid','#people','#book'].forEach(function(q){var n=$(q);if(n)n.classList.remove('hide')});
+ if(!booted){booted=true;
+  $('#day').onchange=function(){go(mod,+this.value)};
+  $('#prev').onclick=function(){if(day>1)go(mod,day-1)};$('#next').onclick=function(){if(day<90)go(mod,day+1)};
+  $('#all').onclick=function(){$('#grid').classList.toggle('open')};
+  $('#t1').onclick=function(){go(1,day)};$('#t2').onclick=function(){go(2,day)};$('#t3').onclick=function(){location.hash='#/'+book+'/ref'};
+  $('#book').onchange=function(){var b=this.value;var l=+store('rb_last_'+b)||1;store('rb_book',b);location.hash='#/'+b+'/m1/'+l};
+  $('#grid').onclick=function(ev){var b=ev.target.closest('button[data-d]');if(b){go(mod,+b.dataset.d);$('#grid').classList.remove('open')}};
+  window.addEventListener('hashchange',function(){var prev=book;parseHash();ensureBook(book).then(function(){useBook();return book!==prev?loadSubject():0}).then(function(){if(book!==prev)fillDays();drawChrome();draw(true)})});
+ }
+ fillDays();drawChrome();draw(true);
+}
+function bookTrainees(){return trainees.filter(function(t){return t.role==='trainee'&&(t.books||['security']).indexOf(book)>-1})}
+function drawChrome(){
+ var bs=allowed();$('#book').innerHTML=bs.map(function(b){return '<option value="'+b+'"'+(b===book?' selected':'')+'>'+e(BOOKS[b].label)+'</option>'}).join('');
+ $('#book').classList.toggle('hide',bs.length<2);$('#brand').textContent='TIB Systems · '+BOOKS[book].label;
+ $('#t1').textContent=BOOKS[book].t1;$('#t2').classList.toggle('hide',!BOOKS[book].m2);$('#t3').classList.toggle('hide',!BOOKS[book].ref);
+ var w='<span>'+e(enrol.full_name||me.email)+' · '+e(enrol.role)+'</span>';
+ if(isStaff()){w+='<select id="subj"><option value="">View as: nobody selected</option>'+bookTrainees().map(function(t){return '<option value="'+e(t.email)+'"'+(subject===t.email?' selected':'')+'>'+e(t.full_name||t.email)+'</option>'}).join('')+'</select>'}
+ if(isAdmin())w+='<button id="pp">People</button>';
+ w+='<button id="so">Sign out</button>';$('#who').innerHTML=w;$('#so').onclick=signOut;
+ if($('#subj'))$('#subj').onchange=function(){subject=this.value||null;loadSubject().then(function(){drawChrome();draw(false)})};
+ if($('#pp'))$('#pp').onclick=function(){$('#people').classList.toggle('open');drawPeople()};
+ var gr='',pg='';
+ M1.forEach(function(d){if(d.part!==pg){if(pg)gr+='</div>';pg=d.part;gr+='<div class="gh">'+e(pg.toUpperCase())+'</div><div class="gd">'}
+  var c=(d.isWeekReview?'rev ':'')+(sign[d.day]?'sig ':'')+((prog[d.day]||[]).length?'dot ':'');
+  gr+='<button data-d="'+d.day+'" class="'+c+'" title="'+e(d.title)+'">'+d.day+'</button>'});
+ gr+='</div>';
+ $('#grid').innerHTML='<div class="tag">'+(subject?('Signed off: '+Object.keys(sign).length+' of 90 · green = signed, dot = started'):'Select a trainee to see progress')+'</div>'+gr;
+}
+function drawPeople(){
+ sb.from('jsr_enrollments').select('email,full_name,role,books').order('role').order('email').then(function(r){
+  var rows=r.data||[];
+  $('#people').innerHTML='<h2>PEOPLE</h2><table>'+rows.map(function(x){return '<tr><td>'+e(x.email)+'</td><td>'+e(x.full_name||'')+'</td><td>'+e(x.role)+'</td><td>'+e((x.books||[]).join(', '))+'</td><td>'+(x.role!=='admin'?'<button class="btn sm alt" data-rm="'+e(x.email)+'">Remove</button>':'')+'</td></tr>'}).join('')+'</table>'
+  +'<h2 style="margin-top:10px">ADD</h2><input id="ne" type="email" placeholder="Email"><input id="nn" placeholder="Full name"><select id="nr"><option value="trainee">trainee</option><option value="instructor">instructor</option></select>'
+  +'<div class="tag">Runbooks:</div>'+Object.keys(BOOKS).map(function(b){return '<label style="display:block"><input type="checkbox" class="nb" value="'+b+'" style="width:auto"'+(b===book?' checked':'')+'> '+e(BOOKS[b].label)+'</label>'}).join('')+'<button class="btn sm" id="na">Add</button>';
+  $('#na').onclick=function(){var em=$('#ne').value.trim().toLowerCase();if(!em)return;var bk=[].slice.call(document.querySelectorAll('.nb')).filter(function(c){return c.checked}).map(function(c){return c.value});if(!bk.length){alert('Choose at least one runbook.');return}
+   sb.from('jsr_enrollments').insert({email:em,full_name:$('#nn').value.trim()||null,role:$('#nr').value,books:bk}).then(function(x){if(x.error){alert('Could not add: '+x.error.message);return}loadTrainees().then(function(){drawChrome();drawPeople()})})};
+  document.querySelectorAll('[data-rm]').forEach(function(b){b.onclick=function(){if(!confirm('Remove '+b.dataset.rm+'?'))return;sb.from('jsr_enrollments').delete().eq('email',b.dataset.rm).then(function(){loadTrainees().then(function(){drawChrome();drawPeople()})})}});
+ })
+}
+/* ---------- day rendering ---------- */
+function signCard(d){
+ var s=sign[d.day],h='<div class="card"><h2>MENTOR SIGN-OFF</h2>';
+ if(d.signoff)h+='<div class="tag">Sign-off type for this day: '+e(d.signoff)+(d.signoff==='Self-certified'?' (tick every Verification box; no mentor needed)':'')+'</div>';
+ if(s)h+='<div class="signed">✓ Signed off by '+e(s.signed_by_name||s.signed_by_email)+' on '+e(String(s.signed_at).slice(0,10))+'</div>'+(s.evidence_note?'<div class="tag">Evidence note: '+e(s.evidence_note)+'</div>':'');
+ else h+='<div class="tag">Not yet signed off.</div>';
+ if(isStaff()&&subject&&subject!==me.email){
+  h+='<textarea id="sn" rows="2" placeholder="Evidence reviewed (required)">'+(s?e(s.evidence_note||''):'')+'</textarea><button class="btn sm" id="sg">'+(s?'Update sign-off':'Sign off Day '+d.day)+'</button> '+(s?'<button class="btn sm alt" id="us">Remove sign-off</button>':'')}
+ else if(isStaff())h+='<div class="tag">Select a trainee above to sign off a day.</div>';
+ return h+'</div>';
+}
+function card(h,t){return t&&t.length?'<div class="card"><h2>'+h+'</h2>'+t+'</div>':''}
+function wtlCard(d){
+ var w=WTL[d.day];if(!w)return '';
+ return '<div class="card"><h2>WHERE TO LOOK IN SAP</h2><div class="tag">'+e(w.title)+' (paths marked "confirm" need checking on your system)</div>'+w.cards.map(function(c){
+  return '<div class="act"><div class="app">'+e(c.metric)+'</div>'+c.where.map(function(x){return '<div class="path"><b>'+e(x.app)+':</b> '+e(x.path)+'</div>'}).join('')+'<div><b>Read:</b> '+e(c.read)+'</div><div class="note"><b>Watch for:</b> '+e(c.watch)+'</div></div>'}).join('')+'</div>';
+}
+function m1(d){
+ var done=prog[d.day]||[],ro=(isStaff()&&subject!==me.email);
+ var hasM2=!!BOOKS[book].m2;
+ return card('OBJECTIVE',e(d.objective))+card('CONTEXT',e(d.context))
+ +'<div class="card"><h2>INSTRUCTIONS</h2><ol>'+d.steps.map(function(s,i){return '<li><b>Step '+(i+1)+'</b> — '+e(s)+(hasM2?'<div class="jump"><a href="#/'+book+'/m2/'+d.day+'" data-j="'+(i+1)+'">SAP navigation for this step →</a></div>':'')+'</li>'}).join('')+'</ol></div>'
+ +wtlCard(d)+'<div class="card"><h2>VERIFICATION</h2><ul class="chk">'+d.verification.map(function(v,i){return '<li><label><input type="checkbox" data-i="'+i+'"'+(done.indexOf(i)>-1?' checked':'')+(ro?' disabled':'')+'><span>'+e(v)+'</span></label></li>'}).join('')+'</ul>'+(ro&&subject?'<div class="tag">Showing '+e(subject)+'\'s ticks (read only).</div>':'')+'</div>'
+ +'<div class="two">'+card('QUALITY BAR','<ul>'+d.qualityBar.map(function(x){return '<li>'+e(x)+'</li>'}).join('')+'</ul>')+(d.pitfalls.length?card('COMMON PITFALLS','<ul class="pit">'+d.pitfalls.map(function(x){return '<li>'+e(x)+'</li>'}).join('')+'</ul>'):'')+'</div>'
+ +card('LINKS &amp; SIGN-OFF','<div class="tag">'+e(d.links)+'</div>')+signCard(d);
+}
+function shot(id){return '<img class="shot-img" alt="Screenshot '+e(id)+'" src="data/shots/'+e(id)+'.png" data-id="'+e(id)+'" data-try="0">'}
+function m2(d){
+ var x=M2[d.day];if(!x)return '<div class="card"><h2>SAP NAVIGATION · DAY '+d.day+'</h2>Not available for this day.</div>';
+ return '<div class="card"><h2>TARGET</h2>'+e(x.target)+'</div>'+x.blocks.map(function(b){
+  return '<div class="card" id="s'+b.step+'"><h2>STEP '+b.step+' · '+e(b.heading).toUpperCase()+'</h2><div class="tag">'+e(d.steps[b.step-1])+'</div>'
+  +b.actions.map(function(a){return '<div class="act"><div class="app">'+e(a.app)+'</div><div class="path">'+e(a.path)+'</div><div class="'+(b.kind==='offline'?'off':'')+'">'+e(a.do)+'</div><div class="tag"><b>Evidence:</b> '+e(a.evidence)+'</div>'+(a.shot?shot(a.shot):'')+'</div>'}).join('')
+  +(b.watch?'<div class="note"><b>Watch for:</b> '+e(b.watch)+'</div>':'')+'<div class="jump"><a href="#/'+book+'/m1/'+d.day+'">← Activity step '+b.step+'</a></div></div>'}).join('')
+  +((x.confirm&&x.confirm.length)?'<div class="note">'+x.confirm.map(e).join('<br>')+'</div>':'');
+}
+function refView(){
+ if(!REF)return '<div class="card">No reference pages for this runbook.</div>';
+ var h='<h1>Appendices and glossary</h1>';
+ REF.intro.forEach(function(p){h+=/^Coach/.test(p)?'<div class="note">'+e(p)+'</div>':'<div class="card">'+e(p)+'</div>'});
+ REF.appendices.forEach(function(a){
+  h+='<div class="card"><h2>APPENDIX '+e(a.id)+' — '+e(a.title).toUpperCase()+'</h2>';
+  if(a.kind==='check')a.items.forEach(function(i){h+='<dt>'+e(i.label)+'</dt><dd><ul class="chkl">'+i.checks.map(function(c){return '<li>'+e(c)+'</li>'}).join('')+'</ul></dd>'});
+  else if(a.kind==='glossary')h+='<dl>'+a.items.map(function(i){return '<dt>'+e(i.term)+'</dt><dd>'+e(i.def)+'</dd>'}).join('')+'</dl>';
+  else h+='<dl>'+a.items.map(function(i){return '<dt>'+e(i.name)+'</dt><dd>'+e(i.body)+'</dd>'}).join('')+'</dl>';
+  h+='</div>'});
+ return h;
+}
+function draw(scroll){
+ $('#t1').classList.toggle('on',view==='day'&&mod===1);$('#t2').classList.toggle('on',view==='day'&&mod===2);$('#t3').classList.toggle('on',view==='ref');
+ if(view==='ref'){$('#m').innerHTML=refView()+'<div class="nav"><button onclick="location.hash=\'#/'+book+'/m1/'+day+'\'">‹ Back to Day '+day+'</button></div>';document.title='Appendices · '+BOOKS[book].label;if(scroll)window.scrollTo(0,0);return}
+ var d=M1.filter(function(z){return z.day===day})[0]||M1[0];day=d.day;
+ $('#day').value=day;$('#prev').disabled=day<=1;$('#next').disabled=day>=90;
+ $('#m').innerHTML='<div class="tag">'+e(d.part)+' · Week '+d.week+'</div><h1>DAY '+d.day+' — '+e(d.title)+'</h1>'+(mod===1?m1(d):m2(d))
+  +'<div class="nav"><button onclick="document.getElementById(\'prev\').click()">‹ Previous day</button><button onclick="document.getElementById(\'next\').click()">Next day ›</button></div>';
+ store('rb_last_'+book,day);store('rb_book',book);document.title='Day '+day+' · '+BOOKS[book].label;
+ var sg=$('#sg');if(sg)sg.onclick=function(){var note=$('#sn').value.trim();if(!note){alert('Add the evidence you reviewed.');return}
+  sb.from('jsr_signoff').upsert({email:subject,book:book,day:day,signed_by_email:me.email,signed_by_name:enrol.full_name||me.email,evidence_note:note,signed_at:new Date().toISOString()},{onConflict:'email,book,day'}).then(function(r){if(r.error){alert('Could not save: '+r.error.message);return}loadSubject().then(function(){drawChrome();draw(false)})})};
+ var us=$('#us');if(us)us.onclick=function(){if(!confirm('Remove this sign-off?'))return;sb.from('jsr_signoff').delete().eq('email',subject).eq('book',book).eq('day',day).then(function(){loadSubject().then(function(){drawChrome();draw(false)})})};
+ if(scroll)window.scrollTo(0,0);
+}
+document.addEventListener('change',function(ev){var c=ev.target;if(!(c.matches&&c.matches('.chk input'))||!me)return;
+ if(isStaff()&&subject!==me.email)return;
+ var a=[];document.querySelectorAll('.chk input').forEach(function(i,n){if(i.checked)a.push(n)});prog[day]=a;
+ sb.from('jsr_progress').upsert({user_id:me.id,email:me.email,book:book,day:day,checked:a,updated_at:new Date().toISOString()},{onConflict:'user_id,book,day'}).then(function(r){if(r.error)alert('Could not save your tick. Check your connection.');else if(subject===me.email||!isStaff())drawChrome()})});
+document.addEventListener('error',function(ev){var im=ev.target;if(!im||im.tagName!=='IMG')return;var t=+im.dataset.try;
+ if(t===0){im.dataset.try='1';im.src='data/shots/'+im.dataset.id+'.jpg'}else{var p=document.createElement('div');p.className='shot';p.innerHTML='📷 Screenshot placeholder · '+e(im.dataset.id)+'<br>Add data/shots/'+e(im.dataset.id)+'.png';im.replaceWith(p)}},true);
+(function(){
+ if(!window.supabase){$('#m').innerHTML='<div class="err">Could not load the sign-in library. Check your connection and reload.</div>';return}
+ sb=window.supabase.createClient(SB_URL,SB_KEY);
+ sb.auth.getSession().then(function(r){if(r.data&&r.data.session)start(r.data.session);else showLogin()});
+})();
+</script></body></html>
